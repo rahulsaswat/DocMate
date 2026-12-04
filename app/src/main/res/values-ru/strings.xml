@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_tools">Инструменты</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="cd_navigate_back">Назад</string>
+    <string name="cd_documate_logo">Логотип DocuMate</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">Поиск инструментов…</string>
+    <string name="cd_clear_search">Очистить поиск</string>
+    <string name="no_matching_tools">Инструменты не найдены.</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">Фото</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">Инструменты PDF и фото</string>
+    <string name="home_prompt_heading">Что вы хотите сделать?</string>
+    <string name="home_utility_banner_subtitle">Сжимайте, конвертируйте, меняйте размер, объединяйте, делите и подписывайте файлы.</string>
+    <string name="home_tools_count_format">%1$d инстр.</string>
+    <string name="home_section_pdf_tools">PDF инструменты</string>
+    <string name="home_section_image_tools">Фото инструменты</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">Инструменты</string>
+    <string name="section_pdf_tools">PDF инструменты</string>
+    <string name="section_image_tools">Фото инструменты</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">Настройки</string>
+    <string name="settings_section_preferences">Основные</string>
+    <string name="settings_section_legal_support">Право и поддержка</string>
+    <string name="settings_language_label">Язык</string>
+    <string name="settings_language_subtitle">Выбрать язык приложения</string>
+    <string name="settings_language_dialog_title">Выберите язык</string>
+    <string name="settings_theme_label">Тема</string>
+    <string name="settings_theme_subtitle">Выбрать оформление</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_system">Как в системе</string>
+    <string name="settings_privacy_policy_label">Конфиденциальность</string>
+    <string name="settings_privacy_policy_subtitle">Как обрабатываются файлы</string>
+    <string name="settings_terms_label">Условия использования</string>
+    <string name="settings_terms_subtitle">Правила использования</string>
+    <string name="settings_share_app_label">Поделиться</string>
+    <string name="settings_share_app_subtitle">Рекомендовать DocuMate</string>
+    <string name="settings_rate_app_label">Оценить</string>
+    <string name="settings_rate_app_subtitle">Оценить в Google Play</string>
+    <string name="settings_about_app_label">О приложении</string>
+    <string name="settings_about_app_subtitle">Версия %1$s</string>
+    <string name="action_close">Закрыть</string>
+    <string name="privacy_policy_body">DocuMate обрабатывает все документы прямо на вашем устройстве.\n\n1. Локальная работа: Все инструменты для PDF и изображений работают на вашем телефоне или планшете.\n\n2. Без аккаунта и загрузок: DocuMate не требует входа, не собирает личные данные и не отправляет файлы на внешние серверы.\n\n3. Безопасный доступ: Исходные файлы не изменяются. Новые копии сохраняются только туда, куда вы укажете.\n\n4. Временные файлы: Рабочие копии во временном кэше очищаются автоматически.</string>
+    <string name="terms_conditions_body">Используя DocuMate, вы соглашаетесь с этими условиями:\n\n1. Назначение: DocuMate предоставляет инструменты для обработки документов и изображений на вашем устройстве.\n\n2. Сохранность оригиналов: Приложение создаёт новые файлы, не перезаписывая исходные. Проверяйте результат перед удалением оригиналов.\n\n3. Требования к формам: Для фото на документы, подписей и PDF проверяйте точные размеры и ограничения по весу.\n\n4. Доступность: Приложение предоставляется «как есть» без гарантий для сторонних форматов.</string>
+    <string name="about_app_overview">DocuMate помогает выполнять повседневные задачи с PDF и изображениями прямо на вашем устройстве.</string>
+    <string name="about_version_format">Версия %1$s</string>
+    <string name="share_app_chooser_title">Поделиться DocuMate</string>
+    <string name="share_app_message">Попробуйте DocuMate для работы с PDF и изображениями: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">Google Play Маркет или браузер недоступны на устройстве.</string>
+    <string name="share_app_unavailable_message">Нет доступного приложения для отправки.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">Рабочая область</string>
+    <string name="workspace_shell_placeholder">Готово к выбору файлов.</string>
+    <string name="workspace_supported_inputs">Форматы</string>
+    <string name="workspace_output_format">Вывод по умолчанию</string>
+    <string name="workspace_input_mode_multiple">Один или несколько файлов</string>
+    <string name="workspace_input_mode_single">Один файл</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">Выбрать фото</string>
+    <string name="action_change_image">Изменить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_share">Поделиться</string>
+    <string name="compress_pick_subtitle">Выберите JPG, JPEG или PNG. Исходный файл не изменится.</string>
+    <string name="resize_pick_subtitle">Выберите изображение, чтобы изменить его разрешение.</string>
+    <string name="crop_pick_subtitle">Выберите изображение для обрезки вручную или по пропорции.</string>
+    <string name="convert_pick_subtitle">Выберите JPG, PNG или WebP для конвертации в другой формат.</string>
+    <string name="passport_pick_subtitle">Выберите фото или подпись для настройки размера.</string>
+    <string name="label_original_size">Исходный размер</string>
+    <string name="label_original_dimensions">Разрешение</string>
+    <string name="label_compressed_size">После сжатия</string>
+    <string name="label_resized_size">Новый размер</string>
+    <string name="label_cropped_size">После обрезки</string>
+    <string name="label_converted_size">После конвертации</string>
+    <string name="label_output_size">Размер файла</string>
+    <string name="label_new_dimensions">Новое разрешение</string>
+    <string name="label_cropped_dimensions">Размер обрезки</string>
+    <string name="label_compression_mode">Режим сжатия</string>
+    <string name="mode_quality">Качество</string>
+    <string name="mode_target_size">Целевой размер</string>
+    <string name="preset_low">Низкое</string>
+    <string name="preset_medium">Среднее</string>
+    <string name="preset_high">Высокое</string>
+    <string name="label_fine_quality">Точное качество: %1$d%%</string>
+    <string name="label_target_size_input">Целевой размер</string>
+    <string name="hint_target_size">напр. 200</string>
+    <string name="action_compress_image">Сжать изображение</string>
+    <string name="status_compressing">Сжатие…</string>
+    <string name="label_resize_dimensions">Целевой размер (px)</string>
+    <string name="label_width_px">Ширина (px)</string>
+    <string name="label_height_px">Высота (px)</string>
+    <string name="label_lock_aspect_ratio">Сохранять пропорции</string>
+    <string name="label_resize_presets">Готовые размеры</string>
+    <string name="action_resize_image">Изменить размер</string>
+    <string name="status_resizing">Изменение размера…</string>
+    <string name="label_crop_aspect_ratio">Пропорции</string>
+    <string name="label_crop_hint">Потяните углы или перетащите рамку</string>
+    <string name="label_crop_selection_px">Выбор: %1$d × %2$d px</string>
+    <string name="action_reset_crop">Сброс</string>
+    <string name="action_crop_image">Обрезать</string>
+    <string name="status_cropping">Обрезка…</string>
+    <string name="label_source_format">Исходный формат: %1$s</string>
+    <string name="label_target_format">Целевой формат</string>
+    <string name="label_conversion_quality">Качество: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG сжимает без потерь и сохраняет прозрачность.</string>
+    <string name="action_convert_image">Конвертировать</string>
+    <string name="status_converting">Конвертация…</string>
+    <string name="label_passport_presets">Шаблоны фото и подписи</string>
+    <string name="label_framing_mode">Кадрирование</string>
+    <string name="framing_center_crop">Обрезка по центру</string>
+    <string name="framing_fit_white">На белом фоне</string>
+    <string name="label_limit_file_size">Ограничить размер файла</string>
+    <string name="action_prepare_passport">Подготовить</string>
+    <string name="status_preparing_passport">Подготовка…</string>
+    <string name="passport_spec_notice">Требования к документам различаются. Сверьте ширину, высоту и лимит размера перед отправкой.</string>
+    <string name="status_loading_image">Загрузка…</string>
+    <string name="status_saved_success">Сохранено: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">Введите значение больше 0.</string>
+    <string name="error_invalid_dimensions">Введите ширину и высоту от 1 до 8192 px.</string>
+    <string name="error_no_share_app">Нет приложения для отправки изображения.</string>
+    <string name="cd_selected_image_preview">Выбранное фото</string>
+    <string name="cd_output_image_preview">Готовое фото</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">Выбрать PDF</string>
+    <string name="action_select_pdfs">Выбрать PDF</string>
+    <string name="action_add_pdfs">Добавить PDF</string>
+    <string name="action_select_images">Выбрать фото</string>
+    <string name="action_add_images">Добавить фото</string>
+    <string name="action_change_pdf">Изменить</string>
+    <string name="action_save_all">Сохранить в папку</string>
+    <string name="action_share_all">Поделиться всеми</string>
+    <string name="image_to_pdf_pick_subtitle">Выберите одно или несколько изображений JPG, PNG или WebP.</string>
+    <string name="compress_pdf_pick_subtitle">Выберите PDF-документ для уменьшения размера.</string>
+    <string name="merge_pdf_pick_subtitle">Выберите два или более PDF для объединения.</string>
+    <string name="split_pdf_pick_subtitle">Выберите PDF для извлечения страниц или разделения.</string>
+    <string name="pdf_to_image_pick_subtitle">Выберите PDF для сохранения страниц как JPG или PNG.</string>
+    <string name="status_loading_pdf">Чтение PDF…</string>
+    <string name="status_loading_files">Загрузка файлов…</string>
+    <string name="label_page_count_format">%1$d стр.</string>
+    <string name="label_single_page">1 стр.</string>
+    <string name="label_selected_images_count">Фото (%1$d)</string>
+    <string name="label_selected_pdfs_count">PDF (%1$d)</string>
+    <string name="label_page_size">Размер страницы</string>
+    <string name="label_orientation">Ориентация</string>
+    <string name="label_fit_image_orientation_note">Размер страницы подбирается под каждое изображение.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">По фото</string>
+    <string name="orientation_portrait">Книжная</string>
+    <string name="orientation_landscape">Альбомная</string>
+    <string name="action_create_pdf">Создать PDF</string>
+    <string name="status_creating_pdf">Создание PDF…</string>
+    <string name="label_pdf_compression_level">Степень сжатия</string>
+    <string name="compress_pdf_low_hint">Лёгкое сжатие с высокой чёткостью</string>
+    <string name="compress_pdf_medium_hint">Баланс размера и качества</string>
+    <string name="compress_pdf_high_hint">Максимальное уменьшение размера</string>
+    <string name="action_compress_pdf">Сжать PDF</string>
+    <string name="status_compressing_pdf">Сжатие PDF…</string>
+    <string name="label_compressed_pdf_size">После сжатия</string>
+    <string name="label_pdf_already_optimized_note">Файл уже компактный; создана оптимизированная копия.</string>
+    <string name="action_merge_pdfs">Объединить PDF</string>
+    <string name="status_merging_pdfs">Объединение…</string>
+    <string name="label_merged_pdf_size">Общий размер</string>
+    <string name="error_merge_minimum_two">Выберите минимум 2 PDF-файла.</string>
+    <string name="label_split_mode">Режим разделения</string>
+    <string name="split_mode_extract">Извлечь страницы</string>
+    <string name="split_mode_separate">Отдельные файлы</string>
+    <string name="label_page_selection">Страницы (1–%1$d)</string>
+    <string name="hint_page_selection">напр. 1-3, 5</string>
+    <string name="action_select_all">Все</string>
+    <string name="action_select_odd">Нечёт.</string>
+    <string name="action_select_even">Чёт.</string>
+    <string name="label_pages_per_file">Страниц в файле</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">Разделить PDF</string>
+    <string name="status_splitting_pdf">Разделение PDF…</string>
+    <string name="label_output_files_count">Создано файлов (%1$d)</string>
+    <string name="label_render_pages">Страницы</string>
+    <string name="mode_all_pages">Все</string>
+    <string name="mode_custom_pages">Диапазон</string>
+    <string name="label_output_image_format">Формат фото</string>
+    <string name="action_convert_to_images">В изображения</string>
+    <string name="status_rendering_pages">Конвертация страниц…</string>
+    <string name="label_rendered_images_count">Изображений (%1$d)</string>
+    <string name="status_saved_folder_success">Сохранено %1$d файлов в папку.</string>
+    <string name="error_no_share_pdf_app">Нет приложения для отправки этого файла.</string>
+    <string name="error_encrypted_pdf">Защищённые паролем PDF не поддерживаются.</string>
+    <string name="error_invalid_pages_per_file">Введите число от 1 до %1$d.</string>
+    <string name="cd_move_up">Вверх</string>
+    <string name="cd_move_down">Вниз</string>
+    <string name="cd_remove_item">Удалить</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">Фото в PDF</string>
+    <string name="tool_image_to_pdf_desc">Соберите одно или несколько фото в PDF.</string>
+    <string name="tool_compress_pdf_title">Сжать PDF</string>
+    <string name="tool_compress_pdf_desc">Уменьшите размер PDF без потери читаемости.</string>
+    <string name="tool_merge_pdf_title">Объединить PDF</string>
+    <string name="tool_merge_pdf_desc">Слейте несколько PDF в один документ.</string>
+    <string name="tool_split_pdf_title">Разделить PDF</string>
+    <string name="tool_split_pdf_desc">Сохраните выбранные страницы в новый PDF.</string>
+    <string name="tool_pdf_to_image_title">PDF в Фото</string>
+    <string name="tool_pdf_to_image_desc">Преобразуйте страницы PDF в картинки.</string>
+    <string name="tool_sign_on_pdf_title">Подписать PDF</string>
+    <string name="tool_sign_on_pdf_desc">Нарисуйте или загрузите подпись на страницу.</string>
+    <string name="tool_compress_image_title">Сжать фото</string>
+    <string name="tool_compress_image_desc">Уменьшите вес фото с настройкой качества.</string>
+    <string name="tool_resize_image_title">Размер фото</string>
+    <string name="tool_resize_image_desc">Измените размеры в пикселях или по шаблону.</string>
+    <string name="tool_crop_image_title">Обрезать фото</string>
+    <string name="tool_crop_image_desc">Обрежьте фото свободно или по пропорциям.</string>
+    <string name="tool_convert_image_format_title">Сменить формат</string>
+    <string name="tool_convert_image_format_desc">Конвертируйте между JPEG, PNG и WEBP.</string>
+    <string name="tool_passport_photo_signature_title">Фото и Подпись</string>
+    <string name="tool_passport_photo_signature_desc">Подготовьте фото на документы и подпись.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">Паспорт (600×600)</string>
+    <string name="resize_preset_signature">Подпись (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">Свободно</string>
+    <string name="passport_preset_square">Паспорт (600×600)</string>
+    <string name="passport_preset_id">Фото ID (413×531)</string>
+    <string name="passport_preset_stamp">Штамп (236×295)</string>
+    <string name="passport_preset_signature">Подпись (300×100)</string>
+    <string name="passport_preset_compact_sign">Мини-подпись (256×64)</string>
+    <string name="split_chunk_single_page">1 стр/файл</string>
+    <string name="split_chunk_multi_pages">%1$d стр/файл</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">Не удалось открыть фото.</string>
+    <string name="error_open_images">Не удалось открыть изображения.</string>
+    <string name="error_open_pdf">Не удалось прочитать PDF.</string>
+    <string name="error_process_image_failed">Не удалось обработать фото.</string>
+    <string name="error_process_pdf_failed">Не удалось обработать PDF.</string>
+    <string name="error_save_failed">Не удалось сохранить файл.</string>
+    <string name="error_invalid_page_selection">Неверный выбор страниц.</string>
+    <string name="error_page_range_no_pages">В PDF нет читаемых страниц.</string>
+    <string name="error_page_range_empty">Укажите страницу или диапазон (напр. 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">Удалите лишние запятые.</string>
+    <string name="error_page_range_invalid_format">Неверный формат \'%1$s\'. Пример: 1-3.</string>
+    <string name="error_page_range_invalid_numbers">Неверные числа в \'%1$s\'.</string>
+    <string name="error_page_range_out_of_bounds">Диапазон \'%1$s\' вне границ (1–%2$d).</string>
+    <string name="error_page_range_inverted">Начало \'%1$s\' должно быть не больше конца.</string>
+    <string name="error_page_range_invalid_number">Неверный номер \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">Страница %1$s вне границ (1–%2$d).</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">Скачать</string>
+    <string name="action_download_all">Скачать всё</string>
+    <string name="action_push_open">Открыть / Отправить</string>
+    <string name="action_start_fresh">Сначала</string>
+    <string name="completion_sheet_title">Файл готов</string>
+    <string name="status_ready_to_download">Готово к загрузке</string>
+    <string name="status_downloading_output">Сохранение файла…</string>
+    <string name="status_downloading_all_outputs">Сохранение файлов…</string>
+    <string name="status_downloading_hint">Сохраняется копия без изменения исходного файла.</string>
+    <string name="status_downloaded_title">Загрузка завершена</string>
+    <string name="label_output_file_name">Имя файла</string>
+    <string name="chooser_open_push_title">Открыть или отправить</string>
+    <string name="chooser_share_file_title">Поделиться файлом</string>
+    <string name="error_no_open_app">Нет приложения для открытия этого файла.</string>
+    <string name="cd_open_push_item">Открыть или отправить</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">Выберите PDF, чтобы поставить подпись на любую страницу.</string>
+    <string name="label_target_page">Страница</string>
+    <string name="label_page_of_total">Стр. %1$d из %2$d</string>
+    <string name="cd_previous_page">Назад</string>
+    <string name="cd_next_page">Вперёд</string>
+    <string name="status_loading_page_preview">Загрузка страницы…</string>
+    <string name="cd_pdf_page_preview">Предпросмотр PDF</string>
+    <string name="label_signature_placement_hint">Перетащите подпись на страницу и настройте размер.</string>
+    <string name="label_signature_size">Ширина подписи: %1$d%%</string>
+    <string name="label_signature_input_mode">Способ подписи</string>
+    <string name="sign_mode_draw">Нарисовать</string>
+    <string name="sign_mode_upload">Загрузить фото</string>
+    <string name="label_draw_signature_hint">Распишитесь в рамке ниже</string>
+    <string name="label_ink_color">Цвет чернил</string>
+    <string name="ink_color_black">Чёрный</string>
+    <string name="ink_color_blue">Синий</string>
+    <string name="ink_color_red">Красный</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_pick_signature_image">Выбрать подпись</string>
+    <string name="action_change_signature_image">Изменить</string>
+    <string name="sign_image_pick_subtitle">Выберите PNG без фона или фото подписи.</string>
+    <string name="cd_signature_image_preview">Предпросмотр подписи</string>
+    <string name="action_apply_signature">Применить подпись</string>
+    <string name="status_applying_signature">Добавление подписи…</string>
+    <string name="label_signed_pdf_size">Размер с подписью</string>
+    <string name="label_signed_page_note">Подписано на стр. %1$d</string>
+    <string name="error_no_signature_provided">Сначала нарисуйте или загрузите подпись.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">История</string>
+    <string name="history_action_clear">Очистить</string>
+    <string name="history_clear_confirm_title">Очистить историю?</string>
+    <string name="history_clear_confirm_message">Список в DocuMate будет очищен, а сохранённые на устройстве файлы останутся.</string>
+    <string name="history_clear_confirm_action">Очистить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="history_empty_title">Пока нет недавних файлов</string>
+    <string name="history_empty_subtitle">Обработанные, сохранённые и отправленные файлы появятся здесь.</string>
+    <string name="history_status_processed">Обработан</string>
+    <string name="history_status_saved">Сохранён</string>
+    <string name="history_status_shared">Отправлен</string>
+    <string name="history_action_open_with">Открыть</string>
+    <string name="history_error_file_unavailable">Файл больше недоступен или был удалён.</string>
+    <string name="history_error_open_failed">Не удалось открыть файл в другом приложении.</string>
+    <string name="history_error_share_failed">Нет приложения для отправки этого файла.</string>
+</resources>

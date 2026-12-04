@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_tools">టూల్స్</string>
+    <string name="nav_history">చరిత్ర</string>
+    <string name="nav_settings">సెట్టింగ్స్</string>
+    <string name="cd_navigate_back">వెనుకకు</string>
+    <string name="cd_documate_logo">DocuMate లోగో</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">టూల్స్ వెతకండి…</string>
+    <string name="cd_clear_search">శోధన క్లియర్ చేయండి</string>
+    <string name="no_matching_tools">సరిపోయే టూల్స్ కనబడలేదు.</string>
+    <string name="filter_all">అన్నీ</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">చిత్రం</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF &amp; ఇమేజ్ టూల్స్</string>
+    <string name="home_prompt_heading">మీరు ఏమి చేయాలనుకుంటున్నారు?</string>
+    <string name="home_utility_banner_subtitle">మీ ఫైళ్లను కంప్రెస్, మార్పు, రీసైజ్, మెర్జ్, స్ప్లిట్ మరియు సైన్ చేయండి.</string>
+    <string name="home_tools_count_format">%1$d టూల్స్</string>
+    <string name="home_section_pdf_tools">PDF టూల్స్</string>
+    <string name="home_section_image_tools">ఇమేజ్ టూల్స్</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">టూల్స్</string>
+    <string name="section_pdf_tools">PDF టూల్స్</string>
+    <string name="section_image_tools">ఇమేజ్ టూల్స్</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">సెట్టింగ్స్</string>
+    <string name="settings_section_preferences">ప్రాధాన్యతలు</string>
+    <string name="settings_section_legal_support">చట్టపరమైన &amp; మద్దతు</string>
+    <string name="settings_language_label">భాష</string>
+    <string name="settings_language_subtitle">యాప్ భాష ఎంచుకోండి</string>
+    <string name="settings_language_dialog_title">భాష ఎంచుకోండి</string>
+    <string name="settings_theme_label">థీమ్</string>
+    <string name="settings_theme_subtitle">యాప్ రూపాన్ని ఎంచుకోండి</string>
+    <string name="settings_theme_light">లైట్</string>
+    <string name="settings_theme_dark">డార్క్</string>
+    <string name="settings_theme_system">సిస్టమ్</string>
+    <string name="settings_privacy_policy_label">గోప్యతా విధానం</string>
+    <string name="settings_privacy_policy_subtitle">మీ ఫైళ్లు ఎలా ప్రాసెస్ అవుతాయి</string>
+    <string name="settings_terms_label">నిబంధనలు &amp; షరతులు</string>
+    <string name="settings_terms_subtitle">యాప్ వినియోగ నిబంధనలు</string>
+    <string name="settings_share_app_label">యాప్ షేర్ చేయండి</string>
+    <string name="settings_share_app_subtitle">ఇతరులకు DocuMate సిఫార్సు చేయండి</string>
+    <string name="settings_rate_app_label">యాప్‌కు రేటింగ్ ఇవ్వండి</string>
+    <string name="settings_rate_app_subtitle">Google Play లో రేట్ చేయండి</string>
+    <string name="settings_about_app_label">యాప్ గురించి</string>
+    <string name="settings_about_app_subtitle">వెర్షన్ %1$s</string>
+    <string name="action_close">మూసివేయి</string>
+    <string name="privacy_policy_body">DocuMate మీ డాక్యుమెంట్లను నేరుగా మీ పరికరంలోనే ప్రాసెస్ చేస్తుంది.\n\n1. స్థానిక ప్రాసెసింగ్: అన్ని PDF మరియు ఇమేజ్ టూల్స్ మీ ఫోన్ లేదా ట్యాబ్లెట్‌లోనే నడుస్తాయి.\n\n2. సైన్-ఇన్ లేదా అప్‌లోడ్లు లేవు: ఖాతా అవసరం లేదు, వ్యక్తిగత డేటా సేకరించదు మరియు ఫైళ్లను బాహ్య సర్వర్లకు పంపదు.\n\n3. సురక్షిత యాక్సెస్: అసలు ఫైళ్లు ఎప్పుడూ మారవు. మీరు ఎంచుకున్న చోట మాత్రమే కొత్త కాపీలు సేవ్ అవుతాయి.\n\n4. తాత్కాలిక ఫైళ్లు: ప్రాసెసింగ్ సమయంలో ప్రైవేట్ క్యాష్‌లో ఏర్పడే కాపీలు తర్వాత దానంతట అవే తొలగించబడతాయి.</string>
+    <string name="terms_conditions_body">DocuMate ఉపయోగించడం ద్వారా మీరు ఈ నిబంధనలకు అంగీకరిస్తున్నారు:\n\n1. వినియోగం: పరికరంలో ఉన్న డాక్యుమెంట్లు మరియు చిత్రాలను మార్చడానికి టూల్స్ అందిస్తుంది.\n\n2. అసలు ఫైల్ రక్షణ: అసలు ఫైల్‌ను మార్చకుండా కొత్త ఫైల్ రూపొందిస్తుంది. అసలు ఫైల్ తొలగించే ముందు ఫలితాన్ని తనిఖీ చేయండి.\n\n3. అధికారిక నియమాలు: పాస్‌పోర్ట్ ఫోటోలు, సంతకాలు లేదా PDFల కోసం సంస్థ తెలిపిన కొలతలు మరియు పరిమాణాన్ని నిర్ధారించుకోండి.\n\n4. లభ్యత: మూడవ పక్ష ఫార్మాట్ల హామీ లేకుండా ఉన్నది ఉన్నట్లుగా అందించబడుతుంది.</string>
+    <string name="about_app_overview">DocuMate మీ పరికరంలో రోజువారీ PDF మరియు ఇమేజ్ పనులను సులభంగా చేయడానికి సహాయపడుతుంది.</string>
+    <string name="about_version_format">వెర్షన్ %1$s</string>
+    <string name="share_app_chooser_title">DocuMate షేర్ చేయండి</string>
+    <string name="share_app_message">రోజువారీ PDF మరియు ఇమేజ్ పనుల కోసం DocuMate చూడండి: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">ఈ పరికరంలో Google Play Store లేదా బ్రౌజర్ అందుబాటులో లేదు.</string>
+    <string name="share_app_unavailable_message">షేర్ చేయడానికి ఈ పరికరంలో యాప్ లేదు.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">వర్క్‌స్పేస్</string>
+    <string name="workspace_shell_placeholder">ఫైల్ ఎంపికకు సిద్ధంగా ఉంది.</string>
+    <string name="workspace_supported_inputs">మద్దతు ఉన్న ఫార్మాట్లు</string>
+    <string name="workspace_output_format">డిఫాల్ట్ అవుట్‌పుట్</string>
+    <string name="workspace_input_mode_multiple">ఒకటి లేదా అంతకంటే ఎక్కువ</string>
+    <string name="workspace_input_mode_single">ఒకే ఫైల్</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">చిత్రం ఎంచుకోండి</string>
+    <string name="action_change_image">మార్చండి</string>
+    <string name="action_save">సేవ్ చేయండి</string>
+    <string name="action_share">షేర్ చేయండి</string>
+    <string name="compress_pick_subtitle">JPG, JPEG లేదా PNG చిత్రం ఎంచుకోండి. అసలు ఫైల్ మారదు.</string>
+    <string name="resize_pick_subtitle">కొలతలు చూసి రీసైజ్ చేయడానికి చిత్రం ఎంచుకోండి.</string>
+    <string name="crop_pick_subtitle">నచ్చినట్లు లేదా నిష్పత్తిలో క్రాప్ చేయడానికి చిత్రం ఎంచుకోండి.</string>
+    <string name="convert_pick_subtitle">మరో ఫార్మాట్‌కు మార్చడానికి JPG, PNG లేదా WebP చిత్రం ఎంచుకోండి.</string>
+    <string name="passport_pick_subtitle">కొలతలు మరియు సైజు సెట్ చేయడానికి ఫోటో లేదా సంతకం ఎంచుకోండి.</string>
+    <string name="label_original_size">అసలు సైజు</string>
+    <string name="label_original_dimensions">కొలతలు</string>
+    <string name="label_compressed_size">కంప్రెస్ సైజు</string>
+    <string name="label_resized_size">కొత్త సైజు</string>
+    <string name="label_cropped_size">క్రాప్ సైజు</string>
+    <string name="label_converted_size">మార్చిన సైజు</string>
+    <string name="label_output_size">అవుట్‌పుట్ సైజు</string>
+    <string name="label_new_dimensions">కొత్త కొలతలు</string>
+    <string name="label_cropped_dimensions">క్రాప్ కొలతలు</string>
+    <string name="label_compression_mode">కంప్రెషన్ మోడ్</string>
+    <string name="mode_quality">నాణ్యత</string>
+    <string name="mode_target_size">లక్ష్య సైజు</string>
+    <string name="preset_low">తక్కువ</string>
+    <string name="preset_medium">మధ్యస్థం</string>
+    <string name="preset_high">అధికం</string>
+    <string name="label_fine_quality">ఖచ్చిత నాణ్యత: %1$d%%</string>
+    <string name="label_target_size_input">లక్ష్య సైజు</string>
+    <string name="hint_target_size">ఉదా. 200</string>
+    <string name="action_compress_image">చిత్రం కంప్రెస్</string>
+    <string name="status_compressing">చిత్రం కంప్రెస్ అవుతోంది…</string>
+    <string name="label_resize_dimensions">లక్ష్య కొలతలు (px)</string>
+    <string name="label_width_px">వెడల్పు (px)</string>
+    <string name="label_height_px">ఎత్తు (px)</string>
+    <string name="label_lock_aspect_ratio">నిష్పత్తిని లాక్ చేయండి</string>
+    <string name="label_resize_presets">సాధారణ ప్రీసెట్లు</string>
+    <string name="action_resize_image">రీసైజ్ చేయండి</string>
+    <string name="status_resizing">రీసైజ్ అవుతోంది…</string>
+    <string name="label_crop_aspect_ratio">నిష్పత్తి</string>
+    <string name="label_crop_hint">సైజు మార్చడానికి మూలలు లాగండి లేదా లోపల నుండి జరపండి</string>
+    <string name="label_crop_selection_px">ఎంపిక: %1$d × %2$d px</string>
+    <string name="action_reset_crop">రీసెట్</string>
+    <string name="action_crop_image">క్రాప్ చేయండి</string>
+    <string name="status_cropping">క్రాప్ అవుతోంది…</string>
+    <string name="label_source_format">మూల ఫార్మాట్: %1$s</string>
+    <string name="label_target_format">లక్ష్య ఫార్మాట్</string>
+    <string name="label_conversion_quality">నాణ్యత: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG పారదర్శకతను ఉంచుతూ నాణ్యత నష్టం లేకుండా సేవ్ చేస్తుంది.</string>
+    <string name="action_convert_image">ఫార్మాట్ మార్చు</string>
+    <string name="status_converting">ఫార్మాట్ మారుతోంది…</string>
+    <string name="label_passport_presets">ఫోటో &amp; సంతకం ప్రీసెట్లు</string>
+    <string name="label_framing_mode">ఫ్రేమింగ్</string>
+    <string name="framing_center_crop">సెంటర్ క్రాప్</string>
+    <string name="framing_fit_white">తెలుపు నేపథ్యం</string>
+    <string name="label_limit_file_size">ఫైల్ సైజు పరిమితి</string>
+    <string name="action_prepare_passport">ఫోటో / సంతకం తయారు</string>
+    <string name="status_preparing_passport">తయారవుతోంది…</string>
+    <string name="passport_spec_notice">పరీక్షలు మరియు ఫారమ్ నియమాలు మారుతూ ఉంటాయి. దరఖాస్తు సూచనల ప్రకారం వెడల్పు, ఎత్తు, సైజు నమోదు చేయండి.</string>
+    <string name="status_loading_image">చిత్రం లోడ్ అవుతోంది…</string>
+    <string name="status_saved_success">సేవ్ అయింది: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">0 కంటే ఎక్కువ విలువ ఇవ్వండి.</string>
+    <string name="error_invalid_dimensions">1 నుండి 8192 px మధ్య వెడల్పు, ఎత్తు ఇవ్వండి.</string>
+    <string name="error_no_share_app">ఈ చిత్రాన్ని షేర్ చేయడానికి యాప్ లేదు.</string>
+    <string name="cd_selected_image_preview">ఎంచుకున్న చిత్రం ప్రివ్యూ</string>
+    <string name="cd_output_image_preview">తయారైన చిత్రం ప్రివ్యూ</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">PDF ఎంచుకోండి</string>
+    <string name="action_select_pdfs">PDFలు ఎంచుకోండి</string>
+    <string name="action_add_pdfs">మరిన్ని PDFలు చేర్చండి</string>
+    <string name="action_select_images">చిత్రాలు ఎంచుకోండి</string>
+    <string name="action_add_images">చిత్రాలు చేర్చండి</string>
+    <string name="action_change_pdf">మార్చండి</string>
+    <string name="action_save_all">ఫోల్డర్‌లో సేవ్</string>
+    <string name="action_share_all">అన్నీ షేర్</string>
+    <string name="image_to_pdf_pick_subtitle">PDF చేయడానికి ఒకటి లేదా ఎక్కువ JPG, PNG, WebP చిత్రాలు ఎంచుకోండి.</string>
+    <string name="compress_pdf_pick_subtitle">సైజు తగ్గించడానికి మీ పరికరంలోని PDF ఎంచుకోండి.</string>
+    <string name="merge_pdf_pick_subtitle">కలపడానికి రెండు లేదా ఎక్కువ PDFలు ఎంచుకోండి.</string>
+    <string name="split_pdf_pick_subtitle">పేజీలు తీయడానికి లేదా విడదీయడానికి PDF ఎంచుకోండి.</string>
+    <string name="pdf_to_image_pick_subtitle">పేజీలను JPG లేదా PNGగా మార్చడానికి PDF ఎంచుకోండి.</string>
+    <string name="status_loading_pdf">PDF చదువుతోంది…</string>
+    <string name="status_loading_files">ఫైళ్లు లోడ్ అవుతున్నాయి…</string>
+    <string name="label_page_count_format">%1$d పేజీలు</string>
+    <string name="label_single_page">1 పేజీ</string>
+    <string name="label_selected_images_count">చిత్రాలు (%1$d)</string>
+    <string name="label_selected_pdfs_count">PDFలు (%1$d)</string>
+    <string name="label_page_size">పేజీ సైజు</string>
+    <string name="label_orientation">దిశ</string>
+    <string name="label_fit_image_orientation_note">ప్రతి చిత్రం సైజుకు అనుగుణంగా పేజీ ఆటోమేటిక్‌గా సెట్ అవుతుంది.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">చిత్రం ప్రకారం</string>
+    <string name="orientation_portrait">నిలువు</string>
+    <string name="orientation_landscape">అడ్డం</string>
+    <string name="action_create_pdf">PDF సృష్టించు</string>
+    <string name="status_creating_pdf">PDF తయారవుతోంది…</string>
+    <string name="label_pdf_compression_level">కంప్రెషన్ స్థాయి</string>
+    <string name="compress_pdf_low_hint">అధిక స్పష్టతతో తక్కువ కంప్రెషన్</string>
+    <string name="compress_pdf_medium_hint">సైజు మరియు నాణ్యత సమతుల్యం</string>
+    <string name="compress_pdf_high_hint">చిన్న ఫైల్ కోసం గరిష్ట కంప్రెషన్</string>
+    <string name="action_compress_pdf">PDF కంప్రెస్</string>
+    <string name="status_compressing_pdf">PDF కంప్రెస్ అవుతోంది…</string>
+    <string name="label_compressed_pdf_size">కంప్రెస్ సైజు</string>
+    <string name="label_pdf_already_optimized_note">ఫైల్ ఇప్పటికే చిన్నది; ఆప్టిమైజ్ కాపీ తయారైంది.</string>
+    <string name="action_merge_pdfs">PDFలు మెర్జ్</string>
+    <string name="status_merging_pdfs">PDFలు కలుపుతోంది…</string>
+    <string name="label_merged_pdf_size">కలిపిన సైజు</string>
+    <string name="error_merge_minimum_two">కలపడానికి కనీసం 2 PDF ఫైళ్లు ఎంచుకోండి.</string>
+    <string name="label_split_mode">స్ప్లిట్ మోడ్</string>
+    <string name="split_mode_extract">పేజీలు తీయండి</string>
+    <string name="split_mode_separate">విడి ఫైళ్లు</string>
+    <string name="label_page_selection">పేజీ ఎంపిక (1–%1$d)</string>
+    <string name="hint_page_selection">ఉదా. 1-3, 5</string>
+    <string name="action_select_all">అన్నీ</string>
+    <string name="action_select_odd">బేసి</string>
+    <string name="action_select_even">సరి</string>
+    <string name="label_pages_per_file">ఒక్కో ఫైల్‌కు పేజీలు</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">PDF స్ప్లిట్</string>
+    <string name="status_splitting_pdf">PDF స్ప్లిట్ అవుతోంది…</string>
+    <string name="label_output_files_count">తయారైన ఫైళ్లు (%1$d)</string>
+    <string name="label_render_pages">మార్చే పేజీలు</string>
+    <string name="mode_all_pages">అన్ని పేజీలు</string>
+    <string name="mode_custom_pages">కస్టమ్ రేంజ్</string>
+    <string name="label_output_image_format">అవుట్‌పుట్ చిత్రం ఫార్మాట్</string>
+    <string name="action_convert_to_images">చిత్రాలుగా మార్చు</string>
+    <string name="status_rendering_pages">పేజీలు మారుతున్నాయి…</string>
+    <string name="label_rendered_images_count">తయారైన చిత్రాలు (%1$d)</string>
+    <string name="status_saved_folder_success">ఎంచుకున్న ఫోల్డర్‌లో %1$d ఫైళ్లు సేవ్ అయ్యాయి.</string>
+    <string name="error_no_share_pdf_app">ఈ ఫైల్ షేర్ చేయడానికి యాప్ లేదు.</string>
+    <string name="error_encrypted_pdf">పాస్‌వర్డ్ ఉన్న PDFలను ప్రాసెస్ చేయలేము.</string>
+    <string name="error_invalid_pages_per_file">1 నుండి %1$d మధ్య సరైన సంఖ్య ఇవ్వండి.</string>
+    <string name="cd_move_up">పైకి</string>
+    <string name="cd_move_down">కిందకు</string>
+    <string name="cd_remove_item">తొలగించు</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">చిత్రం → PDF</string>
+    <string name="tool_image_to_pdf_desc">ఒకటి లేదా అంతకంటే ఎక్కువ చిత్రాలను PDFగా కలపండి.</string>
+    <string name="tool_compress_pdf_title">PDF కంప్రెస్</string>
+    <string name="tool_compress_pdf_desc">స్పష్టత తగ్గకుండా PDF సైజు తగ్గించండి.</string>
+    <string name="tool_merge_pdf_title">PDF మెర్జ్</string>
+    <string name="tool_merge_pdf_desc">అనేక PDF ఫైళ్లను వరుసగా కలపండి.</string>
+    <string name="tool_split_pdf_title">PDF స్ప్లిట్</string>
+    <string name="tool_split_pdf_desc">కావలసిన పేజీలను కొత్త PDFగా తీయండి.</string>
+    <string name="tool_pdf_to_image_title">PDF → చిత్రం</string>
+    <string name="tool_pdf_to_image_desc">PDF పేజీలను చిత్ర ఫైళ్లుగా మార్చండి.</string>
+    <string name="tool_sign_on_pdf_title">PDF సంతకం</string>
+    <string name="tool_sign_on_pdf_desc">సంతకం గీసి లేదా అప్‌లోడ్ చేసి ఏ పేజీలోనైనా ఉంచండి.</string>
+    <string name="tool_compress_image_title">చిత్రం కంప్రెస్</string>
+    <string name="tool_compress_image_desc">నాణ్యత లేదా లక్ష్య సైజుతో చిత్రం తగ్గించండి.</string>
+    <string name="tool_resize_image_title">చిత్రం రీసైజ్</string>
+    <string name="tool_resize_image_desc">పిక్సెల్ లేదా ప్రీసెట్లతో చిత్రం కొలతలు మార్చండి.</string>
+    <string name="tool_crop_image_title">చిత్రం క్రాప్</string>
+    <string name="tool_crop_image_desc">నచ్చినట్లు లేదా నిర్ణీత నిష్పత్తిలో క్రాప్ చేయండి.</string>
+    <string name="tool_convert_image_format_title">ఫార్మాట్ మార్పు</string>
+    <string name="tool_convert_image_format_desc">JPEG, PNG, WEBP మధ్య మార్చండి.</string>
+    <string name="tool_passport_photo_signature_title">పాస్‌పోర్ట్ ఫోటో &amp; సంతకం</string>
+    <string name="tool_passport_photo_signature_desc">ID ఫోటోలు మరియు సంతకాలు సిద్ధం చేయండి.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">పాస్‌పోర్ట్ (600×600)</string>
+    <string name="resize_preset_signature">సంతకం (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">స్వేచ్ఛ</string>
+    <string name="passport_preset_square">పాస్‌పోర్ట్ (600×600)</string>
+    <string name="passport_preset_id">ID ఫోటో (413×531)</string>
+    <string name="passport_preset_stamp">స్టాంప్ (236×295)</string>
+    <string name="passport_preset_signature">సంతకం (300×100)</string>
+    <string name="passport_preset_compact_sign">చిన్న సంతకం (256×64)</string>
+    <string name="split_chunk_single_page">1 పేజీ/ఫైల్</string>
+    <string name="split_chunk_multi_pages">%1$d పేజీలు/ఫైల్</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">ఎంచుకున్న చిత్రాన్ని తెరవలేకపోయాము.</string>
+    <string name="error_open_images">ఎంచుకున్న చిత్రాలను తెరవలేకపోయాము.</string>
+    <string name="error_open_pdf">ఎంచుకున్న PDF చదవలేకపోయాము.</string>
+    <string name="error_process_image_failed">చిత్రాన్ని ప్రాసెస్ చేయలేకపోయాము.</string>
+    <string name="error_process_pdf_failed">PDF ప్రాసెస్ చేయలేకపోయాము.</string>
+    <string name="error_save_failed">ఫైల్ సేవ్ చేయలేకపోయాము.</string>
+    <string name="error_invalid_page_selection">చెల్లని పేజీ ఎంపిక.</string>
+    <string name="error_page_range_no_pages">PDFలో చదవదగిన పేజీలు లేవు.</string>
+    <string name="error_page_range_empty">కనీసం ఒక పేజీ సంఖ్య లేదా రేంజ్ ఇవ్వండి (ఉదా. 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">ఖాళీ కామాలను తొలగించండి.</string>
+    <string name="error_page_range_invalid_format">చెల్లని రేంజ్ \'%1$s\'. 1-3 లాగా రాయండి.</string>
+    <string name="error_page_range_invalid_numbers">రేంజ్ \'%1$s\'లో తప్పు సంఖ్యలు ఉన్నాయి.</string>
+    <string name="error_page_range_out_of_bounds">రేంజ్ \'%1$s\' పరిమితి (1–%2$d) దాటింది.</string>
+    <string name="error_page_range_inverted">రేంజ్ \'%1$s\' ప్రారంభం ముగింపు కంటే తక్కువగా ఉండాలి.</string>
+    <string name="error_page_range_invalid_number">చెల్లని పేజీ సంఖ్య \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">పేజీ %1$s పరిమితి (1–%2$d) దాటింది.</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">డౌన్‌లోడ్</string>
+    <string name="action_download_all">అన్నీ డౌన్‌లోడ్</string>
+    <string name="action_push_open">తెరవండి / పంపండి</string>
+    <string name="action_start_fresh">కొత్తగా ప్రారంభం</string>
+    <string name="completion_sheet_title">అవుట్‌పుట్ సిద్ధం</string>
+    <string name="status_ready_to_download">డౌన్‌లోడ్‌కు సిద్ధంగా ఉంది</string>
+    <string name="status_downloading_output">ఫైల్ సేవ్ అవుతోంది…</string>
+    <string name="status_downloading_all_outputs">ఫైళ్లు సేవ్ అవుతున్నాయి…</string>
+    <string name="status_downloading_hint">అసలు ఫైల్ మార్చకుండా కొత్త కాపీ సేవ్ అవుతోంది.</string>
+    <string name="status_downloaded_title">డౌన్‌లోడ్ పూర్తయింది</string>
+    <string name="label_output_file_name">ఫైల్ పేరు</string>
+    <string name="chooser_open_push_title">తెరవండి లేదా పంపండి</string>
+    <string name="chooser_share_file_title">ఫైల్ షేర్ చేయండి</string>
+    <string name="error_no_open_app">ఈ ఫైల్ తెరవడానికి యాప్ లేదు.</string>
+    <string name="cd_open_push_item">తెరవండి లేదా పంపండి</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">అసలు ఫైల్ మార్చకుండా సంతకం పెట్టడానికి PDF ఎంచుకోండి.</string>
+    <string name="label_target_page">లక్ష్య పేజీ</string>
+    <string name="label_page_of_total">పేజీ %1$d / %2$d</string>
+    <string name="cd_previous_page">మునుపటి పేజీ</string>
+    <string name="cd_next_page">తర్వాతి పేజీ</string>
+    <string name="status_loading_page_preview">ప్రివ్యూ లోడ్ అవుతోంది…</string>
+    <string name="cd_pdf_page_preview">PDF పేజీ ప్రివ్యూ</string>
+    <string name="label_signature_placement_hint">పేజీపై సంతకాన్ని లాగి ఉంచి కింద సైజు మార్చండి.</string>
+    <string name="label_signature_size">సంతకం వెడల్పు: %1$d%%</string>
+    <string name="label_signature_input_mode">సంతకం పద్ధతి</string>
+    <string name="sign_mode_draw">సంతకం గీయండి</string>
+    <string name="sign_mode_upload">చిత్రం అప్‌లోడ్</string>
+    <string name="label_draw_signature_hint">కింది పెట్టెలో సంతకం చేయండి</string>
+    <string name="label_ink_color">సిరా రంగు</string>
+    <string name="ink_color_black">నలుపు</string>
+    <string name="ink_color_blue">ముదురు నీలం</string>
+    <string name="ink_color_red">ఎరుపు</string>
+    <string name="action_undo">వెనక్కి</string>
+    <string name="action_clear">క్లియర్</string>
+    <string name="action_pick_signature_image">సంతకం చిత్రం ఎంచుకోండి</string>
+    <string name="action_change_signature_image">మార్చండి</string>
+    <string name="sign_image_pick_subtitle">పారదర్శక PNG లేదా సంతకం ఫోటో ఎంచుకోండి.</string>
+    <string name="cd_signature_image_preview">సంతకం ప్రివ్యూ</string>
+    <string name="action_apply_signature">సంతకం జోడించు</string>
+    <string name="status_applying_signature">PDFలో సంతకం జత అవుతోంది…</string>
+    <string name="label_signed_pdf_size">సంతకంతో PDF సైజు</string>
+    <string name="label_signed_page_note">పేజీ %1$d పై సంతకం చేయబడింది</string>
+    <string name="error_no_signature_provided">ముందుగా సంతకం గీయండి లేదా చిత్రాన్ని ఎంచుకోండి.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">చరిత్ర</string>
+    <string name="history_action_clear">క్లియర్</string>
+    <string name="history_clear_confirm_title">ఇటీవలి చరిత్ర క్లియర్ చేయాలా?</string>
+    <string name="history_clear_confirm_message">ఇది DocuMate లోని జాబితాను మాత్రమే తొలగిస్తుంది; ఫోన్లో సేవ్ చేసిన ఫైళ్లు అలాగే ఉంటాయి.</string>
+    <string name="history_clear_confirm_action">చరిత్ర క్లియర్ చేయండి</string>
+    <string name="action_cancel">రద్దు</string>
+    <string name="history_empty_title">ఇటీవలి ఫైళ్లు లేవు</string>
+    <string name="history_empty_subtitle">ప్రాసెస్, సేవ్ లేదా షేర్ చేసిన ఫైళ్లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="history_status_processed">ప్రాసెస్ అయింది</string>
+    <string name="history_status_saved">సేవ్ అయింది</string>
+    <string name="history_status_shared">షేర్ అయింది</string>
+    <string name="history_action_open_with">తెరవండి</string>
+    <string name="history_error_file_unavailable">ఈ ఫైల్ ఇకపై పరికరంలో లేదు లేదా తొలగించబడింది.</string>
+    <string name="history_error_open_failed">మరో యాప్‌తో ఈ ఫైల్ తెరవలేకపోయాము.</string>
+    <string name="history_error_share_failed">ఈ ఫైల్ షేర్ చేయడానికి యాప్ లేదు.</string>
+</resources>

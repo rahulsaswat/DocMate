@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_tools">கருவிகள்</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+    <string name="cd_navigate_back">பின்செல்</string>
+    <string name="cd_documate_logo">DocuMate சின்னம்</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">கருவிகளைத் தேடு…</string>
+    <string name="cd_clear_search">தேடலை அழி</string>
+    <string name="no_matching_tools">பொருத்தமான கருவிகள் இல்லை.</string>
+    <string name="filter_all">எல்லாம்</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">படம்</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF மற்றும் படக் கருவிகள்</string>
+    <string name="home_prompt_heading">என்ன செய்ய விரும்புகிறீர்கள்?</string>
+    <string name="home_utility_banner_subtitle">கோப்புகளைச் சுருக்கவும், மாற்றவும், அளவிடவும், இணைக்கவும், பிரிக்கவும், கையொப்பமிடவும்.</string>
+    <string name="home_tools_count_format">%1$d கருவிகள்</string>
+    <string name="home_section_pdf_tools">PDF கருவிகள்</string>
+    <string name="home_section_image_tools">படக் கருவிகள்</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">கருவிகள்</string>
+    <string name="section_pdf_tools">PDF கருவிகள்</string>
+    <string name="section_image_tools">படக் கருவிகள்</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">அமைப்புகள்</string>
+    <string name="settings_section_preferences">விருப்பங்கள்</string>
+    <string name="settings_section_legal_support">சட்டம் மற்றும் உதவி</string>
+    <string name="settings_language_label">மொழி</string>
+    <string name="settings_language_subtitle">செயலியின் மொழியைத் தேர்வுசெய்க</string>
+    <string name="settings_language_dialog_title">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="settings_theme_label">தீம்</string>
+    <string name="settings_theme_subtitle">செயலியின் தோற்றம்</string>
+    <string name="settings_theme_light">ஒளி</string>
+    <string name="settings_theme_dark">இருள்</string>
+    <string name="settings_theme_system">கணினி</string>
+    <string name="settings_privacy_policy_label">தனியுரிமைக் கொள்கை</string>
+    <string name="settings_privacy_policy_subtitle">உங்கள் கோப்புகள் கையாளப்படும் விதம்</string>
+    <string name="settings_terms_label">விதிமுறைகள்</string>
+    <string name="settings_terms_subtitle">பயன்பாட்டு விதிமுறைகள்</string>
+    <string name="settings_share_app_label">செயலியைப் பகிர்</string>
+    <string name="settings_share_app_subtitle">மற்றவர்களுக்குப் பரிந்துரைக்கவும்</string>
+    <string name="settings_rate_app_label">மதிப்பிடு</string>
+    <string name="settings_rate_app_subtitle">Google Play-ல் மதிப்பிடவும்</string>
+    <string name="settings_about_app_label">செயலி பற்றி</string>
+    <string name="settings_about_app_subtitle">பதிப்பு %1$s</string>
+    <string name="action_close">மூடு</string>
+    <string name="privacy_policy_body">DocuMate உங்கள் ஆவணங்களை நேரடியாக உங்கள் சாதனத்திலேயே செயல்படுத்துகிறது.\n\n1. சாதனச் செயலாக்கம்: அனைத்து PDF மற்றும் படக் கருவிகளும் உங்கள் தொலைபேசி அல்லது டேப்லெட்டில் இயங்குகின்றன.\n\n2. கணக்கு அல்லது பதிவேற்றம் இல்லை: உள்நுழைவு தேவையில்லை, தனிப்பட்ட தரவு சேகரிக்கப்படாது, கோப்புகள் வெளி சேவையகங்களுக்கு அனுப்பப்படாது.\n\n3. பாதுகாப்பான அணுகல்: அசல் கோப்புகள் மாற்றப்படாது. நீங்கள் தேர்ந்தெடுக்கும் இடத்தில் மட்டுமே நகல்கள் சேமிக்கப்படும்.\n\n4. தற்காலிகக் கோப்புகள்: செயலாக்கத்தின்போது உருவான தற்காலிக நகல்கள் தானாகவே நீக்கப்படும்.</string>
+    <string name="terms_conditions_body">DocuMate-ஐப் பயன்படுத்துவதன் மூலம் இந்த விதிமுறைகளை ஏற்கிறீர்கள்:\n\n1. பயன்பாடு: உங்கள் சாதனத்தில் உள்ள ஆவணங்கள் மற்றும் படங்களைத் திருத்த கருவிகளை வழங்குகிறது.\n\n2. அசல் கோப்பு பாதுகாப்பு: அசலை மாற்றாமல் புதிய கோப்பு உருவாக்கப்படும். அசலை நீக்கும் முன் வெளியீட்டைச் சரிபார்க்கவும்.\n\n3. அதிகாரப்பூர்வ விதிகள்: பாஸ்போர்ட் புகைப்படம், கையொப்பம் அல்லது விண்ணப்ப PDF தயாரிக்கும்போது குறிப்பிட்ட அளவைச் சரிபார்க்கவும்.\n\n4. கிடைக்கும் தன்மை: மூன்றாம் தரப்பு கோப்பு வடிவங்களுக்கான உத்தரவாதமின்றி செயலி வழங்கப்படுகிறது.</string>
+    <string name="about_app_overview">உங்கள் சாதனத்திலேயே தினசரி PDF மற்றும் படப் பணிகளைச் செய்ய DocuMate உதவுகிறது.</string>
+    <string name="about_version_format">பதிப்பு %1$s</string>
+    <string name="share_app_chooser_title">DocuMate பகிர்</string>
+    <string name="share_app_message">தினசரி PDF மற்றும் படப் பணிகளுக்கு DocuMate-ஐப் பாருங்கள்: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">இந்த சாதனத்தில் Google Play Store அல்லது உலாவி இல்லை.</string>
+    <string name="share_app_unavailable_message">பகிர எந்தச் செயலியும் இல்லை.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">பணியிடம்</string>
+    <string name="workspace_shell_placeholder">கோப்பு தேர்விற்குத் தயார்.</string>
+    <string name="workspace_supported_inputs">ஆதரிக்கப்படும் வகைகள்</string>
+    <string name="workspace_output_format">இயல்பு வெளியீடு</string>
+    <string name="workspace_input_mode_multiple">ஒன்று அல்லது பல கோப்புகள்</string>
+    <string name="workspace_input_mode_single">ஒற்றைக் கோப்பு</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">படம் தேர்ந்தெடு</string>
+    <string name="action_change_image">மாற்று</string>
+    <string name="action_save">சேமி</string>
+    <string name="action_share">பகிர்</string>
+    <string name="compress_pick_subtitle">JPG, JPEG அல்லது PNG படத்தைத் தேர்ந்தெடுக்கவும். அசல் கோப்பு மாறாது.</string>
+    <string name="resize_pick_subtitle">அளவைப் பார்த்து மாற்ற ஒரு படத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="crop_pick_subtitle">கைமுறையாகவோ விகிதப்படியோ வெட்ட படத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="convert_pick_subtitle">வேறொரு வடிவத்திற்கு மாற்ற JPG, PNG அல்லது WebP படத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="passport_pick_subtitle">அளவையும் கோப்பு அளவையும் தயார் செய்ய படம் அல்லது கையொப்பத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="label_original_size">அசல் அளவு</string>
+    <string name="label_original_dimensions">பரிமாணங்கள்</string>
+    <string name="label_compressed_size">சுருக்கிய அளவு</string>
+    <string name="label_resized_size">புதிய அளவு</string>
+    <string name="label_cropped_size">வெட்டிய அளவு</string>
+    <string name="label_converted_size">மாற்றிய அளவு</string>
+    <string name="label_output_size">வெளியீட்டு அளவு</string>
+    <string name="label_new_dimensions">புதிய பரிமாணம்</string>
+    <string name="label_cropped_dimensions">வெட்டிய பரிமாணம்</string>
+    <string name="label_compression_mode">சுருக்க முறை</string>
+    <string name="mode_quality">தரம்</string>
+    <string name="mode_target_size">இலக்கு அளவு</string>
+    <string name="preset_low">குறைவு</string>
+    <string name="preset_medium">நடுத்தரம்</string>
+    <string name="preset_high">உயர்</string>
+    <string name="label_fine_quality">துல்லிய தரம்: %1$d%%</string>
+    <string name="label_target_size_input">இலக்கு அளவு</string>
+    <string name="hint_target_size">எ.கா. 200</string>
+    <string name="action_compress_image">படத்தைச் சுருக்கு</string>
+    <string name="status_compressing">படம் சுருக்கப்படுகிறது…</string>
+    <string name="label_resize_dimensions">இலக்கு அளவு (px)</string>
+    <string name="label_width_px">அகலம் (px)</string>
+    <string name="label_height_px">உயரம் (px)</string>
+    <string name="label_lock_aspect_ratio">விகிதத்தைப் பூட்டு</string>
+    <string name="label_resize_presets">பரிந்துரை அளவுகள்</string>
+    <string name="action_resize_image">அளவை மாற்று</string>
+    <string name="status_resizing">அளவு மாற்றப்படுகிறது…</string>
+    <string name="label_crop_aspect_ratio">விகிதம்</string>
+    <string name="label_crop_hint">மூலைகளை இழுத்து அளவை மாற்றவும் அல்லது உள்ளே இழுத்து நகர்த்தவும்</string>
+    <string name="label_crop_selection_px">தேர்வு: %1$d × %2$d px</string>
+    <string name="action_reset_crop">மீட்டமை</string>
+    <string name="action_crop_image">படத்தை வெட்டு</string>
+    <string name="status_cropping">வெட்டப்படுகிறது…</string>
+    <string name="label_source_format">மூல வடிவம்: %1$s</string>
+    <string name="label_target_format">இலக்கு வடிவம்</string>
+    <string name="label_conversion_quality">தரம்: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG ஒளிபுகும் தன்மையுடன் தரமிழப்பற்ற சுருக்கத்தைப் பயன்படுத்துகிறது.</string>
+    <string name="action_convert_image">வடிவத்தை மாற்று</string>
+    <string name="status_converting">மாற்றப்படுகிறது…</string>
+    <string name="label_passport_presets">படம் &amp; கையொப்ப அளவுகள்</string>
+    <string name="label_framing_mode">சட்டகம்</string>
+    <string name="framing_center_crop">மைய வெட்டு</string>
+    <string name="framing_fit_white">வெள்ளைப் பின்னணி</string>
+    <string name="label_limit_file_size">கோப்பு அளவைக் கட்டுப்படுத்து</string>
+    <string name="action_prepare_passport">படம் / கையொப்பம் தயாராக்கு</string>
+    <string name="status_preparing_passport">தயாராகிறது…</string>
+    <string name="passport_spec_notice">தேர்வு மற்றும் அரசுப் படிவ விதிகள் மாறுபடும். சரியான அகலம், உயரம், அளவைச் சரிபார்க்கவும்.</string>
+    <string name="status_loading_image">படம் ஏற்றப்படுகிறது…</string>
+    <string name="status_saved_success">சேமிக்கப்பட்டது: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">0-ஐ விடப் பெரிய சரியான அளவை உள்ளிடவும்.</string>
+    <string name="error_invalid_dimensions">1 முதல் 8192 px வரையிலான அகலம், உயரம் உள்ளிடவும்.</string>
+    <string name="error_no_share_app">இந்தப் படத்தைப் பகிர செயலி இல்லை.</string>
+    <string name="cd_selected_image_preview">தேர்ந்தெடுத்த படத்தின் முன்னோட்டம்</string>
+    <string name="cd_output_image_preview">வெளியீட்டு படத்தின் முன்னோட்டம்</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">PDF தேர்ந்தெடு</string>
+    <string name="action_select_pdfs">PDF தேர்ந்தெடு</string>
+    <string name="action_add_pdfs">மேலும் PDF சேர்</string>
+    <string name="action_select_images">படங்கள் தேர்ந்தெடு</string>
+    <string name="action_add_images">படங்கள் சேர்</string>
+    <string name="action_change_pdf">மாற்று</string>
+    <string name="action_save_all">கோப்புறையில் சேமி</string>
+    <string name="action_share_all">அனைத்தையும் பகிர்</string>
+    <string name="image_to_pdf_pick_subtitle">PDF-ஆக மாற்ற ஒன்று அல்லது பல JPG, PNG, WebP படங்களைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="compress_pdf_pick_subtitle">அளவைக் குறைக்க சாதனத்தில் உள்ள PDF-ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="merge_pdf_pick_subtitle">ஒன்றாக இணைக்க இரண்டு அல்லது அதற்கு மேற்பட்ட PDF-களைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="split_pdf_pick_subtitle">பக்கங்களைப் பிரிக்க ஒரு PDF-ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="pdf_to_image_pick_subtitle">பக்கங்களை JPG அல்லது PNG படங்களாக மாற்ற PDF-ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="status_loading_pdf">PDF படிக்கப்படுகிறது…</string>
+    <string name="status_loading_files">கோப்புகள் ஏற்றப்படுகின்றன…</string>
+    <string name="label_page_count_format">%1$d பக்கங்கள்</string>
+    <string name="label_single_page">1 பக்கம்</string>
+    <string name="label_selected_images_count">படங்கள் (%1$d)</string>
+    <string name="label_selected_pdfs_count">PDF (%1$d)</string>
+    <string name="label_page_size">பக்க அளவு</string>
+    <string name="label_orientation">திசை</string>
+    <string name="label_fit_image_orientation_note">ஒவ்வொரு படத்தின் அளவிற்கேற்ப பக்கங்கள் தானாக அமையும்.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">பட அளவு</string>
+    <string name="orientation_portrait">நெடுக்கு</string>
+    <string name="orientation_landscape">குறுக்கு</string>
+    <string name="action_create_pdf">PDF உருவாக்கு</string>
+    <string name="status_creating_pdf">PDF உருவாகிறது…</string>
+    <string name="label_pdf_compression_level">சுருக்க நிலை</string>
+    <string name="compress_pdf_low_hint">அதிகத் தெளிவுடன் லேசான சுருக்கம்</string>
+    <string name="compress_pdf_medium_hint">சமச்சீர் அளவு மற்றும் தரம்</string>
+    <string name="compress_pdf_high_hint">குறைந்த அளவிற்கு அதிகபட்ச சுருக்கம்</string>
+    <string name="action_compress_pdf">PDF-ஐச் சுருக்கு</string>
+    <string name="status_compressing_pdf">PDF சுருக்கப்படுகிறது…</string>
+    <string name="label_compressed_pdf_size">சுருக்கிய அளவு</string>
+    <string name="label_pdf_already_optimized_note">கோப்பு ஏற்கனவே சிறியது; மேம்படுத்தப்பட்ட நகல் உருவாக்கப்பட்டது.</string>
+    <string name="action_merge_pdfs">PDF இணை</string>
+    <string name="status_merging_pdfs">PDF இணைக்கப்படுகிறது…</string>
+    <string name="label_merged_pdf_size">இணைத்த அளவு</string>
+    <string name="error_merge_minimum_two">இணைக்க குறைந்தது 2 PDF கோப்புகளைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="label_split_mode">பிரிக்கும் முறை</string>
+    <string name="split_mode_extract">பக்கங்களை எடு</string>
+    <string name="split_mode_separate">தனிக் கோப்புகள்</string>
+    <string name="label_page_selection">பக்கத் தேர்வு (1–%1$d)</string>
+    <string name="hint_page_selection">எ.கா. 1-3, 5</string>
+    <string name="action_select_all">அனைத்தும்</string>
+    <string name="action_select_odd">ஒற்றை</string>
+    <string name="action_select_even">இரட்டை</string>
+    <string name="label_pages_per_file">கோப்பிற்குப் பக்கங்கள்</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">PDF பிரி</string>
+    <string name="status_splitting_pdf">PDF பிரிக்கப்படுகிறது…</string>
+    <string name="label_output_files_count">உருவான கோப்புகள் (%1$d)</string>
+    <string name="label_render_pages">மாற்ற வேண்டிய பக்கங்கள்</string>
+    <string name="mode_all_pages">எல்லா பக்கங்களும்</string>
+    <string name="mode_custom_pages">தனி வரம்பு</string>
+    <string name="label_output_image_format">வெளியீட்டு பட வடிவம்</string>
+    <string name="action_convert_to_images">படங்களாக மாற்று</string>
+    <string name="status_rendering_pages">பக்கங்கள் மாற்றப்படுகின்றன…</string>
+    <string name="label_rendered_images_count">உருவான படங்கள் (%1$d)</string>
+    <string name="status_saved_folder_success">தேர்ந்தெடுத்த கோப்புறையில் %1$d கோப்புகள் சேமிக்கப்பட்டன.</string>
+    <string name="error_no_share_pdf_app">இந்தக் கோப்பைப் பகிர செயலி இல்லை.</string>
+    <string name="error_encrypted_pdf">கடவுச்சொல் பாதுகாக்கப்பட்ட PDF-ஐச் செயலாக்க முடியாது.</string>
+    <string name="error_invalid_pages_per_file">1 முதல் %1$d வரையிலான சரியான எண்ணை உள்ளிடவும்.</string>
+    <string name="cd_move_up">மேலே நகர்த்து</string>
+    <string name="cd_move_down">கீழே நகர்த்து</string>
+    <string name="cd_remove_item">நீக்கு</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">படம் → PDF</string>
+    <string name="tool_image_to_pdf_desc">ஒன்று அல்லது பல படங்களை PDF ஆவணமாக இணைக்கவும்.</string>
+    <string name="tool_compress_pdf_title">PDF சுருக்கு</string>
+    <string name="tool_compress_pdf_desc">தெளிவைக் குறைக்காமல் PDF அளவைக் குறைக்கவும்.</string>
+    <string name="tool_merge_pdf_title">PDF இணை</string>
+    <string name="tool_merge_pdf_desc">பல PDF கோப்புகளை ஒரே ஆவணமாக இணைக்கவும்.</string>
+    <string name="tool_split_pdf_title">PDF பிரி</string>
+    <string name="tool_split_pdf_desc">குறிப்பிட்ட பக்கங்களைப் புதிய PDF-ஆகப் பிரிக்கவும்.</string>
+    <string name="tool_pdf_to_image_title">PDF → படம்</string>
+    <string name="tool_pdf_to_image_desc">PDF பக்கங்களைத் தனிப் படக் கோப்புகளாக மாற்றவும்.</string>
+    <string name="tool_sign_on_pdf_title">PDF கையொப்பம்</string>
+    <string name="tool_sign_on_pdf_desc">கையொப்பம் வரைந்து அல்லது பதிவேற்றி எந்தப் பக்கத்திலும் வைக்கவும்.</string>
+    <string name="tool_compress_image_title">படம் சுருக்கு</string>
+    <string name="tool_compress_image_desc">தரம் அல்லது இலக்கு அளவிற்கு ஏற்ப படத்தைக் குறைக்கவும்.</string>
+    <string name="tool_resize_image_title">பட அளவு மாற்று</string>
+    <string name="tool_resize_image_desc">பிக்சல் அல்லது பரிந்துரை அளவுகளில் படத்தை மாற்றவும்.</string>
+    <string name="tool_crop_image_title">படம் வெட்டு</string>
+    <string name="tool_crop_image_desc">விருப்பப்படி அல்லது நிலையான விகிதத்தில் வெட்டவும்.</string>
+    <string name="tool_convert_image_format_title">வடிவம் மாற்று</string>
+    <string name="tool_convert_image_format_desc">JPEG, PNG மற்றும் WEBP இடையே மாற்றவும்.</string>
+    <string name="tool_passport_photo_signature_title">பாஸ்போர்ட் படம் &amp; கையொப்பம்</string>
+    <string name="tool_passport_photo_signature_desc">ID புகைப்படம் மற்றும் கையொப்பங்களைத் தயாராக்கவும்.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">பாஸ்போர்ட் (600×600)</string>
+    <string name="resize_preset_signature">கையொப்பம் (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">விருப்பம்</string>
+    <string name="passport_preset_square">பாஸ்போர்ட் (600×600)</string>
+    <string name="passport_preset_id">ID படம் (413×531)</string>
+    <string name="passport_preset_stamp">ஸ்டாம்ப் (236×295)</string>
+    <string name="passport_preset_signature">கையொப்பம் (300×100)</string>
+    <string name="passport_preset_compact_sign">சிறிய கையொப்பம் (256×64)</string>
+    <string name="split_chunk_single_page">1 பக்/கோப்பு</string>
+    <string name="split_chunk_multi_pages">%1$d பக்/கோப்பு</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">தேர்ந்தெடுத்த படத்தைத் திறக்க முடியவில்லை.</string>
+    <string name="error_open_images">தேர்ந்தெடுத்த படங்களைத் திறக்க முடியவில்லை.</string>
+    <string name="error_open_pdf">தேர்ந்தெடுத்த PDF-ஐப் படிக்க முடியவில்லை.</string>
+    <string name="error_process_image_failed">படத்தைச் செயலாக்க முடியவில்லை.</string>
+    <string name="error_process_pdf_failed">PDF-ஐச் செயலாக்க முடியவில்லை.</string>
+    <string name="error_save_failed">கோப்பைச் சேமிக்க முடியவில்லை.</string>
+    <string name="error_invalid_page_selection">தவறான பக்கத் தேர்வு.</string>
+    <string name="error_page_range_no_pages">PDF-ல் படிக்கக்கூடிய பக்கங்கள் இல்லை.</string>
+    <string name="error_page_range_empty">குறைந்தது ஒரு பக்கம் அல்லது வரம்பை உள்ளிடவும் (எ.கா. 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">காலியான காற்புள்ளிகளை நீக்கவும்.</string>
+    <string name="error_page_range_invalid_format">தவறான வரம்பு \'%1$s\'. 1-3 போல உள்ளிடவும்.</string>
+    <string name="error_page_range_invalid_numbers">வரம்பு \'%1$s\'-ல் தவறான எண்கள்.</string>
+    <string name="error_page_range_out_of_bounds">வரம்பு \'%1$s\' எல்லைக்கு வெளியே (1–%2$d).</string>
+    <string name="error_page_range_inverted">வரம்பு \'%1$s\'-ன் தொடக்கம் முடிவை விட சிறியதாக இருக்க வேண்டும்.</string>
+    <string name="error_page_range_invalid_number">தவறான பக்க எண் \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">பக்கம் %1$s எல்லைக்கு வெளியே (1–%2$d).</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">பதிவிறக்கு</string>
+    <string name="action_download_all">அனைத்தும் பதிவிறக்கு</string>
+    <string name="action_push_open">திற / அனுப்பு</string>
+    <string name="action_start_fresh">புதிதாகத் தொடங்கு</string>
+    <string name="completion_sheet_title">வெளியீடு தயார்</string>
+    <string name="status_ready_to_download">பதிவிறக்கத் தயார்</string>
+    <string name="status_downloading_output">கோப்பு சேமிக்கப்படுகிறது…</string>
+    <string name="status_downloading_all_outputs">கோப்புகள் சேமிக்கப்படுகின்றன…</string>
+    <string name="status_downloading_hint">அசலை மாற்றாமல் புதிய நகல் சேமிக்கப்படுகிறது.</string>
+    <string name="status_downloaded_title">பதிவிறக்கம் முடிந்தது</string>
+    <string name="label_output_file_name">கோப்புப் பெயர்</string>
+    <string name="chooser_open_push_title">திற அல்லது அனுப்பு</string>
+    <string name="chooser_share_file_title">கோப்பைப் பகிர்</string>
+    <string name="error_no_open_app">இந்தக் கோப்பைத் திறக்க செயலி இல்லை.</string>
+    <string name="cd_open_push_item">திற அல்லது அனுப்பு</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">அசலை மாற்றாமல் கையொப்பமிட ஒரு PDF-ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="label_target_page">இலக்குப் பக்கம்</string>
+    <string name="label_page_of_total">பக்கம் %1$d / %2$d</string>
+    <string name="cd_previous_page">முந்தைய பக்கம்</string>
+    <string name="cd_next_page">அடுத்த பக்கம்</string>
+    <string name="status_loading_page_preview">முன்னோட்டம் ஏற்றப்படுகிறது…</string>
+    <string name="cd_pdf_page_preview">PDF பக்க முன்னோட்டம்</string>
+    <string name="label_signature_placement_hint">பக்கத்தில் கையொப்பத்தை இழுத்து வைத்து கீழே அளவை மாற்றவும்.</string>
+    <string name="label_signature_size">கையொப்ப அகலம்: %1$d%%</string>
+    <string name="label_signature_input_mode">கையொப்ப முறை</string>
+    <string name="sign_mode_draw">கையொப்பம் வரை</string>
+    <string name="sign_mode_upload">படம் பதிவேற்று</string>
+    <string name="label_draw_signature_hint">கீழே உள்ள பெட்டியில் கையொப்பமிடுங்கள்</string>
+    <string name="label_ink_color">மை நிறம்</string>
+    <string name="ink_color_black">கருப்பு</string>
+    <string name="ink_color_blue">நீலம்</string>
+    <string name="ink_color_red">சிவப்பு</string>
+    <string name="action_undo">செயல்தவிர்</string>
+    <string name="action_clear">அழி</string>
+    <string name="action_pick_signature_image">கையொப்பப் படம் தேர்</string>
+    <string name="action_change_signature_image">படம் மாற்று</string>
+    <string name="sign_image_pick_subtitle">ஒளிபுகும் PNG அல்லது கையொப்பப் படத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="cd_signature_image_preview">கையொப்ப முன்னோட்டம்</string>
+    <string name="action_apply_signature">கையொப்பம் சேர்</string>
+    <string name="status_applying_signature">PDF-ல் கையொப்பம் சேர்க்கப்படுகிறது…</string>
+    <string name="label_signed_pdf_size">கையொப்பமிட்ட PDF அளவு</string>
+    <string name="label_signed_page_note">பக்கம் %1$d-ல் கையொப்பமிடப்பட்டது</string>
+    <string name="error_no_signature_provided">முதலில் கையொப்பத்தை வரையவும் அல்லது படம் பதிவேற்றவும்.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">வரலாறு</string>
+    <string name="history_action_clear">அழி</string>
+    <string name="history_clear_confirm_title">வரலாற்றை அழிக்கவா?</string>
+    <string name="history_clear_confirm_message">DocuMate-ன் சமீபத்திய பட்டியலை நீக்கும்; சாதனத்தில் சேமித்த கோப்புகள் நீக்கப்படாது.</string>
+    <string name="history_clear_confirm_action">வரலாற்றை அழி</string>
+    <string name="action_cancel">ரத்து</string>
+    <string name="history_empty_title">சமீபத்திய கோப்புகள் இல்லை</string>
+    <string name="history_empty_subtitle">செயலாக்கிய, சேமித்த அல்லது பகிர்ந்த கோப்புகள் இங்கே தோன்றும்.</string>
+    <string name="history_status_processed">செயலாக்கப்பட்டது</string>
+    <string name="history_status_saved">சேமிக்கப்பட்டது</string>
+    <string name="history_status_shared">பகிரப்பட்டது</string>
+    <string name="history_action_open_with">திற</string>
+    <string name="history_error_file_unavailable">இந்தக் கோப்பு இல்லை அல்லது நீக்கப்பட்டுவிட்டது.</string>
+    <string name="history_error_open_failed">வெளிச் செயலியில் இந்தக் கோப்பைத் திறக்க முடியவில்லை.</string>
+    <string name="history_error_share_failed">இந்தக் கோப்பைப் பகிர செயலி இல்லை.</string>
+</resources>

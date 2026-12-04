@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_tools">工具</string>
+    <string name="nav_history">历史</string>
+    <string name="nav_settings">设置</string>
+    <string name="cd_navigate_back">返回</string>
+    <string name="cd_documate_logo">DocuMate 图标</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">搜索工具…</string>
+    <string name="cd_clear_search">清除搜索</string>
+    <string name="no_matching_tools">未找到匹配的工具。</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">图片</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF 与图片工具</string>
+    <string name="home_prompt_heading">今天需要处理什么？</string>
+    <string name="home_utility_banner_subtitle">轻松压缩、转换、调整尺寸、合并、拆分和签署文件。</string>
+    <string name="home_tools_count_format">%1$d 个工具</string>
+    <string name="home_section_pdf_tools">PDF 工具</string>
+    <string name="home_section_image_tools">图片工具</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">工具</string>
+    <string name="section_pdf_tools">PDF 工具</string>
+    <string name="section_image_tools">图片工具</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">设置</string>
+    <string name="settings_section_preferences">偏好设置</string>
+    <string name="settings_section_legal_support">法律与支持</string>
+    <string name="settings_language_label">语言</string>
+    <string name="settings_language_subtitle">选择应用语言</string>
+    <string name="settings_language_dialog_title">选择语言</string>
+    <string name="settings_theme_label">主题</string>
+    <string name="settings_theme_subtitle">选择界面外观</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_privacy_policy_label">隐私政策</string>
+    <string name="settings_privacy_policy_subtitle">您的文件如何被处理</string>
+    <string name="settings_terms_label">服务条款</string>
+    <string name="settings_terms_subtitle">应用使用条款</string>
+    <string name="settings_share_app_label">分享应用</string>
+    <string name="settings_share_app_subtitle">向好友推荐 DocuMate</string>
+    <string name="settings_rate_app_label">评价应用</string>
+    <string name="settings_rate_app_subtitle">在 Google Play 评分</string>
+    <string name="settings_about_app_label">关于应用</string>
+    <string name="settings_about_app_subtitle">版本 %1$s</string>
+    <string name="action_close">关闭</string>
+    <string name="privacy_policy_body">DocuMate 直接在您的设备上处理所有文档。\n\n1. 本地处理：所有 PDF 和图片功能（压缩、调尺寸、裁剪、格式转换、合并、拆分、渲染和签名）均在手机或平板上完成。\n\n2. 无需登录或上传：DocuMate 不需要账号，不收集个人资料，也不会将文件上传到外部服务器。\n\n3. 安全访问：原始文件不会被修改，新文件仅保存到您指定的位置。\n\n4. 临时文件：处理期间保存在私有缓存中的临时副本会在使用后自动清理。</string>
+    <string name="terms_conditions_body">使用 DocuMate 即表示您同意以下条款：\n\n1. 应用用途：DocuMate 提供用于编辑和整理设备内文档与图片的工具。\n\n2. 原文件保护：本应用会生成新文件而不覆盖原件。删除原文件前请先确认输出效果。\n\n3. 官方规格核对：准备证件照、签名或表单 PDF 时，请按提交机构要求核对像素与文件大小。\n\n4. 可用性：本应用按现状提供，不保证所有第三方格式的兼容性。</string>
+    <string name="about_app_overview">DocuMate 助您在设备上轻松完成日常 PDF 和图片处理任务。</string>
+    <string name="about_version_format">版本 %1$s</string>
+    <string name="share_app_chooser_title">分享 DocuMate</string>
+    <string name="share_app_message">推荐日常 PDF 和图片处理工具 DocuMate：https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">当前设备无法使用 Google Play 商店或浏览器。</string>
+    <string name="share_app_unavailable_message">当前设备没有可用于分享的应用。</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">工作区</string>
+    <string name="workspace_shell_placeholder">已准备好选择文件。</string>
+    <string name="workspace_supported_inputs">支持格式</string>
+    <string name="workspace_output_format">默认输出</string>
+    <string name="workspace_input_mode_multiple">单个或多个文件</string>
+    <string name="workspace_input_mode_single">单个文件</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">选择图片</string>
+    <string name="action_change_image">更换</string>
+    <string name="action_save">保存</string>
+    <string name="action_share">分享</string>
+    <string name="compress_pick_subtitle">选择 JPG、JPEG 或 PNG 图片，原图不会被修改。</string>
+    <string name="resize_pick_subtitle">选择图片查看分辨率并安全调整大小。</string>
+    <string name="crop_pick_subtitle">选择图片进行自由裁剪或按比例裁剪。</string>
+    <string name="convert_pick_subtitle">选择 JPG、PNG 或 WebP 图片转换为其他格式。</string>
+    <string name="passport_pick_subtitle">选择证件照或签名图片以调整尺寸和文件大小。</string>
+    <string name="label_original_size">原始大小</string>
+    <string name="label_original_dimensions">尺寸</string>
+    <string name="label_compressed_size">压缩后大小</string>
+    <string name="label_resized_size">新文件大小</string>
+    <string name="label_cropped_size">裁剪后大小</string>
+    <string name="label_converted_size">转换后大小</string>
+    <string name="label_output_size">输出大小</string>
+    <string name="label_new_dimensions">新尺寸</string>
+    <string name="label_cropped_dimensions">裁剪尺寸</string>
+    <string name="label_compression_mode">压缩模式</string>
+    <string name="mode_quality">画质</string>
+    <string name="mode_target_size">目标大小</string>
+    <string name="preset_low">低</string>
+    <string name="preset_medium">中</string>
+    <string name="preset_high">高</string>
+    <string name="label_fine_quality">精细画质：%1$d%%</string>
+    <string name="label_target_size_input">目标大小</string>
+    <string name="hint_target_size">例如 200</string>
+    <string name="action_compress_image">压缩图片</string>
+    <string name="status_compressing">正在压缩图片…</string>
+    <string name="label_resize_dimensions">目标尺寸 (px)</string>
+    <string name="label_width_px">宽度 (px)</string>
+    <string name="label_height_px">高度 (px)</string>
+    <string name="label_lock_aspect_ratio">锁定宽高比</string>
+    <string name="label_resize_presets">常用预设</string>
+    <string name="action_resize_image">调整尺寸</string>
+    <string name="status_resizing">正在调整尺寸…</string>
+    <string name="label_crop_aspect_ratio">宽高比</string>
+    <string name="label_crop_hint">拖动边角调整大小，或拖动内部移动选区</string>
+    <string name="label_crop_selection_px">选区：%1$d × %2$d px</string>
+    <string name="action_reset_crop">重置</string>
+    <string name="action_crop_image">裁剪图片</string>
+    <string name="status_cropping">正在裁剪…</string>
+    <string name="label_source_format">原格式：%1$s</string>
+    <string name="label_target_format">目标格式</string>
+    <string name="label_conversion_quality">编码画质：%1$d%%</string>
+    <string name="label_png_lossless_note">PNG 采用无损压缩并保留透明通道。</string>
+    <string name="action_convert_image">转换格式</string>
+    <string name="status_converting">正在转换格式…</string>
+    <string name="label_passport_presets">证件照与签名预设</string>
+    <string name="label_framing_mode">构图方式</string>
+    <string name="framing_center_crop">居中裁剪</string>
+    <string name="framing_fit_white">白底居中</string>
+    <string name="label_limit_file_size">限制输出大小</string>
+    <string name="action_prepare_passport">制作证件照 / 签名</string>
+    <string name="status_preparing_passport">正在生成图片…</string>
+    <string name="passport_spec_notice">不同考试与证件要求不同，请按官方说明填写所需宽高和文件大小。</string>
+    <string name="status_loading_image">正在加载图片…</string>
+    <string name="status_saved_success">已保存副本：%1$s (%2$s)</string>
+    <string name="error_invalid_target_size">请输入大于 0 的有效大小。</string>
+    <string name="error_invalid_dimensions">请输入 1 到 8192 px 之间的宽高。</string>
+    <string name="error_no_share_app">没有可用于分享此图片的应用。</string>
+    <string name="cd_selected_image_preview">已选图片预览</string>
+    <string name="cd_output_image_preview">处理后图片预览</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">选择 PDF</string>
+    <string name="action_select_pdfs">选择多个 PDF</string>
+    <string name="action_add_pdfs">添加 PDF</string>
+    <string name="action_select_images">选择图片</string>
+    <string name="action_add_images">添加图片</string>
+    <string name="action_change_pdf">更换</string>
+    <string name="action_save_all">保存到文件夹</string>
+    <string name="action_share_all">分享全部</string>
+    <string name="image_to_pdf_pick_subtitle">选择一张或多张 JPG、PNG、WebP 图片合成为 PDF。</string>
+    <string name="compress_pdf_pick_subtitle">选择设备上的 PDF 文件以减小体积。</string>
+    <string name="merge_pdf_pick_subtitle">选择两个或更多 PDF 文件按顺序合并。</string>
+    <string name="split_pdf_pick_subtitle">选择 PDF 文件以提取页面或拆分为多个文件。</string>
+    <string name="pdf_to_image_pick_subtitle">选择 PDF 文件将页面渲染为 JPG 或 PNG 图片。</string>
+    <string name="status_loading_pdf">正在读取 PDF…</string>
+    <string name="status_loading_files">正在加载文件…</string>
+    <string name="label_page_count_format">%1$d 页</string>
+    <string name="label_single_page">1 页</string>
+    <string name="label_selected_images_count">已选图片 (%1$d)</string>
+    <string name="label_selected_pdfs_count">已选 PDF (%1$d)</string>
+    <string name="label_page_size">页面大小</string>
+    <string name="label_orientation">方向</string>
+    <string name="label_fit_image_orientation_note">页面将自动适配每张图片的尺寸。</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">适应图片</string>
+    <string name="orientation_portrait">纵向</string>
+    <string name="orientation_landscape">横向</string>
+    <string name="action_create_pdf">生成 PDF</string>
+    <string name="status_creating_pdf">正在生成 PDF…</string>
+    <string name="label_pdf_compression_level">压缩级别</string>
+    <string name="compress_pdf_low_hint">轻度压缩，清晰度高</string>
+    <string name="compress_pdf_medium_hint">体积与画质均衡</string>
+    <string name="compress_pdf_high_hint">最大程度减小体积</string>
+    <string name="action_compress_pdf">压缩 PDF</string>
+    <string name="status_compressing_pdf">正在压缩 PDF…</string>
+    <string name="label_compressed_pdf_size">压缩后大小</string>
+    <string name="label_pdf_already_optimized_note">文件已较紧凑，已生成优化副本。</string>
+    <string name="action_merge_pdfs">合并 PDF</string>
+    <string name="status_merging_pdfs">正在合并 PDF…</string>
+    <string name="label_merged_pdf_size">合并后大小</string>
+    <string name="error_merge_minimum_two">请至少选择 2 个 PDF 文件进行合并。</string>
+    <string name="label_split_mode">拆分模式</string>
+    <string name="split_mode_extract">提取页面</string>
+    <string name="split_mode_separate">拆分文件</string>
+    <string name="label_page_selection">选择页码 (1–%1$d)</string>
+    <string name="hint_page_selection">例如 1-3, 5</string>
+    <string name="action_select_all">全选</string>
+    <string name="action_select_odd">奇数页</string>
+    <string name="action_select_even">偶数页</string>
+    <string name="label_pages_per_file">每个文件页数</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">拆分 PDF</string>
+    <string name="status_splitting_pdf">正在拆分 PDF…</string>
+    <string name="label_output_files_count">已生成文件 (%1$d)</string>
+    <string name="label_render_pages">要转换的页面</string>
+    <string name="mode_all_pages">全部页面</string>
+    <string name="mode_custom_pages">自定义范围</string>
+    <string name="label_output_image_format">输出图片格式</string>
+    <string name="action_convert_to_images">转换为图片</string>
+    <string name="status_rendering_pages">正在渲染页面…</string>
+    <string name="label_rendered_images_count">已生成图片 (%1$d)</string>
+    <string name="status_saved_folder_success">已保存 %1$d 个文件到所选文件夹。</string>
+    <string name="error_no_share_pdf_app">没有可用于分享此文件的应用。</string>
+    <string name="error_encrypted_pdf">无法处理受密码保护的 PDF。</string>
+    <string name="error_invalid_pages_per_file">请输入 1 到 %1$d 之间的有效页数。</string>
+    <string name="cd_move_up">上移</string>
+    <string name="cd_move_down">下移</string>
+    <string name="cd_remove_item">移除</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">图片转 PDF</string>
+    <string name="tool_image_to_pdf_desc">将一张或多张图片合成为 PDF 文档。</string>
+    <string name="tool_compress_pdf_title">压缩 PDF</string>
+    <string name="tool_compress_pdf_desc">在保持清晰可读的同时减小 PDF 体积。</string>
+    <string name="tool_merge_pdf_title">合并 PDF</string>
+    <string name="tool_merge_pdf_desc">将多个 PDF 按顺序合并为一个文档。</string>
+    <string name="tool_split_pdf_title">拆分 PDF</string>
+    <string name="tool_split_pdf_desc">提取指定页码或范围生成新 PDF。</string>
+    <string name="tool_pdf_to_image_title">PDF 转图片</string>
+    <string name="tool_pdf_to_image_desc">将 PDF 页面导出为独立图片文件。</string>
+    <string name="tool_sign_on_pdf_title">PDF 签名</string>
+    <string name="tool_sign_on_pdf_desc">手写或上传签名并放到任意页面。</string>
+    <string name="tool_compress_image_title">压缩图片</string>
+    <string name="tool_compress_image_desc">通过画质或目标大小减小图片体积。</string>
+    <string name="tool_resize_image_title">调整图片尺寸</string>
+    <string name="tool_resize_image_desc">按精确像素或常用预设缩放图片。</string>
+    <string name="tool_crop_image_title">裁剪图片</string>
+    <string name="tool_crop_image_desc">自由或按固定比例裁剪图片区域。</string>
+    <string name="tool_convert_image_format_title">转换图片格式</string>
+    <string name="tool_convert_image_format_desc">在 JPEG、PNG 和 WEBP 之间转换。</string>
+    <string name="tool_passport_photo_signature_title">证件照与签名</string>
+    <string name="tool_passport_photo_signature_desc">快速制作标准证件照和签名图。</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">护照 (600×600)</string>
+    <string name="resize_preset_signature">签名 (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">自由</string>
+    <string name="passport_preset_square">护照 (600×600)</string>
+    <string name="passport_preset_id">证件照 (413×531)</string>
+    <string name="passport_preset_stamp">印章 (236×295)</string>
+    <string name="passport_preset_signature">签名 (300×100)</string>
+    <string name="passport_preset_compact_sign">小号签名 (256×64)</string>
+    <string name="split_chunk_single_page">1页/文件</string>
+    <string name="split_chunk_multi_pages">%1$d页/文件</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">无法打开所选图片。</string>
+    <string name="error_open_images">无法打开所选图片。</string>
+    <string name="error_open_pdf">无法读取所选 PDF。</string>
+    <string name="error_process_image_failed">无法处理图片。</string>
+    <string name="error_process_pdf_failed">无法处理 PDF。</string>
+    <string name="error_save_failed">无法保存输出文件。</string>
+    <string name="error_invalid_page_selection">页码选择无效。</string>
+    <string name="error_page_range_no_pages">PDF 没有可读取的页面。</string>
+    <string name="error_page_range_empty">请至少输入一个页码或范围（如 1-3, 5）。</string>
+    <string name="error_page_range_empty_comma">请删除多余的逗号。</string>
+    <string name="error_page_range_invalid_format">无效范围 \'%1$s\'，请使用 1-3 格式。</string>
+    <string name="error_page_range_invalid_numbers">范围 \'%1$s\' 中包含无效数字。</string>
+    <string name="error_page_range_out_of_bounds">范围 \'%1$s\' 超出边界（1–%2$d）。</string>
+    <string name="error_page_range_inverted">范围 \'%1$s\' 的起始页不能大于结束页。</string>
+    <string name="error_page_range_invalid_number">无效页码 \'%1$s\'。</string>
+    <string name="error_page_range_page_out_of_bounds">页码 %1$s 超出边界（1–%2$d）。</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">下载</string>
+    <string name="action_download_all">全部下载</string>
+    <string name="action_push_open">打开 / 发送</string>
+    <string name="action_start_fresh">重新开始</string>
+    <string name="completion_sheet_title">输出已就绪</string>
+    <string name="status_ready_to_download">准备下载</string>
+    <string name="status_downloading_output">正在保存文件…</string>
+    <string name="status_downloading_all_outputs">正在保存多个文件…</string>
+    <string name="status_downloading_hint">正在保存本地副本，不会更改原文件。</string>
+    <string name="status_downloaded_title">下载完成</string>
+    <string name="label_output_file_name">文件名</string>
+    <string name="chooser_open_push_title">打开或发送文件</string>
+    <string name="chooser_share_file_title">分享文件</string>
+    <string name="error_no_open_app">没有可用于打开此文件的应用。</string>
+    <string name="cd_open_push_item">打开或发送文件</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">选择 PDF 文档并在任意页面添加签名，原文件保持不变。</string>
+    <string name="label_target_page">目标页面</string>
+    <string name="label_page_of_total">第 %1$d / %2$d 页</string>
+    <string name="cd_previous_page">上一页</string>
+    <string name="cd_next_page">下一页</string>
+    <string name="status_loading_page_preview">正在加载预览…</string>
+    <string name="cd_pdf_page_preview">PDF 页面预览</string>
+    <string name="label_signature_placement_hint">在页面上拖动签名调整位置，并在下方调整大小。</string>
+    <string name="label_signature_size">签名宽度：%1$d%%</string>
+    <string name="label_signature_input_mode">签名方式</string>
+    <string name="sign_mode_draw">手写签名</string>
+    <string name="sign_mode_upload">上传图片</string>
+    <string name="label_draw_signature_hint">请在下方框内签名</string>
+    <string name="label_ink_color">墨水颜色</string>
+    <string name="ink_color_black">黑色</string>
+    <string name="ink_color_blue">深蓝</string>
+    <string name="ink_color_red">红色</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_clear">清除</string>
+    <string name="action_pick_signature_image">选择签名图片</string>
+    <string name="action_change_signature_image">更换图片</string>
+    <string name="sign_image_pick_subtitle">选择透明 PNG 或签名照片。</string>
+    <string name="cd_signature_image_preview">签名预览</string>
+    <string name="action_apply_signature">应用签名</string>
+    <string name="status_applying_signature">正在将签名写入 PDF…</string>
+    <string name="label_signed_pdf_size">签名后 PDF 大小</string>
+    <string name="label_signed_page_note">已在第 %1$d 页签名</string>
+    <string name="error_no_signature_provided">请先手写签名或上传签名图片。</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">历史</string>
+    <string name="history_action_clear">清空</string>
+    <string name="history_clear_confirm_title">清空最近历史？</string>
+    <string name="history_clear_confirm_message">这将清除 DocuMate 中的最近记录，但不会删除已保存到设备文件夹的文件。</string>
+    <string name="history_clear_confirm_action">清空历史</string>
+    <string name="action_cancel">取消</string>
+    <string name="history_empty_title">暂无最近文件</string>
+    <string name="history_empty_subtitle">您处理、保存或分享的文件将显示在这里。</string>
+    <string name="history_status_processed">已处理</string>
+    <string name="history_status_saved">已保存</string>
+    <string name="history_status_shared">已分享</string>
+    <string name="history_action_open_with">打开</string>
+    <string name="history_error_file_unavailable">此文件已不可用或已被移除。</string>
+    <string name="history_error_open_failed">无法用外部应用打开此文件。</string>
+    <string name="history_error_share_failed">没有可用于分享此文件的应用。</string>
+</resources>

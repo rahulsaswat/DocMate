@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">홈</string>
+    <string name="nav_tools">도구</string>
+    <string name="nav_history">기록</string>
+    <string name="nav_settings">설정</string>
+    <string name="cd_navigate_back">뒤로</string>
+    <string name="cd_documate_logo">DocuMate 로고</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">도구 검색…</string>
+    <string name="cd_clear_search">검색 지우기</string>
+    <string name="no_matching_tools">일치하는 도구가 없습니다.</string>
+    <string name="filter_all">전체</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">이미지</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF 및 이미지 도구</string>
+    <string name="home_prompt_heading">어떤 작업을 하시겠어요?</string>
+    <string name="home_utility_banner_subtitle">파일을 압축, 변환, 크기 조정, 병합, 분할 및 서명하세요.</string>
+    <string name="home_tools_count_format">도구 %1$d개</string>
+    <string name="home_section_pdf_tools">PDF 도구</string>
+    <string name="home_section_image_tools">이미지 도구</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">도구</string>
+    <string name="section_pdf_tools">PDF 도구</string>
+    <string name="section_image_tools">이미지 도구</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">설정</string>
+    <string name="settings_section_preferences">환경설정</string>
+    <string name="settings_section_legal_support">약관 및 지원</string>
+    <string name="settings_language_label">언어</string>
+    <string name="settings_language_subtitle">앱 언어 선택</string>
+    <string name="settings_language_dialog_title">언어 선택</string>
+    <string name="settings_theme_label">테마</string>
+    <string name="settings_theme_subtitle">화면 스타일 선택</string>
+    <string name="settings_theme_light">라이트</string>
+    <string name="settings_theme_dark">다크</string>
+    <string name="settings_theme_system">시스템 기본</string>
+    <string name="settings_privacy_policy_label">개인정보 처리방침</string>
+    <string name="settings_privacy_policy_subtitle">파일 처리 방식</string>
+    <string name="settings_terms_label">이용약관</string>
+    <string name="settings_terms_subtitle">앱 사용 약관</string>
+    <string name="settings_share_app_label">앱 공유</string>
+    <string name="settings_share_app_subtitle">DocuMate 추천하기</string>
+    <string name="settings_rate_app_label">앱 평가</string>
+    <string name="settings_rate_app_subtitle">Google Play에서 평가</string>
+    <string name="settings_about_app_label">앱 정보</string>
+    <string name="settings_about_app_subtitle">버전 %1$s</string>
+    <string name="action_close">닫기</string>
+    <string name="privacy_policy_body">DocuMate는 모든 문서를 기기에서 직접 처리합니다.\n\n1. 기기 내 처리: 모든 PDF 및 이미지 도구는 휴대폰이나 태블릿에서 직접 실행됩니다.\n\n2. 로그인 및 업로드 없음: 계정이 필요 없으며 개인정보를 수집하거나 외부 서버로 파일을 업로드하지 않습니다.\n\n3. 안전한 파일 접근: 원본 파일은 변경되지 않으며 선택한 위치에만 새 사본이 저장됩니다.\n\n4. 임시 파일: 작업 중 생성된 임시 캐시는 완료 후 자동으로 삭제됩니다.</string>
+    <string name="terms_conditions_body">DocuMate를 사용하면 다음 약관에 동의하게 됩니다:\n\n1. 앱 사용: 기기에 저장된 문서와 이미지를 편집 및 정리하는 도구를 제공합니다.\n\n2. 원본 보호: 원본을 덮어쓰지 않고 새 파일을 만듭니다. 원본 삭제 전 결과를 확인하세요.\n\n3. 제출 규격 확인: 여권 사진, 서명, 제출용 PDF는 접수 기관의 규격과 용량 제한을 확인하세요.\n\n4. 제공 형태: 타사 파일 형식에 대한 보증 없이 있는 그대로 제공됩니다.</string>
+    <string name="about_app_overview">DocuMate는 기기에서 일상적인 PDF 및 이미지 작업을 간편하게 처리하도록 도와줍니다.</string>
+    <string name="about_version_format">버전 %1$s</string>
+    <string name="share_app_chooser_title">DocuMate 공유</string>
+    <string name="share_app_message">일상적인 PDF 및 이미지 작업용 DocuMate를 확인해 보세요: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">이 기기에서 Google Play 스토어 또는 브라우저를 사용할 수 없습니다.</string>
+    <string name="share_app_unavailable_message">공유할 수 있는 앱이 없습니다.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">작업 공간</string>
+    <string name="workspace_shell_placeholder">파일 선택 준비 완료.</string>
+    <string name="workspace_supported_inputs">지원 형식</string>
+    <string name="workspace_output_format">기본 출력</string>
+    <string name="workspace_input_mode_multiple">1개 이상 파일</string>
+    <string name="workspace_input_mode_single">단일 파일</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">이미지 선택</string>
+    <string name="action_change_image">변경</string>
+    <string name="action_save">저장</string>
+    <string name="action_share">공유</string>
+    <string name="compress_pick_subtitle">JPG, JPEG 또는 PNG 이미지를 선택하세요. 원본은 수정되지 않습니다.</string>
+    <string name="resize_pick_subtitle">해상도를 확인하고 크기를 조절할 이미지를 선택하세요.</string>
+    <string name="crop_pick_subtitle">직접 자르거나 비율에 맞춰 자를 이미지를 선택하세요.</string>
+    <string name="convert_pick_subtitle">다른 형식으로 변환할 JPG, PNG 또는 WebP 이미지를 선택하세요.</string>
+    <string name="passport_pick_subtitle">규격과 용량을 맞출 사진이나 서명 이미지를 선택하세요.</string>
+    <string name="label_original_size">원본 크기</string>
+    <string name="label_original_dimensions">해상도</string>
+    <string name="label_compressed_size">압축 크기</string>
+    <string name="label_resized_size">새 파일 크기</string>
+    <string name="label_cropped_size">자른 크기</string>
+    <string name="label_converted_size">변환 크기</string>
+    <string name="label_output_size">출력 크기</string>
+    <string name="label_new_dimensions">새 해상도</string>
+    <string name="label_cropped_dimensions">자른 해상도</string>
+    <string name="label_compression_mode">압축 모드</string>
+    <string name="mode_quality">품질</string>
+    <string name="mode_target_size">목표 크기</string>
+    <string name="preset_low">낮음</string>
+    <string name="preset_medium">중간</string>
+    <string name="preset_high">높음</string>
+    <string name="label_fine_quality">세부 품질: %1$d%%</string>
+    <string name="label_target_size_input">목표 크기</string>
+    <string name="hint_target_size">예: 200</string>
+    <string name="action_compress_image">이미지 압축</string>
+    <string name="status_compressing">이미지 압축 중…</string>
+    <string name="label_resize_dimensions">목표 크기 (px)</string>
+    <string name="label_width_px">너비 (px)</string>
+    <string name="label_height_px">높이 (px)</string>
+    <string name="label_lock_aspect_ratio">비율 고정</string>
+    <string name="label_resize_presets">자주 쓰는 크기</string>
+    <string name="action_resize_image">크기 변경</string>
+    <string name="status_resizing">크기 변경 중…</string>
+    <string name="label_crop_aspect_ratio">비율</string>
+    <string name="label_crop_hint">모서리를 끌어 크기를 조절하거나 안쪽을 끌어 이동하세요</string>
+    <string name="label_crop_selection_px">선택 영역: %1$d × %2$d px</string>
+    <string name="action_reset_crop">초기화</string>
+    <string name="action_crop_image">이미지 자르기</string>
+    <string name="status_cropping">이미지 자르는 중…</string>
+    <string name="label_source_format">원본 형식: %1$s</string>
+    <string name="label_target_format">대상 형식</string>
+    <string name="label_conversion_quality">품질: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG는 투명도를 유지하며 무손실 압축을 사용합니다.</string>
+    <string name="action_convert_image">형식 변환</string>
+    <string name="status_converting">형식 변환 중…</string>
+    <string name="label_passport_presets">사진 및 서명 프리셋</string>
+    <string name="label_framing_mode">맞춤 방식</string>
+    <string name="framing_center_crop">가운데 자르기</string>
+    <string name="framing_fit_white">흰 배경 맞춤</string>
+    <string name="label_limit_file_size">파일 용량 제한</string>
+    <string name="action_prepare_passport">사진 / 서명 만들기</string>
+    <string name="status_preparing_passport">이미지 준비 중…</string>
+    <string name="passport_spec_notice">시험 및 제출 규격은 기관마다 다릅니다. 안내에 맞는 너비, 높이, 용량을 입력하세요.</string>
+    <string name="status_loading_image">이미지 불러오는 중…</string>
+    <string name="status_saved_success">저장 완료: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">0보다 큰 목표 크기를 입력하세요.</string>
+    <string name="error_invalid_dimensions">1~8192 px 사이의 너비와 높이를 입력하세요.</string>
+    <string name="error_no_share_app">이 이미지를 공유할 수 있는 앱이 없습니다.</string>
+    <string name="cd_selected_image_preview">선택한 이미지 미리보기</string>
+    <string name="cd_output_image_preview">처리된 이미지 미리보기</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">PDF 선택</string>
+    <string name="action_select_pdfs">PDF 선택</string>
+    <string name="action_add_pdfs">PDF 추가</string>
+    <string name="action_select_images">이미지 선택</string>
+    <string name="action_add_images">이미지 추가</string>
+    <string name="action_change_pdf">변경</string>
+    <string name="action_save_all">폴더에 저장</string>
+    <string name="action_share_all">모두 공유</string>
+    <string name="image_to_pdf_pick_subtitle">PDF로 합칠 JPG, PNG 또는 WebP 이미지를 선택하세요.</string>
+    <string name="compress_pdf_pick_subtitle">용량을 줄일 PDF 문서를 선택하세요.</string>
+    <string name="merge_pdf_pick_subtitle">하나로 합칠 2개 이상의 PDF 파일을 선택하세요.</string>
+    <string name="split_pdf_pick_subtitle">페이지를 추출하거나 나눌 PDF 문서를 선택하세요.</string>
+    <string name="pdf_to_image_pick_subtitle">JPG 또는 PNG 이미지로 변환할 PDF 문서를 선택하세요.</string>
+    <string name="status_loading_pdf">PDF 읽는 중…</string>
+    <string name="status_loading_files">파일 불러오는 중…</string>
+    <string name="label_page_count_format">%1$d페이지</string>
+    <string name="label_single_page">1페이지</string>
+    <string name="label_selected_images_count">선택한 이미지 (%1$d)</string>
+    <string name="label_selected_pdfs_count">선택한 PDF (%1$d)</string>
+    <string name="label_page_size">페이지 크기</string>
+    <string name="label_orientation">방향</string>
+    <string name="label_fit_image_orientation_note">각 이미지 크기에 맞춰 페이지 크기가 자동 설정됩니다.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">이미지 맞춤</string>
+    <string name="orientation_portrait">세로</string>
+    <string name="orientation_landscape">가로</string>
+    <string name="action_create_pdf">PDF 만들기</string>
+    <string name="status_creating_pdf">PDF 만드는 중…</string>
+    <string name="label_pdf_compression_level">압축 수준</string>
+    <string name="compress_pdf_low_hint">선명도를 유지하는 가벼운 압축</string>
+    <string name="compress_pdf_medium_hint">용량과 화질의 균형</string>
+    <string name="compress_pdf_high_hint">최대한 작은 파일 크기</string>
+    <string name="action_compress_pdf">PDF 압축</string>
+    <string name="status_compressing_pdf">PDF 압축 중…</string>
+    <string name="label_compressed_pdf_size">압축 크기</string>
+    <string name="label_pdf_already_optimized_note">이미 최적화된 파일이라 최적 사본을 생성했습니다.</string>
+    <string name="action_merge_pdfs">PDF 병합</string>
+    <string name="status_merging_pdfs">PDF 병합 중…</string>
+    <string name="label_merged_pdf_size">병합 크기</string>
+    <string name="error_merge_minimum_two">병합하려면 PDF 파일을 2개 이상 선택하세요.</string>
+    <string name="label_split_mode">분할 모드</string>
+    <string name="split_mode_extract">페이지 추출</string>
+    <string name="split_mode_separate">개별 파일</string>
+    <string name="label_page_selection">페이지 선택 (1–%1$d)</string>
+    <string name="hint_page_selection">예: 1-3, 5</string>
+    <string name="action_select_all">전체</string>
+    <string name="action_select_odd">홀수</string>
+    <string name="action_select_even">짝수</string>
+    <string name="label_pages_per_file">파일당 페이지 수</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">PDF 분할</string>
+    <string name="status_splitting_pdf">PDF 분할 중…</string>
+    <string name="label_output_files_count">생성된 파일 (%1$d)</string>
+    <string name="label_render_pages">변환할 페이지</string>
+    <string name="mode_all_pages">모든 페이지</string>
+    <string name="mode_custom_pages">범위 지정</string>
+    <string name="label_output_image_format">출력 이미지 형식</string>
+    <string name="action_convert_to_images">이미지로 변환</string>
+    <string name="status_rendering_pages">페이지 변환 중…</string>
+    <string name="label_rendered_images_count">변환된 이미지 (%1$d)</string>
+    <string name="status_saved_folder_success">선택한 폴더에 %1$d개 파일을 저장했습니다.</string>
+    <string name="error_no_share_pdf_app">이 파일을 공유할 앱이 없습니다.</string>
+    <string name="error_encrypted_pdf">비밀번호로 보호된 PDF는 처리할 수 없습니다.</string>
+    <string name="error_invalid_pages_per_file">1~%1$d 사이의 올바른 값을 입력하세요.</string>
+    <string name="cd_move_up">위로 이동</string>
+    <string name="cd_move_down">아래로 이동</string>
+    <string name="cd_remove_item">제거</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">이미지를 PDF로</string>
+    <string name="tool_image_to_pdf_desc">하나 이상의 이미지를 PDF 문서로 합칩니다.</string>
+    <string name="tool_compress_pdf_title">PDF 압축</string>
+    <string name="tool_compress_pdf_desc">가독성을 유지하면서 PDF 용량을 줄입니다.</string>
+    <string name="tool_merge_pdf_title">PDF 병합</string>
+    <string name="tool_merge_pdf_desc">여러 PDF 파일을 하나의 문서로 합칩니다.</string>
+    <string name="tool_split_pdf_title">PDF 분할</string>
+    <string name="tool_split_pdf_desc">원하는 페이지나 범위를 새 PDF로 추출합니다.</string>
+    <string name="tool_pdf_to_image_title">PDF를 이미지로</string>
+    <string name="tool_pdf_to_image_desc">PDF 페이지를 개별 이미지 파일로 변환합니다.</string>
+    <string name="tool_sign_on_pdf_title">PDF 서명</string>
+    <string name="tool_sign_on_pdf_desc">서명을 그리거나 불러와 원하는 페이지에 넣습니다.</string>
+    <string name="tool_compress_image_title">이미지 압축</string>
+    <string name="tool_compress_image_desc">화질 또는 목표 크기로 이미지 용량을 줄입니다.</string>
+    <string name="tool_resize_image_title">이미지 크기 변경</string>
+    <string name="tool_resize_image_desc">픽셀 크기 또는 프리셋으로 해상도를 조절합니다.</string>
+    <string name="tool_crop_image_title">이미지 자르기</string>
+    <string name="tool_crop_image_desc">자유롭게 또는 고정 비율로 이미지를 자릅니다.</string>
+    <string name="tool_convert_image_format_title">형식 변환</string>
+    <string name="tool_convert_image_format_desc">JPEG, PNG, WEBP 간에 형식을 변환합니다.</string>
+    <string name="tool_passport_photo_signature_title">증명사진 및 서명</string>
+    <string name="tool_passport_photo_signature_desc">제출용 증명사진과 서명 이미지를 준비합니다.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">여권 (600×600)</string>
+    <string name="resize_preset_signature">서명 (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">자유</string>
+    <string name="passport_preset_square">여권 (600×600)</string>
+    <string name="passport_preset_id">증명사진 (413×531)</string>
+    <string name="passport_preset_stamp">도장 (236×295)</string>
+    <string name="passport_preset_signature">서명 (300×100)</string>
+    <string name="passport_preset_compact_sign">작은 서명 (256×64)</string>
+    <string name="split_chunk_single_page">1쪽/파일</string>
+    <string name="split_chunk_multi_pages">%1$d쪽/파일</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">선택한 이미지를 열 수 없습니다.</string>
+    <string name="error_open_images">선택한 이미지를 열 수 없습니다.</string>
+    <string name="error_open_pdf">선택한 PDF를 읽을 수 없습니다.</string>
+    <string name="error_process_image_failed">이미지를 처리할 수 없습니다.</string>
+    <string name="error_process_pdf_failed">PDF를 처리할 수 없습니다.</string>
+    <string name="error_save_failed">출력 파일을 저장할 수 없습니다.</string>
+    <string name="error_invalid_page_selection">잘못된 페이지 선택입니다.</string>
+    <string name="error_page_range_no_pages">PDF에 읽을 수 있는 페이지가 없습니다.</string>
+    <string name="error_page_range_empty">페이지 번호 또는 범위를 입력하세요 (예: 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">빈 쉼표를 제거하세요.</string>
+    <string name="error_page_range_invalid_format">잘못된 범위 \'%1$s\'. 1-3 형식으로 입력하세요.</string>
+    <string name="error_page_range_invalid_numbers">범위 \'%1$s\'에 잘못된 숫자가 있습니다.</string>
+    <string name="error_page_range_out_of_bounds">범위 \'%1$s\'이(가) 범위를 벗어났습니다 (1–%2$d).</string>
+    <string name="error_page_range_inverted">범위 \'%1$s\'의 시작 페이지는 끝보다 작아야 합니다.</string>
+    <string name="error_page_range_invalid_number">잘못된 페이지 번호 \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">페이지 %1$s이(가) 범위를 벗어났습니다 (1–%2$d).</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">다운로드</string>
+    <string name="action_download_all">모두 저장</string>
+    <string name="action_push_open">열기 / 보내기</string>
+    <string name="action_start_fresh">새로 시작</string>
+    <string name="completion_sheet_title">파일 준비됨</string>
+    <string name="status_ready_to_download">저장 준비 완료</string>
+    <string name="status_downloading_output">파일 저장 중…</string>
+    <string name="status_downloading_all_outputs">파일들 저장 중…</string>
+    <string name="status_downloading_hint">원본을 수정하지 않고 새 사본을 저장합니다.</string>
+    <string name="status_downloaded_title">저장 완료</string>
+    <string name="label_output_file_name">파일 이름</string>
+    <string name="chooser_open_push_title">파일 열기 또는 보내기</string>
+    <string name="chooser_share_file_title">파일 공유</string>
+    <string name="error_no_open_app">이 파일을 열 수 있는 앱이 없습니다.</string>
+    <string name="cd_open_push_item">열기 또는 보내기</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">원본 수정 없이 서명을 추가할 PDF를 선택하세요.</string>
+    <string name="label_target_page">대상 페이지</string>
+    <string name="label_page_of_total">%1$d / %2$d 페이지</string>
+    <string name="cd_previous_page">이전 페이지</string>
+    <string name="cd_next_page">다음 페이지</string>
+    <string name="status_loading_page_preview">페이지 미리보기 불러오는 중…</string>
+    <string name="cd_pdf_page_preview">PDF 페이지 미리보기</string>
+    <string name="label_signature_placement_hint">페이지에서 서명을 끌어 배치하고 아래에서 크기를 조절하세요.</string>
+    <string name="label_signature_size">서명 너비: %1$d%%</string>
+    <string name="label_signature_input_mode">서명 입력</string>
+    <string name="sign_mode_draw">서명 그리기</string>
+    <string name="sign_mode_upload">이미지 업로드</string>
+    <string name="label_draw_signature_hint">아래 상자 안에 서명하세요</string>
+    <string name="label_ink_color">잉크 색상</string>
+    <string name="ink_color_black">검정</string>
+    <string name="ink_color_blue">네이비</string>
+    <string name="ink_color_red">빨강</string>
+    <string name="action_undo">실행 취소</string>
+    <string name="action_clear">지우기</string>
+    <string name="action_pick_signature_image">서명 이미지 선택</string>
+    <string name="action_change_signature_image">이미지 변경</string>
+    <string name="sign_image_pick_subtitle">투명 PNG 또는 서명 사진을 선택하세요.</string>
+    <string name="cd_signature_image_preview">선택한 서명 미리보기</string>
+    <string name="action_apply_signature">서명 적용</string>
+    <string name="status_applying_signature">PDF에 서명 추가 중…</string>
+    <string name="label_signed_pdf_size">서명된 PDF 크기</string>
+    <string name="label_signed_page_note">%1$d페이지에 서명됨</string>
+    <string name="error_no_signature_provided">먼저 서명을 그리거나 이미지를 업로드하세요.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">기록</string>
+    <string name="history_action_clear">지우기</string>
+    <string name="history_clear_confirm_title">최근 기록을 지우시겠습니까?</string>
+    <string name="history_clear_confirm_message">DocuMate의 최근 목록만 삭제되며 기기에 저장된 파일은 삭제되지 않습니다.</string>
+    <string name="history_clear_confirm_action">기록 지우기</string>
+    <string name="action_cancel">취소</string>
+    <string name="history_empty_title">최근 파일이 없습니다</string>
+    <string name="history_empty_subtitle">처리, 저장 또는 공유한 파일이 여기에 표시됩니다.</string>
+    <string name="history_status_processed">처리됨</string>
+    <string name="history_status_saved">저장됨</string>
+    <string name="history_status_shared">공유됨</string>
+    <string name="history_action_open_with">열기</string>
+    <string name="history_error_file_unavailable">파일을 더 이상 찾을 수 없거나 삭제되었습니다.</string>
+    <string name="history_error_open_failed">외부 앱으로 파일을 열 수 없습니다.</string>
+    <string name="history_error_share_failed">이 파일을 공유할 앱이 없습니다.</string>
+</resources>

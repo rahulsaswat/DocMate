@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_tools">الأدوات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="cd_navigate_back">رجوع</string>
+    <string name="cd_documate_logo">شعار DocuMate</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">ابحث عن أداة…</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="no_matching_tools">لا توجد أدوات مطابقة.</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">صور</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">أدوات PDF والصور</string>
+    <string name="home_prompt_heading">ماذا تريد أن تفعل؟</string>
+    <string name="home_utility_banner_subtitle">اضغط وحوّل وعدّل المقاس وادمج وقسّم ووقّع ملفاتك.</string>
+    <string name="home_tools_count_format">%1$d أدوات</string>
+    <string name="home_section_pdf_tools">أدوات PDF</string>
+    <string name="home_section_image_tools">أدوات الصور</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">الأدوات</string>
+    <string name="section_pdf_tools">أدوات PDF</string>
+    <string name="section_image_tools">أدوات الصور</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">الإعدادات</string>
+    <string name="settings_section_preferences">التفضيلات</string>
+    <string name="settings_section_legal_support">القانون والدعم</string>
+    <string name="settings_language_label">اللغة</string>
+    <string name="settings_language_subtitle">اختر لغة التطبيق</string>
+    <string name="settings_language_dialog_title">اختر اللغة</string>
+    <string name="settings_theme_label">المظهر</string>
+    <string name="settings_theme_subtitle">اختر مظهر التطبيق</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_privacy_policy_label">سياسة الخصوصية</string>
+    <string name="settings_privacy_policy_subtitle">كيف تتم معالجة ملفاتك</string>
+    <string name="settings_terms_label">الشروط والأحكام</string>
+    <string name="settings_terms_subtitle">شروط الاستخدام</string>
+    <string name="settings_share_app_label">مشاركة التطبيق</string>
+    <string name="settings_share_app_subtitle">أوصِ بـ DocuMate للآخرين</string>
+    <string name="settings_rate_app_label">تقييم التطبيق</string>
+    <string name="settings_rate_app_subtitle">قيّم على Google Play</string>
+    <string name="settings_about_app_label">حول التطبيق</string>
+    <string name="settings_about_app_subtitle">الإصدار %1$s</string>
+    <string name="action_close">إغلاق</string>
+    <string name="privacy_policy_body">يعالج DocuMate جميع مستنداتك مباشرة على جهازك.\n\n1. معالجة محلية: تعمل جميع أدوات PDF والصور على هاتفك أو جهازك اللوحي.\n\n2. بدون حساب أو رفع: لا يتطلب DocuMate تسجيل الدخول ولا يجمع بيانات شخصية ولا يرفع ملفاتك إلى خوادم خارجية.\n\n3. وصول آمن: لا يتم تعديل الملفات الأصلية مطلقاً. تُحفظ النسخ الجديدة حيث تختار.\n\n4. ملفات مؤقتة: يتم مسح نسخ العمل المؤقتة تلقائياً بعد الانتهاء.</string>
+    <string name="terms_conditions_body">باستخدامك DocuMate فإنك توافق على الشروط التالية:\n\n1. الاستخدام: يوفر DocuMate أدوات لتعديل وتنظيم المستندات والصور على جهازك.\n\n2. حماية الأصل: ينشئ التطبيق ملفات جديدة دون استبدال الأصل. يرجى مراجعة النتيجة قبل حذف الأصل.\n\n3. المتطلبات الرسمية: عند تجهيز صور الجواز أو التوقيعات أو ملفات PDF، تأكد من الأبعاد والحجم المطلوبين.\n\n4. التوفر: يُقدّم التطبيق كما هو دون ضمانات لتنسيقات الجهات الخارجية.</string>
+    <string name="about_app_overview">يساعدك DocuMate على إنجاز مهام PDF والصور اليومية مباشرة على جهازك.</string>
+    <string name="about_version_format">الإصدار %1$s</string>
+    <string name="share_app_chooser_title">مشاركة DocuMate</string>
+    <string name="share_app_message">جرّب DocuMate لمهام PDF والصور اليومية: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">متجر Google Play أو المتصفح غير متاح على هذا الجهاز.</string>
+    <string name="share_app_unavailable_message">لا يوجد تطبيق متاح للمشاركة.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">مساحة الأداة</string>
+    <string name="workspace_shell_placeholder">المساحة جاهزة لاختيار الملفات.</string>
+    <string name="workspace_supported_inputs">التنسيقات المدعومة</string>
+    <string name="workspace_output_format">الإخراج الافتراضي</string>
+    <string name="workspace_input_mode_multiple">ملف أو أكثر</string>
+    <string name="workspace_input_mode_single">ملف واحد</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">اختر صورة</string>
+    <string name="action_change_image">تغيير</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="compress_pick_subtitle">اختر صورة JPG أو JPEG أو PNG. لن يتغير الملف الأصلي.</string>
+    <string name="resize_pick_subtitle">اختر صورة لمعرفة أبعادها وتغيير مقاسها.</string>
+    <string name="crop_pick_subtitle">اختر صورة لقصها يدوياً أو وفق نسبة محددة.</string>
+    <string name="convert_pick_subtitle">اختر صورة JPG أو PNG أو WebP لتحويل تنسيقها.</string>
+    <string name="passport_pick_subtitle">اختر صورة شخصية أو توقيعاً لضبط الأبعاد والحجم.</string>
+    <string name="label_original_size">الحجم الأصلي</string>
+    <string name="label_original_dimensions">الأبعاد</string>
+    <string name="label_compressed_size">الحجم المضغوط</string>
+    <string name="label_resized_size">الحجم الجديد</string>
+    <string name="label_cropped_size">حجم القص</string>
+    <string name="label_converted_size">الحجم المحوّل</string>
+    <string name="label_output_size">حجم الملف</string>
+    <string name="label_new_dimensions">الأبعاد الجديدة</string>
+    <string name="label_cropped_dimensions">أبعاد القص</string>
+    <string name="label_compression_mode">وضع الضغط</string>
+    <string name="mode_quality">الجودة</string>
+    <string name="mode_target_size">الحجم المطلوب</string>
+    <string name="preset_low">منخفضة</string>
+    <string name="preset_medium">متوسطة</string>
+    <string name="preset_high">عالية</string>
+    <string name="label_fine_quality">الجودة الدقيقة: %1$d%%</string>
+    <string name="label_target_size_input">الحجم المطلوب</string>
+    <string name="hint_target_size">مثال 200</string>
+    <string name="action_compress_image">ضغط الصورة</string>
+    <string name="status_compressing">جارٍ ضغط الصورة…</string>
+    <string name="label_resize_dimensions">الأبعاد المطلوبة (px)</string>
+    <string name="label_width_px">العرض (px)</string>
+    <string name="label_height_px">الارتفاع (px)</string>
+    <string name="label_lock_aspect_ratio">تثبيت النسبة</string>
+    <string name="label_resize_presets">مقاسات جاهزة</string>
+    <string name="action_resize_image">تغيير المقاس</string>
+    <string name="status_resizing">جارٍ تغيير المقاس…</string>
+    <string name="label_crop_aspect_ratio">نسبة العرض</string>
+    <string name="label_crop_hint">اسحب الزوايا أو حرّك مربع التحديد</string>
+    <string name="label_crop_selection_px">التحديد: %1$d × %2$d px</string>
+    <string name="action_reset_crop">إعادة ضبط</string>
+    <string name="action_crop_image">قص الصورة</string>
+    <string name="status_cropping">جارٍ القص…</string>
+    <string name="label_source_format">التنسيق الأصلي: %1$s</string>
+    <string name="label_target_format">التنسيق المطلوب</string>
+    <string name="label_conversion_quality">الجودة: %1$d%%</string>
+    <string name="label_png_lossless_note">يستخدم PNG ضغطاً دون فقدان مع حفظ الشفافية.</string>
+    <string name="action_convert_image">تحويل التنسيق</string>
+    <string name="status_converting">جارٍ التحويل…</string>
+    <string name="label_passport_presets">مقاسات الصورة والتوقيع</string>
+    <string name="label_framing_mode">الإطار</string>
+    <string name="framing_center_crop">قص من المنتصف</string>
+    <string name="framing_fit_white">ملاءمة بخلفية بيضاء</string>
+    <string name="label_limit_file_size">تحديد حجم الملف</string>
+    <string name="action_prepare_passport">تجهيز الصورة / التوقيع</string>
+    <string name="status_preparing_passport">جارٍ التجهيز…</string>
+    <string name="passport_spec_notice">تختلف شروط الصور والتوقيعات حسب الجهة. تحقق من الأبعاد والحجم المطلوبين قبل التقديم.</string>
+    <string name="status_loading_image">جارٍ تحميل الصورة…</string>
+    <string name="status_saved_success">تم الحفظ: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">أدخل حجماً صالحاً أكبر من 0.</string>
+    <string name="error_invalid_dimensions">أدخل عرضاً وارتفاعاً بين 1 و8192 px.</string>
+    <string name="error_no_share_app">لا يوجد تطبيق لمشاركة هذه الصورة.</string>
+    <string name="cd_selected_image_preview">معاينة الصورة المحددة</string>
+    <string name="cd_output_image_preview">معاينة النتيجة</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">اختر PDF</string>
+    <string name="action_select_pdfs">اختر ملفات PDF</string>
+    <string name="action_add_pdfs">إضافة PDF</string>
+    <string name="action_select_images">اختر صوراً</string>
+    <string name="action_add_images">إضافة صور</string>
+    <string name="action_change_pdf">تغيير</string>
+    <string name="action_save_all">حفظ في مجلد</string>
+    <string name="action_share_all">مشاركة الكل</string>
+    <string name="image_to_pdf_pick_subtitle">اختر صورة أو أكثر بصيغة JPG أو PNG أو WebP لدمجها في PDF.</string>
+    <string name="compress_pdf_pick_subtitle">اختر ملف PDF لتقليل حجمه على جهازك.</string>
+    <string name="merge_pdf_pick_subtitle">اختر ملفَي PDF أو أكثر لدمجهما في مستند واحد.</string>
+    <string name="split_pdf_pick_subtitle">اختر ملف PDF لاستخراج صفحات أو تقسيمه إلى ملفات.</string>
+    <string name="pdf_to_image_pick_subtitle">اختر ملف PDF لتحويل صفحاته إلى صور JPG أو PNG.</string>
+    <string name="status_loading_pdf">جارٍ قراءة PDF…</string>
+    <string name="status_loading_files">جارٍ تحميل الملفات…</string>
+    <string name="label_page_count_format">%1$d صفحات</string>
+    <string name="label_single_page">صفحة واحدة</string>
+    <string name="label_selected_images_count">الصور (%1$d)</string>
+    <string name="label_selected_pdfs_count">ملفات PDF (%1$d)</string>
+    <string name="label_page_size">حجم الصفحة</string>
+    <string name="label_orientation">الاتجاه</string>
+    <string name="label_fit_image_orientation_note">يتطابق حجم الصفحات تلقائياً مع أبعاد كل صورة.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">ملاءمة</string>
+    <string name="orientation_portrait">عمودي</string>
+    <string name="orientation_landscape">أفقي</string>
+    <string name="action_create_pdf">إنشاء PDF</string>
+    <string name="status_creating_pdf">جارٍ إنشاء PDF…</string>
+    <string name="label_pdf_compression_level">مستوى الضغط</string>
+    <string name="compress_pdf_low_hint">ضغط خفيف بوضوح عالٍ</string>
+    <string name="compress_pdf_medium_hint">توازن بين الحجم والجودة</string>
+    <string name="compress_pdf_high_hint">أقصى تقليل للحجم</string>
+    <string name="action_compress_pdf">ضغط PDF</string>
+    <string name="status_compressing_pdf">جارٍ ضغط PDF…</string>
+    <string name="label_compressed_pdf_size">الحجم المضغوط</string>
+    <string name="label_pdf_already_optimized_note">الملف مضغوط بالفعل؛ تم إنشاء نسخة محسّنة.</string>
+    <string name="action_merge_pdfs">دمج PDF</string>
+    <string name="status_merging_pdfs">جارٍ الدمج…</string>
+    <string name="label_merged_pdf_size">الحجم المدمج</string>
+    <string name="error_merge_minimum_two">اختر ملفَي PDF على الأقل للدمج.</string>
+    <string name="label_split_mode">وضع التقسيم</string>
+    <string name="split_mode_extract">استخراج صفحات</string>
+    <string name="split_mode_separate">ملفات منفصلة</string>
+    <string name="label_page_selection">الصفحات (1–%1$d)</string>
+    <string name="hint_page_selection">مثال 1-3, 5</string>
+    <string name="action_select_all">الكل</string>
+    <string name="action_select_odd">فردي</string>
+    <string name="action_select_even">زوجي</string>
+    <string name="label_pages_per_file">صفحات لكل ملف</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">تقسيم PDF</string>
+    <string name="status_splitting_pdf">جارٍ التقسيم…</string>
+    <string name="label_output_files_count">الملفات الناتجة (%1$d)</string>
+    <string name="label_render_pages">الصفحات للتحويل</string>
+    <string name="mode_all_pages">كل الصفحات</string>
+    <string name="mode_custom_pages">نطاق مخصص</string>
+    <string name="label_output_image_format">تنسيق الصورة</string>
+    <string name="action_convert_to_images">تحويل إلى صور</string>
+    <string name="status_rendering_pages">جارٍ تحويل الصفحات…</string>
+    <string name="label_rendered_images_count">الصور الناتجة (%1$d)</string>
+    <string name="status_saved_folder_success">تم حفظ %1$d ملفات في المجلد.</string>
+    <string name="error_no_share_pdf_app">لا يوجد تطبيق لمشاركة هذا الملف.</string>
+    <string name="error_encrypted_pdf">لا يمكن معالجة ملفات PDF المحمية بكلمة مرور.</string>
+    <string name="error_invalid_pages_per_file">أدخل رقماً صحيحاً بين 1 و%1$d.</string>
+    <string name="cd_move_up">تحريك لأعلى</string>
+    <string name="cd_move_down">تحريك لأسفل</string>
+    <string name="cd_remove_item">إزالة</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">صور إلى PDF</string>
+    <string name="tool_image_to_pdf_desc">اجمع صورة أو أكثر في مستند PDF.</string>
+    <string name="tool_compress_pdf_title">ضغط PDF</string>
+    <string name="tool_compress_pdf_desc">قلّل حجم PDF مع الحفاظ على الوضوح.</string>
+    <string name="tool_merge_pdf_title">دمج PDF</string>
+    <string name="tool_merge_pdf_desc">ادمج عدة ملفات PDF في ملف واحد.</string>
+    <string name="tool_split_pdf_title">تقسيم PDF</string>
+    <string name="tool_split_pdf_desc">استخرج صفحات محددة في ملف PDF جديد.</string>
+    <string name="tool_pdf_to_image_title">PDF إلى صور</string>
+    <string name="tool_pdf_to_image_desc">حوّل صفحات PDF إلى ملفات صور.</string>
+    <string name="tool_sign_on_pdf_title">توقيع PDF</string>
+    <string name="tool_sign_on_pdf_desc">ارسم أو ارفع توقيعاً وضعه على أي صفحة.</string>
+    <string name="tool_compress_image_title">ضغط الصورة</string>
+    <string name="tool_compress_image_desc">قلّل حجم الصورة مع التحكم بالجودة.</string>
+    <string name="tool_resize_image_title">تغيير المقاس</string>
+    <string name="tool_resize_image_desc">عدّل أبعاد الصورة بالبكسل أو المقاسات الجاهزة.</string>
+    <string name="tool_crop_image_title">قص الصورة</string>
+    <string name="tool_crop_image_desc">قص الصورة بحرية أو بنسبة ثابتة.</string>
+    <string name="tool_convert_image_format_title">تحويل التنسيق</string>
+    <string name="tool_convert_image_format_desc">حوّل بين JPEG وPNG وWEBP.</string>
+    <string name="tool_passport_photo_signature_title">صورة جواز وتوقيع</string>
+    <string name="tool_passport_photo_signature_desc">جهّز صور الهوية والتوقيعات بالمقاس المطلوب.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">جواز (600×600)</string>
+    <string name="resize_preset_signature">توقيع (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">حر</string>
+    <string name="passport_preset_square">جواز (600×600)</string>
+    <string name="passport_preset_id">صورة هوية (413×531)</string>
+    <string name="passport_preset_stamp">طابع (236×295)</string>
+    <string name="passport_preset_signature">توقيع (300×100)</string>
+    <string name="passport_preset_compact_sign">توقيع مصغر (256×64)</string>
+    <string name="split_chunk_single_page">1 صفحة/ملف</string>
+    <string name="split_chunk_multi_pages">%1$d صفحات/ملف</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">تعذر فتح الصورة.</string>
+    <string name="error_open_images">تعذر فتح الصور.</string>
+    <string name="error_open_pdf">تعذر قراءة ملف PDF.</string>
+    <string name="error_process_image_failed">تعذرت معالجة الصورة.</string>
+    <string name="error_process_pdf_failed">تعذرت معالجة ملف PDF.</string>
+    <string name="error_save_failed">تعذر حفظ الملف.</string>
+    <string name="error_invalid_page_selection">تحديد الصفحات غير صالح.</string>
+    <string name="error_page_range_no_pages">لا يحتوي PDF على صفحات قابلة للقراءة.</string>
+    <string name="error_page_range_empty">أدخل صفحة واحدة على الأقل أو نطاقاً (مثال 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">احذف الفواصل الفارغة.</string>
+    <string name="error_page_range_invalid_format">نطاق غير صالح \'%1$s\'. استخدم صيغة مثل 1-3.</string>
+    <string name="error_page_range_invalid_numbers">أرقام غير صالحة في النطاق \'%1$s\'.</string>
+    <string name="error_page_range_out_of_bounds">النطاق \'%1$s\' خارج الحدود (1–%2$d).</string>
+    <string name="error_page_range_inverted">بداية النطاق \'%1$s\' يجب أن تكون قبل نهايته.</string>
+    <string name="error_page_range_invalid_number">رقم صفحة غير صالح \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">الصفحة %1$s خارج الحدود (1–%2$d).</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">تنزيل</string>
+    <string name="action_download_all">تنزيل الكل</string>
+    <string name="action_push_open">فتح / إرسال</string>
+    <string name="action_start_fresh">ملف جديد</string>
+    <string name="completion_sheet_title">الملف جاهز</string>
+    <string name="status_ready_to_download">جاهز للتنزيل</string>
+    <string name="status_downloading_output">جارٍ تنزيل الملف…</string>
+    <string name="status_downloading_all_outputs">جارٍ تنزيل الملفات…</string>
+    <string name="status_downloading_hint">يتم حفظ نسخة دون تعديل الملف الأصلي.</string>
+    <string name="status_downloaded_title">اكتمل التنزيل</string>
+    <string name="label_output_file_name">اسم الملف</string>
+    <string name="chooser_open_push_title">فتح أو إرسال الملف</string>
+    <string name="chooser_share_file_title">مشاركة الملف</string>
+    <string name="error_no_open_app">لا يوجد تطبيق متاح لفتح هذا الملف.</string>
+    <string name="cd_open_push_item">فتح أو إرسال</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">اختر ملف PDF لوضع توقيعك على أي صفحة دون تعديل الأصل.</string>
+    <string name="label_target_page">الصفحة المستهدفة</string>
+    <string name="label_page_of_total">صفحة %1$d من %2$d</string>
+    <string name="cd_previous_page">الصفحة السابقة</string>
+    <string name="cd_next_page">الصفحة التالية</string>
+    <string name="status_loading_page_preview">جارٍ تحميل المعاينة…</string>
+    <string name="cd_pdf_page_preview">معاينة صفحة PDF</string>
+    <string name="label_signature_placement_hint">اسحب التوقيع على الصفحة واضبط الحجم بالأسفل.</string>
+    <string name="label_signature_size">عرض التوقيع: %1$d%%</string>
+    <string name="label_signature_input_mode">إدخال التوقيع</string>
+    <string name="sign_mode_draw">رسم التوقيع</string>
+    <string name="sign_mode_upload">رفع صورة</string>
+    <string name="label_draw_signature_hint">وقّع داخل المربع أدناه</string>
+    <string name="label_ink_color">لون الحبر</string>
+    <string name="ink_color_black">أسود</string>
+    <string name="ink_color_blue">أزرق داكن</string>
+    <string name="ink_color_red">أحمر</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_pick_signature_image">اختر صورة التوقيع</string>
+    <string name="action_change_signature_image">تغيير</string>
+    <string name="sign_image_pick_subtitle">اختر صورة PNG شفافة أو صورة توقيع.</string>
+    <string name="cd_signature_image_preview">معاينة التوقيع</string>
+    <string name="action_apply_signature">تطبيق التوقيع</string>
+    <string name="status_applying_signature">جارٍ إضافة التوقيع…</string>
+    <string name="label_signed_pdf_size">حجم PDF الموقّع</string>
+    <string name="label_signed_page_note">تم التوقيع في الصفحة %1$d</string>
+    <string name="error_no_signature_provided">ارسم توقيعاً أو ارفع صورة توقيع أولاً.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">السجل</string>
+    <string name="history_action_clear">مسح</string>
+    <string name="history_clear_confirm_title">مسح السجل؟</string>
+    <string name="history_clear_confirm_message">يزيل قائمة النشاط من DocuMate ولن يحذف الملفات المحفوظة على جهازك.</string>
+    <string name="history_clear_confirm_action">مسح السجل</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="history_empty_title">لا توجد ملفات حديثة</string>
+    <string name="history_empty_subtitle">ستظهر هنا الملفات التي تمت معالجتها أو حفظها أو مشاركتها.</string>
+    <string name="history_status_processed">تمت معالجته</string>
+    <string name="history_status_saved">محفوظ</string>
+    <string name="history_status_shared">تمت مشاركته</string>
+    <string name="history_action_open_with">فتح بـ</string>
+    <string name="history_error_file_unavailable">لم يعد هذا الملف متاحاً أو تم حذفه.</string>
+    <string name="history_error_open_failed">تعذر فتح هذا الملف بتطبيق خارجي.</string>
+    <string name="history_error_share_failed">لا يوجد تطبيق لمشاركة هذا الملف.</string>
+</resources>

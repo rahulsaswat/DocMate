@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ホーム</string>
+    <string name="nav_tools">ツール</string>
+    <string name="nav_history">履歴</string>
+    <string name="nav_settings">設定</string>
+    <string name="cd_navigate_back">戻る</string>
+    <string name="cd_documate_logo">DocuMate ロゴ</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">ツールを検索…</string>
+    <string name="cd_clear_search">検索をクリア</string>
+    <string name="no_matching_tools">該当するツールがありません。</string>
+    <string name="filter_all">すべて</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">画像</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF・画像ツール</string>
+    <string name="home_prompt_heading">何をしますか？</string>
+    <string name="home_utility_banner_subtitle">圧縮、変換、リサイズ、結合、分割、署名を簡単に行えます。</string>
+    <string name="home_tools_count_format">%1$d ツール</string>
+    <string name="home_section_pdf_tools">PDF ツール</string>
+    <string name="home_section_image_tools">画像ツール</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">ツール</string>
+    <string name="section_pdf_tools">PDF ツール</string>
+    <string name="section_image_tools">画像ツール</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">設定</string>
+    <string name="settings_section_preferences">基本設定</string>
+    <string name="settings_section_legal_support">規約・サポート</string>
+    <string name="settings_language_label">言語</string>
+    <string name="settings_language_subtitle">アプリの言語を選択</string>
+    <string name="settings_language_dialog_title">言語を選択</string>
+    <string name="settings_theme_label">テーマ</string>
+    <string name="settings_theme_subtitle">外観を選択</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_theme_system">システム</string>
+    <string name="settings_privacy_policy_label">プライバシーポリシー</string>
+    <string name="settings_privacy_policy_subtitle">ファイルの取り扱い</string>
+    <string name="settings_terms_label">利用規約</string>
+    <string name="settings_terms_subtitle">ご利用条件</string>
+    <string name="settings_share_app_label">アプリを共有</string>
+    <string name="settings_share_app_subtitle">DocuMate を紹介する</string>
+    <string name="settings_rate_app_label">アプリを評価</string>
+    <string name="settings_rate_app_subtitle">Google Play で評価</string>
+    <string name="settings_about_app_label">アプリについて</string>
+    <string name="settings_about_app_subtitle">バージョン %1$s</string>
+    <string name="action_close">閉じる</string>
+    <string name="privacy_policy_body">DocuMate はすべての処理を端末内で直接実行します。\n\n1. 端末内処理：PDF や画像の圧縮・サイズ変更・切り抜き・変換・結合・分割・署名はすべてお使いの端末上で動作します。\n\n2. アカウント・送信不要：ログイン不要で個人情報を収集せず、外部サーバーへファイルを送信しません。\n\n3. 元のファイルを保護：元のファイルは変更されず、新しいコピーのみ指定先へ保存されます。\n\n4. 一時ファイル：処理中の作業ファイルは完了後に自動削除されます。</string>
+    <string name="terms_conditions_body">DocuMate のご利用にあたり以下に同意いただきます：\n\n1. 利用目的：端末内の文書や画像を編集・整理するツールを提供します。\n\n2. 元データの確認：上書きせず別ファイルを作成します。元データを削除する前に結果をご確認ください。\n\n3. 提出要件の確認：証明写真や署名、申請用 PDF は提出先の指定サイズ・容量をご確認ください。\n\n4. 免責事項：他社ファイル形式への完全な互換性は保証されません。</string>
+    <string name="about_app_overview">DocuMate は、日々の PDF・画像作業を端末上で手軽に行えるアプリです。</string>
+    <string name="about_version_format">バージョン %1$s</string>
+    <string name="share_app_chooser_title">DocuMate を共有</string>
+    <string name="share_app_message">PDF や画像編集に便利な DocuMate をチェック：https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">この端末では Google Play ストアまたはブラウザを利用できません。</string>
+    <string name="share_app_unavailable_message">共有できるアプリが見つかりません。</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">作業画面</string>
+    <string name="workspace_shell_placeholder">ファイルを選択して開始できます。</string>
+    <string name="workspace_supported_inputs">対応形式</string>
+    <string name="workspace_output_format">標準出力</string>
+    <string name="workspace_input_mode_multiple">1つまたは複数ファイル</string>
+    <string name="workspace_input_mode_single">単一ファイル</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">画像を選択</string>
+    <string name="action_change_image">変更</string>
+    <string name="action_save">保存</string>
+    <string name="action_share">共有</string>
+    <string name="compress_pick_subtitle">JPG・JPEG・PNG 画像を選択してください。元画像は変更されません。</string>
+    <string name="resize_pick_subtitle">画像を選択して解像度を変更します。</string>
+    <string name="crop_pick_subtitle">画像を選択して自由に切り抜きます。</string>
+    <string name="convert_pick_subtitle">JPG・PNG・WebP 画像を選択して別形式へ変換します。</string>
+    <string name="passport_pick_subtitle">証明写真や署名画像を選択してサイズを調整します。</string>
+    <string name="label_original_size">元のサイズ</string>
+    <string name="label_original_dimensions">サイズ (px)</string>
+    <string name="label_compressed_size">圧縮後</string>
+    <string name="label_resized_size">新しいサイズ</string>
+    <string name="label_cropped_size">切り抜き後</string>
+    <string name="label_converted_size">変換後</string>
+    <string name="label_output_size">出力サイズ</string>
+    <string name="label_new_dimensions">変更後の寸法</string>
+    <string name="label_cropped_dimensions">切り抜き寸法</string>
+    <string name="label_compression_mode">圧縮モード</string>
+    <string name="mode_quality">画質</string>
+    <string name="mode_target_size">目標容量</string>
+    <string name="preset_low">低</string>
+    <string name="preset_medium">中</string>
+    <string name="preset_high">高</string>
+    <string name="label_fine_quality">詳細画質: %1$d%%</string>
+    <string name="label_target_size_input">目標サイズ</string>
+    <string name="hint_target_size">例: 200</string>
+    <string name="action_compress_image">画像を圧縮</string>
+    <string name="status_compressing">画像を圧縮中…</string>
+    <string name="label_resize_dimensions">目標寸法 (px)</string>
+    <string name="label_width_px">幅 (px)</string>
+    <string name="label_height_px">高さ (px)</string>
+    <string name="label_lock_aspect_ratio">縦横比を固定</string>
+    <string name="label_resize_presets">プリセット</string>
+    <string name="action_resize_image">サイズ変更</string>
+    <string name="status_resizing">サイズ変更中…</string>
+    <string name="label_crop_aspect_ratio">縦横比</string>
+    <string name="label_crop_hint">角をドラッグして変更、内側で移動</string>
+    <string name="label_crop_selection_px">範囲: %1$d × %2$d px</string>
+    <string name="action_reset_crop">リセット</string>
+    <string name="action_crop_image">切り抜き</string>
+    <string name="status_cropping">切り抜き中…</string>
+    <string name="label_source_format">元の形式: %1$s</string>
+    <string name="label_target_format">変換先形式</string>
+    <string name="label_conversion_quality">画質: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG は透過を保持した可逆圧縮を使用します。</string>
+    <string name="action_convert_image">形式を変換</string>
+    <string name="status_converting">変換中…</string>
+    <string name="label_passport_presets">写真・署名プリセット</string>
+    <string name="label_framing_mode">調整方法</string>
+    <string name="framing_center_crop">中央切り抜き</string>
+    <string name="framing_fit_white">白背景に収める</string>
+    <string name="label_limit_file_size">ファイル容量を制限</string>
+    <string name="action_prepare_passport">写真・署名を作成</string>
+    <string name="status_preparing_passport">作成中…</string>
+    <string name="passport_spec_notice">提出先により規格が異なります。必要な幅・高さ・ファイル容量をご確認ください。</string>
+    <string name="status_loading_image">画像を読み込み中…</string>
+    <string name="status_saved_success">保存しました: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">0 より大きいサイズを入力してください。</string>
+    <string name="error_invalid_dimensions">幅と高さは 1〜8192 px で入力してください。</string>
+    <string name="error_no_share_app">画像を共有できるアプリがありません。</string>
+    <string name="cd_selected_image_preview">選択画像のプレビュー</string>
+    <string name="cd_output_image_preview">出力画像のプレビュー</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">PDF を選択</string>
+    <string name="action_select_pdfs">PDF を選択</string>
+    <string name="action_add_pdfs">PDF を追加</string>
+    <string name="action_select_images">画像を選択</string>
+    <string name="action_add_images">画像を追加</string>
+    <string name="action_change_pdf">変更</string>
+    <string name="action_save_all">フォルダに保存</string>
+    <string name="action_share_all">すべて共有</string>
+    <string name="image_to_pdf_pick_subtitle">PDF にまとめる JPG・PNG・WebP 画像を選択してください。</string>
+    <string name="compress_pdf_pick_subtitle">容量を小さくする PDF ファイルを選択してください。</string>
+    <string name="merge_pdf_pick_subtitle">1 つに結合する 2 つ以上の PDF を選択してください。</string>
+    <string name="split_pdf_pick_subtitle">ページ抽出や分割を行う PDF を選択してください。</string>
+    <string name="pdf_to_image_pick_subtitle">JPG または PNG 画像に変換する PDF を選択してください。</string>
+    <string name="status_loading_pdf">PDF を読み込み中…</string>
+    <string name="status_loading_files">ファイルを読み込み中…</string>
+    <string name="label_page_count_format">%1$d ページ</string>
+    <string name="label_single_page">1 ページ</string>
+    <string name="label_selected_images_count">画像 (%1$d)</string>
+    <string name="label_selected_pdfs_count">PDF (%1$d)</string>
+    <string name="label_page_size">用紙サイズ</string>
+    <string name="label_orientation">向き</string>
+    <string name="label_fit_image_orientation_note">各画像のサイズに合わせてページを自動調整します。</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">レター</string>
+    <string name="page_size_fit">画像に合わせる</string>
+    <string name="orientation_portrait">縦</string>
+    <string name="orientation_landscape">横</string>
+    <string name="action_create_pdf">PDF を作成</string>
+    <string name="status_creating_pdf">PDF を作成中…</string>
+    <string name="label_pdf_compression_level">圧縮レベル</string>
+    <string name="compress_pdf_low_hint">高画質を保つ軽めの圧縮</string>
+    <string name="compress_pdf_medium_hint">容量と画質のバランス</string>
+    <string name="compress_pdf_high_hint">ファイルサイズを最大限削減</string>
+    <string name="action_compress_pdf">PDF を圧縮</string>
+    <string name="status_compressing_pdf">PDF を圧縮中…</string>
+    <string name="label_compressed_pdf_size">圧縮後サイズ</string>
+    <string name="label_pdf_already_optimized_note">すでに軽量のため、最適化されたコピーを作成しました。</string>
+    <string name="action_merge_pdfs">PDF を結合</string>
+    <string name="status_merging_pdfs">PDF を結合中…</string>
+    <string name="label_merged_pdf_size">結合後サイズ</string>
+    <string name="error_merge_minimum_two">結合するには 2 つ以上の PDF を選択してください。</string>
+    <string name="label_split_mode">分割方法</string>
+    <string name="split_mode_extract">ページ抽出</string>
+    <string name="split_mode_separate">複数ファイル</string>
+    <string name="label_page_selection">ページ指定 (1–%1$d)</string>
+    <string name="hint_page_selection">例: 1-3, 5</string>
+    <string name="action_select_all">すべて</string>
+    <string name="action_select_odd">奇数</string>
+    <string name="action_select_even">偶数</string>
+    <string name="label_pages_per_file">1 ファイルあたりのページ数</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">PDF を分割</string>
+    <string name="status_splitting_pdf">PDF を分割中…</string>
+    <string name="label_output_files_count">生成ファイル (%1$d)</string>
+    <string name="label_render_pages">変換ページ</string>
+    <string name="mode_all_pages">全ページ</string>
+    <string name="mode_custom_pages">範囲指定</string>
+    <string name="label_output_image_format">出力画像形式</string>
+    <string name="action_convert_to_images">画像に変換</string>
+    <string name="status_rendering_pages">ページを変換中…</string>
+    <string name="label_rendered_images_count">生成画像 (%1$d)</string>
+    <string name="status_saved_folder_success">%1$d ファイルをフォルダに保存しました。</string>
+    <string name="error_no_share_pdf_app">ファイルを共有できるアプリがありません。</string>
+    <string name="error_encrypted_pdf">パスワード保護された PDF は処理できません。</string>
+    <string name="error_invalid_pages_per_file">1〜%1$d の範囲で指定してください。</string>
+    <string name="cd_move_up">上へ</string>
+    <string name="cd_move_down">下へ</string>
+    <string name="cd_remove_item">削除</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">画像を PDF に</string>
+    <string name="tool_image_to_pdf_desc">1 枚以上の画像を PDF にまとめます。</string>
+    <string name="tool_compress_pdf_title">PDF を圧縮</string>
+    <string name="tool_compress_pdf_desc">読みやすさを保ちながら PDF 容量を削減します。</string>
+    <string name="tool_merge_pdf_title">PDF を結合</string>
+    <string name="tool_merge_pdf_desc">複数の PDF を 1 つの文書にまとめます。</string>
+    <string name="tool_split_pdf_title">PDF を分割</string>
+    <string name="tool_split_pdf_desc">指定したページを新しい PDF に抽出します。</string>
+    <string name="tool_pdf_to_image_title">PDF を画像に</string>
+    <string name="tool_pdf_to_image_desc">PDF の各ページを画像ファイルとして出力します。</string>
+    <string name="tool_sign_on_pdf_title">PDF に署名</string>
+    <string name="tool_sign_on_pdf_desc">手書きや画像の署名を好きなページに配置します。</string>
+    <string name="tool_compress_image_title">画像を圧縮</string>
+    <string name="tool_compress_image_desc">画質や目標サイズを指定して容量を減らします。</string>
+    <string name="tool_resize_image_title">画像をリサイズ</string>
+    <string name="tool_resize_image_desc">ピクセル単位や定型サイズで解像度を変更します。</string>
+    <string name="tool_crop_image_title">画像を切り抜き</string>
+    <string name="tool_crop_image_desc">自由サイズや固定比率で画像をトリミングします。</string>
+    <string name="tool_convert_image_format_title">形式を変換</string>
+    <string name="tool_convert_image_format_desc">JPEG・PNG・WEBP 間で形式を変換します。</string>
+    <string name="tool_passport_photo_signature_title">証明写真・署名</string>
+    <string name="tool_passport_photo_signature_desc">提出用の証明写真や署名画像を作成します。</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">証明写真 (600×600)</string>
+    <string name="resize_preset_signature">署名 (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">自由</string>
+    <string name="passport_preset_square">証明写真 (600×600)</string>
+    <string name="passport_preset_id">ID 写真 (413×531)</string>
+    <string name="passport_preset_stamp">スタンプ (236×295)</string>
+    <string name="passport_preset_signature">署名 (300×100)</string>
+    <string name="passport_preset_compact_sign">小型署名 (256×64)</string>
+    <string name="split_chunk_single_page">1ページ/件</string>
+    <string name="split_chunk_multi_pages">%1$dページ/件</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">画像を開けませんでした。</string>
+    <string name="error_open_images">画像を開けませんでした。</string>
+    <string name="error_open_pdf">PDF を読み込めませんでした。</string>
+    <string name="error_process_image_failed">画像を処理できませんでした。</string>
+    <string name="error_process_pdf_failed">PDF を処理できませんでした。</string>
+    <string name="error_save_failed">ファイルを保存できませんでした。</string>
+    <string name="error_invalid_page_selection">ページ指定が無効です。</string>
+    <string name="error_page_range_no_pages">読み取れるページがありません。</string>
+    <string name="error_page_range_empty">ページ番号または範囲を入力してください（例: 1-3, 5）。</string>
+    <string name="error_page_range_empty_comma">不要なカンマを削除してください。</string>
+    <string name="error_page_range_invalid_format">範囲 \'%1$s\' が無効です。1-3 のように入力してください。</string>
+    <string name="error_page_range_invalid_numbers">範囲 \'%1$s\' の数値が無効です。</string>
+    <string name="error_page_range_out_of_bounds">範囲 \'%1$s\' は範囲外です（1–%2$d）。</string>
+    <string name="error_page_range_inverted">範囲 \'%1$s\' は開始ページを終了以下にしてください。</string>
+    <string name="error_page_range_invalid_number">ページ番号 \'%1$s\' が無効です。</string>
+    <string name="error_page_range_page_out_of_bounds">ページ %1$s は範囲外です（1–%2$d）。</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">ダウンロード</string>
+    <string name="action_download_all">すべて保存</string>
+    <string name="action_push_open">開く / 送る</string>
+    <string name="action_start_fresh">新しく始める</string>
+    <string name="completion_sheet_title">完了</string>
+    <string name="status_ready_to_download">保存の準備ができました</string>
+    <string name="status_downloading_output">ファイルを保存中…</string>
+    <string name="status_downloading_all_outputs">ファイルを保存中…</string>
+    <string name="status_downloading_hint">元ファイルを変更せずコピーを保存します。</string>
+    <string name="status_downloaded_title">保存完了</string>
+    <string name="label_output_file_name">ファイル名</string>
+    <string name="chooser_open_push_title">開くまたは送る</string>
+    <string name="chooser_share_file_title">ファイルを共有</string>
+    <string name="error_no_open_app">このファイルを開けるアプリがありません。</string>
+    <string name="cd_open_push_item">開くまたは送る</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">任意のページに署名を追加する PDF を選択してください。</string>
+    <string name="label_target_page">対象ページ</string>
+    <string name="label_page_of_total">%1$d / %2$d ページ</string>
+    <string name="cd_previous_page">前のページ</string>
+    <string name="cd_next_page">次のページ</string>
+    <string name="status_loading_page_preview">プレビューを読み込み中…</string>
+    <string name="cd_pdf_page_preview">PDF ページプレビュー</string>
+    <string name="label_signature_placement_hint">ページ上で署名をドラッグし、下でサイズを調整します。</string>
+    <string name="label_signature_size">署名の幅: %1$d%%</string>
+    <string name="label_signature_input_mode">署名方法</string>
+    <string name="sign_mode_draw">手書き署名</string>
+    <string name="sign_mode_upload">画像をアップロード</string>
+    <string name="label_draw_signature_hint">下の枠内に署名してください</string>
+    <string name="label_ink_color">ペンの色</string>
+    <string name="ink_color_black">黒</string>
+    <string name="ink_color_blue">濃紺</string>
+    <string name="ink_color_red">赤</string>
+    <string name="action_undo">戻す</string>
+    <string name="action_clear">消去</string>
+    <string name="action_pick_signature_image">署名画像を選択</string>
+    <string name="action_change_signature_image">画像を変更</string>
+    <string name="sign_image_pick_subtitle">透過 PNG または署名写真を選択してください。</string>
+    <string name="cd_signature_image_preview">署名プレビュー</string>
+    <string name="action_apply_signature">署名を適用</string>
+    <string name="status_applying_signature">PDF に署名を配置中…</string>
+    <string name="label_signed_pdf_size">署名済み PDF サイズ</string>
+    <string name="label_signed_page_note">%1$d ページに署名済み</string>
+    <string name="error_no_signature_provided">先に署名を描くか画像をアップロードしてください。</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">履歴</string>
+    <string name="history_action_clear">クリア</string>
+    <string name="history_clear_confirm_title">履歴を消去しますか？</string>
+    <string name="history_clear_confirm_message">DocuMate 内の履歴一覧を削除します。端末に保存したファイル自体は消えません。</string>
+    <string name="history_clear_confirm_action">履歴を消去</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="history_empty_title">最近のファイルはありません</string>
+    <string name="history_empty_subtitle">処理・保存・共有したファイルがここに表示されます。</string>
+    <string name="history_status_processed">処理済み</string>
+    <string name="history_status_saved">保存済み</string>
+    <string name="history_status_shared">共有済み</string>
+    <string name="history_action_open_with">開く</string>
+    <string name="history_error_file_unavailable">ファイルが見つからないか削除されました。</string>
+    <string name="history_error_open_failed">外部アプリでこのファイルを開けませんでした。</string>
+    <string name="history_error_share_failed">このファイルを共有できるアプリがありません。</string>
+</resources>

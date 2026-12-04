@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Início</string>
+    <string name="nav_tools">Ferramentas</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="cd_navigate_back">Voltar</string>
+    <string name="cd_documate_logo">Logo DocuMate</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">Buscar ferramentas…</string>
+    <string name="cd_clear_search">Limpar busca</string>
+    <string name="no_matching_tools">Nenhuma ferramenta encontrada.</string>
+    <string name="filter_all">Tudo</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">Imagem</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">Ferramentas PDF e Imagem</string>
+    <string name="home_prompt_heading">O que você quer fazer?</string>
+    <string name="home_utility_banner_subtitle">Comprima, converta, redimensione, junte, divida e assine seus arquivos.</string>
+    <string name="home_tools_count_format">%1$d ferramentas</string>
+    <string name="home_section_pdf_tools">Ferramentas PDF</string>
+    <string name="home_section_image_tools">Ferramentas de Imagem</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">Ferramentas</string>
+    <string name="section_pdf_tools">Ferramentas PDF</string>
+    <string name="section_image_tools">Ferramentas de Imagem</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">Ajustes</string>
+    <string name="settings_section_preferences">Preferências</string>
+    <string name="settings_section_legal_support">Legal e Suporte</string>
+    <string name="settings_language_label">Idioma</string>
+    <string name="settings_language_subtitle">Escolher idioma do app</string>
+    <string name="settings_language_dialog_title">Selecionar idioma</string>
+    <string name="settings_theme_label">Tema</string>
+    <string name="settings_theme_subtitle">Escolher aparência</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_privacy_policy_label">Privacidade</string>
+    <string name="settings_privacy_policy_subtitle">Como seus arquivos são tratados</string>
+    <string name="settings_terms_label">Termos e Condições</string>
+    <string name="settings_terms_subtitle">Termos de uso</string>
+    <string name="settings_share_app_label">Compartilhar App</string>
+    <string name="settings_share_app_subtitle">Recomendar o DocuMate</string>
+    <string name="settings_rate_app_label">Avaliar App</string>
+    <string name="settings_rate_app_subtitle">Avaliar no Google Play</string>
+    <string name="settings_about_app_label">Sobre o App</string>
+    <string name="settings_about_app_subtitle">Versão %1$s</string>
+    <string name="action_close">Fechar</string>
+    <string name="privacy_policy_body">O DocuMate processa seus documentos diretamente no seu dispositivo.\n\n1. Processamento local: Todas as ferramentas de PDF e imagem funcionam no seu celular ou tablet.\n\n2. Sem conta ou envios: O DocuMate não exige login, não coleta dados pessoais e nunca envia seus arquivos a servidores.\n\n3. Acesso seguro: Os arquivos originais não são alterados. Cópias novas são salvas apenas onde você escolher.\n\n4. Arquivos temporários: Cópias de trabalho em cache privado são removidas automaticamente.</string>
+    <string name="terms_conditions_body">Ao usar o DocuMate, você concorda com estes termos:\n\n1. Uso do app: O DocuMate oferece ferramentas para editar e organizar documentos e imagens no dispositivo.\n\n2. Segurança dos originais: O DocuMate cria novos arquivos sem sobrescrever os originais. Confira os resultados antes de apagar os arquivos de origem.\n\n3. Requisitos oficiais: Para fotos 3x4, assinaturas ou PDFs de formulários, confira as dimensões e o tamanho exigidos.\n\n4. Disponibilidade: O app é fornecido como está, sem garantias para formatos de terceiros.</string>
+    <string name="about_app_overview">O DocuMate ajuda você a fazer tarefas diárias com PDF e imagens diretamente no seu dispositivo.</string>
+    <string name="about_version_format">Versão %1$s</string>
+    <string name="share_app_chooser_title">Compartilhar DocuMate</string>
+    <string name="share_app_message">Conheça o DocuMate para tarefas diárias com PDF e imagens: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">Google Play Store ou navegador indisponível neste dispositivo.</string>
+    <string name="share_app_unavailable_message">Nenhum app disponível para compartilhar.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">Área da ferramenta</string>
+    <string name="workspace_shell_placeholder">Área pronta para selecionar arquivos.</string>
+    <string name="workspace_supported_inputs">Formatos suportados</string>
+    <string name="workspace_output_format">Saída padrão</string>
+    <string name="workspace_input_mode_multiple">Um ou mais arquivos</string>
+    <string name="workspace_input_mode_single">Arquivo único</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">Escolher Imagem</string>
+    <string name="action_change_image">Trocar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="compress_pick_subtitle">Escolha uma imagem JPG, JPEG ou PNG. O arquivo original não é alterado.</string>
+    <string name="resize_pick_subtitle">Escolha uma imagem para ver as dimensões e redimensionar.</string>
+    <string name="crop_pick_subtitle">Escolha uma imagem para cortar manualmente ou por proporção.</string>
+    <string name="convert_pick_subtitle">Escolha uma imagem JPG, PNG ou WebP para converter.</string>
+    <string name="passport_pick_subtitle">Escolha uma foto ou assinatura para ajustar medidas e tamanho.</string>
+    <string name="label_original_size">Tamanho original</string>
+    <string name="label_original_dimensions">Dimensões</string>
+    <string name="label_compressed_size">Tamanho comprimido</string>
+    <string name="label_resized_size">Novo tamanho</string>
+    <string name="label_cropped_size">Tamanho cortado</string>
+    <string name="label_converted_size">Tamanho convertido</string>
+    <string name="label_output_size">Tamanho final</string>
+    <string name="label_new_dimensions">Novas dimensões</string>
+    <string name="label_cropped_dimensions">Dimensões do corte</string>
+    <string name="label_compression_mode">Modo de compressão</string>
+    <string name="mode_quality">Qualidade</string>
+    <string name="mode_target_size">Tamanho alvo</string>
+    <string name="preset_low">Baixa</string>
+    <string name="preset_medium">Média</string>
+    <string name="preset_high">Alta</string>
+    <string name="label_fine_quality">Qualidade exata: %1$d%%</string>
+    <string name="label_target_size_input">Tamanho alvo</string>
+    <string name="hint_target_size">ex. 200</string>
+    <string name="action_compress_image">Comprimir Imagem</string>
+    <string name="status_compressing">Comprimindo imagem…</string>
+    <string name="label_resize_dimensions">Dimensões alvo (px)</string>
+    <string name="label_width_px">Largura (px)</string>
+    <string name="label_height_px">Altura (px)</string>
+    <string name="label_lock_aspect_ratio">Manter proporção</string>
+    <string name="label_resize_presets">Predefinições</string>
+    <string name="action_resize_image">Redimensionar</string>
+    <string name="status_resizing">Redimensionando…</string>
+    <string name="label_crop_aspect_ratio">Proporção</string>
+    <string name="label_crop_hint">Arraste os cantos ou mova a seleção</string>
+    <string name="label_crop_selection_px">Seleção: %1$d × %2$d px</string>
+    <string name="action_reset_crop">Redefinir</string>
+    <string name="action_crop_image">Cortar Imagem</string>
+    <string name="status_cropping">Cortando imagem…</string>
+    <string name="label_source_format">Formato origem: %1$s</string>
+    <string name="label_target_format">Formato destino</string>
+    <string name="label_conversion_quality">Qualidade: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG usa compressão sem perdas mantendo a transparência.</string>
+    <string name="action_convert_image">Converter Formato</string>
+    <string name="status_converting">Convertendo formato…</string>
+    <string name="label_passport_presets">Modelos Foto e Assinatura</string>
+    <string name="label_framing_mode">Enquadramento</string>
+    <string name="framing_center_crop">Corte central</string>
+    <string name="framing_fit_white">Ajustar no branco</string>
+    <string name="label_limit_file_size">Limitar tamanho do arquivo</string>
+    <string name="action_prepare_passport">Preparar Foto / Assinatura</string>
+    <string name="status_preparing_passport">Preparando imagem…</string>
+    <string name="passport_spec_notice">As regras de provas e documentos variam. Confira as dimensões e limites exigidos.</string>
+    <string name="status_loading_image">Carregando imagem…</string>
+    <string name="status_saved_success">Cópia salva: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">Informe um tamanho maior que 0.</string>
+    <string name="error_invalid_dimensions">Informe largura e altura entre 1 e 8192 px.</string>
+    <string name="error_no_share_app">Nenhum app disponível para compartilhar esta imagem.</string>
+    <string name="cd_selected_image_preview">Prévia selecionada</string>
+    <string name="cd_output_image_preview">Prévia final</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">Escolher PDF</string>
+    <string name="action_select_pdfs">Escolher PDFs</string>
+    <string name="action_add_pdfs">Adicionar PDFs</string>
+    <string name="action_select_images">Escolher Imagens</string>
+    <string name="action_add_images">Adicionar Imagens</string>
+    <string name="action_change_pdf">Trocar</string>
+    <string name="action_save_all">Salvar na pasta</string>
+    <string name="action_share_all">Compartilhar tudo</string>
+    <string name="image_to_pdf_pick_subtitle">Escolha uma ou mais imagens JPG, PNG ou WebP para juntar em PDF.</string>
+    <string name="compress_pdf_pick_subtitle">Escolha um documento PDF para reduzir o tamanho no aparelho.</string>
+    <string name="merge_pdf_pick_subtitle">Escolha dois ou mais PDFs para unir em um documento.</string>
+    <string name="split_pdf_pick_subtitle">Escolha um PDF para extrair páginas ou dividir em arquivos.</string>
+    <string name="pdf_to_image_pick_subtitle">Escolha um PDF para converter páginas em JPG ou PNG.</string>
+    <string name="status_loading_pdf">Lendo PDF…</string>
+    <string name="status_loading_files">Carregando arquivos…</string>
+    <string name="label_page_count_format">%1$d páginas</string>
+    <string name="label_single_page">1 página</string>
+    <string name="label_selected_images_count">Imagens (%1$d)</string>
+    <string name="label_selected_pdfs_count">PDFs (%1$d)</string>
+    <string name="label_page_size">Tamanho da página</string>
+    <string name="label_orientation">Orientação</string>
+    <string name="label_fit_image_orientation_note">As páginas se ajustam ao tamanho de cada imagem.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Carta</string>
+    <string name="page_size_fit">Ajustar</string>
+    <string name="orientation_portrait">Retrato</string>
+    <string name="orientation_landscape">Paisagem</string>
+    <string name="action_create_pdf">Criar PDF</string>
+    <string name="status_creating_pdf">Criando PDF…</string>
+    <string name="label_pdf_compression_level">Nível de compressão</string>
+    <string name="compress_pdf_low_hint">Leve com alta nitidez</string>
+    <string name="compress_pdf_medium_hint">Equilíbrio entre tamanho e qualidade</string>
+    <string name="compress_pdf_high_hint">Redução máxima de tamanho</string>
+    <string name="action_compress_pdf">Comprimir PDF</string>
+    <string name="status_compressing_pdf">Comprimindo PDF…</string>
+    <string name="label_compressed_pdf_size">Tamanho comprimido</string>
+    <string name="label_pdf_already_optimized_note">O arquivo já estava compacto; criada cópia otimizada.</string>
+    <string name="action_merge_pdfs">Unir PDFs</string>
+    <string name="status_merging_pdfs">Unindo PDFs…</string>
+    <string name="label_merged_pdf_size">Tamanho unido</string>
+    <string name="error_merge_minimum_two">Selecione pelo menos 2 arquivos PDF.</string>
+    <string name="label_split_mode">Modo de divisão</string>
+    <string name="split_mode_extract">Extrair páginas</string>
+    <string name="split_mode_separate">Arquivos separados</string>
+    <string name="label_page_selection">Páginas (1–%1$d)</string>
+    <string name="hint_page_selection">ex. 1-3, 5</string>
+    <string name="action_select_all">Todas</string>
+    <string name="action_select_odd">Ímpares</string>
+    <string name="action_select_even">Pares</string>
+    <string name="label_pages_per_file">Páginas por arquivo</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">Dividir PDF</string>
+    <string name="status_splitting_pdf">Dividindo PDF…</string>
+    <string name="label_output_files_count">Arquivos gerados (%1$d)</string>
+    <string name="label_render_pages">Páginas a converter</string>
+    <string name="mode_all_pages">Todas</string>
+    <string name="mode_custom_pages">Intervalo</string>
+    <string name="label_output_image_format">Formato de imagem</string>
+    <string name="action_convert_to_images">Converter em imagens</string>
+    <string name="status_rendering_pages">Convertendo páginas…</string>
+    <string name="label_rendered_images_count">Imagens geradas (%1$d)</string>
+    <string name="status_saved_folder_success">%1$d arquivos salvos na pasta.</string>
+    <string name="error_no_share_pdf_app">Nenhum app disponível para compartilhar.</string>
+    <string name="error_encrypted_pdf">PDFs protegidos por senha não podem ser processados.</string>
+    <string name="error_invalid_pages_per_file">Informe um valor entre 1 e %1$d.</string>
+    <string name="cd_move_up">Subir</string>
+    <string name="cd_move_down">Descer</string>
+    <string name="cd_remove_item">Remover</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">Imagem para PDF</string>
+    <string name="tool_image_to_pdf_desc">Junte uma ou mais imagens em um PDF.</string>
+    <string name="tool_compress_pdf_title">Comprimir PDF</string>
+    <string name="tool_compress_pdf_desc">Diminua o tamanho do PDF mantendo a leitura.</string>
+    <string name="tool_merge_pdf_title">Unir PDF</string>
+    <string name="tool_merge_pdf_desc">Junte vários arquivos PDF em um só.</string>
+    <string name="tool_split_pdf_title">Dividir PDF</string>
+    <string name="tool_split_pdf_desc">Extraia páginas específicas para um novo PDF.</string>
+    <string name="tool_pdf_to_image_title">PDF para Imagem</string>
+    <string name="tool_pdf_to_image_desc">Converta páginas do PDF em imagens.</string>
+    <string name="tool_sign_on_pdf_title">Assinar PDF</string>
+    <string name="tool_sign_on_pdf_desc">Desenhe ou envie uma assinatura para qualquer página.</string>
+    <string name="tool_compress_image_title">Comprimir Imagem</string>
+    <string name="tool_compress_image_desc">Reduza o peso da imagem ajustando a qualidade.</string>
+    <string name="tool_resize_image_title">Redimensionar</string>
+    <string name="tool_resize_image_desc">Ajuste a imagem em pixels ou modelos prontos.</string>
+    <string name="tool_crop_image_title">Cortar Imagem</string>
+    <string name="tool_crop_image_desc">Recorte a imagem livremente ou por proporção.</string>
+    <string name="tool_convert_image_format_title">Converter Formato</string>
+    <string name="tool_convert_image_format_desc">Converta entre JPEG, PNG e WEBP.</string>
+    <string name="tool_passport_photo_signature_title">Foto e Assinatura</string>
+    <string name="tool_passport_photo_signature_desc">Prepare fotos 3x4 e recortes de assinatura.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">Passaporte (600×600)</string>
+    <string name="resize_preset_signature">Assinatura (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">Livre</string>
+    <string name="passport_preset_square">Passaporte (600×600)</string>
+    <string name="passport_preset_id">Foto ID (413×531)</string>
+    <string name="passport_preset_stamp">Selo (236×295)</string>
+    <string name="passport_preset_signature">Assinatura (300×100)</string>
+    <string name="passport_preset_compact_sign">Assinatura compacta (256×64)</string>
+    <string name="split_chunk_single_page">1 pág/arq</string>
+    <string name="split_chunk_multi_pages">%1$d págs/arq</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">Não foi possível abrir a imagem.</string>
+    <string name="error_open_images">Não foi possível abrir as imagens.</string>
+    <string name="error_open_pdf">Não foi possível ler o PDF.</string>
+    <string name="error_process_image_failed">Não foi possível processar a imagem.</string>
+    <string name="error_process_pdf_failed">Não foi possível processar o PDF.</string>
+    <string name="error_save_failed">Não foi possível salvar o arquivo.</string>
+    <string name="error_invalid_page_selection">Seleção de páginas inválida.</string>
+    <string name="error_page_range_no_pages">O PDF não tem páginas legíveis.</string>
+    <string name="error_page_range_empty">Informe pelo menos uma página ou intervalo (ex. 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">Remova vírgulas vazias na seleção.</string>
+    <string name="error_page_range_invalid_format">Intervalo inválido \'%1$s\'. Use início-fim como 1-3.</string>
+    <string name="error_page_range_invalid_numbers">Números inválidos no intervalo \'%1$s\'.</string>
+    <string name="error_page_range_out_of_bounds">Intervalo \'%1$s\' fora dos limites (1–%2$d).</string>
+    <string name="error_page_range_inverted">O intervalo \'%1$s\' deve começar antes do fim.</string>
+    <string name="error_page_range_invalid_number">Número de página inválido \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">Página %1$s fora dos limites (1–%2$d).</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">Baixar</string>
+    <string name="action_download_all">Baixar tudo</string>
+    <string name="action_push_open">Abrir / Enviar</string>
+    <string name="action_start_fresh">Novo arquivo</string>
+    <string name="completion_sheet_title">Arquivo pronto</string>
+    <string name="status_ready_to_download">Pronto para baixar</string>
+    <string name="status_downloading_output">Baixando arquivo…</string>
+    <string name="status_downloading_all_outputs">Baixando arquivos…</string>
+    <string name="status_downloading_hint">Salvando uma cópia sem alterar o original.</string>
+    <string name="status_downloaded_title">Download concluído</string>
+    <string name="label_output_file_name">Nome do arquivo</string>
+    <string name="chooser_open_push_title">Abrir ou enviar</string>
+    <string name="chooser_share_file_title">Compartilhar arquivo</string>
+    <string name="error_no_open_app">Nenhum app disponível para abrir este arquivo.</string>
+    <string name="cd_open_push_item">Abrir ou enviar</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">Escolha um PDF para colocar sua assinatura sem alterar o original.</string>
+    <string name="label_target_page">Página alvo</string>
+    <string name="label_page_of_total">Página %1$d de %2$d</string>
+    <string name="cd_previous_page">Página anterior</string>
+    <string name="cd_next_page">Próxima página</string>
+    <string name="status_loading_page_preview">Carregando prévia…</string>
+    <string name="cd_pdf_page_preview">Prévia da página do PDF</string>
+    <string name="label_signature_placement_hint">Arraste a assinatura na página e ajuste o tamanho abaixo.</string>
+    <string name="label_signature_size">Largura da assinatura: %1$d%%</string>
+    <string name="label_signature_input_mode">Modo de assinatura</string>
+    <string name="sign_mode_draw">Desenhar</string>
+    <string name="sign_mode_upload">Enviar imagem</string>
+    <string name="label_draw_signature_hint">Assine dentro da caixa abaixo</string>
+    <string name="label_ink_color">Cor da tinta</string>
+    <string name="ink_color_black">Preto</string>
+    <string name="ink_color_blue">Azul marinho</string>
+    <string name="ink_color_red">Vermelho</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_clear">Limpar</string>
+    <string name="action_pick_signature_image">Escolher Assinatura</string>
+    <string name="action_change_signature_image">Trocar</string>
+    <string name="sign_image_pick_subtitle">Escolha um PNG transparente ou foto de assinatura.</string>
+    <string name="cd_signature_image_preview">Prévia da assinatura</string>
+    <string name="action_apply_signature">Aplicar Assinatura</string>
+    <string name="status_applying_signature">Inserindo assinatura…</string>
+    <string name="label_signed_pdf_size">Tamanho do PDF assinado</string>
+    <string name="label_signed_page_note">Assinado na página %1$d</string>
+    <string name="error_no_signature_provided">Desenhe ou envie uma assinatura primeiro.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">Histórico</string>
+    <string name="history_action_clear">Limpar</string>
+    <string name="history_clear_confirm_title">Limpar histórico recente?</string>
+    <string name="history_clear_confirm_message">Remove a lista recente do DocuMate sem apagar os arquivos salvos no aparelho.</string>
+    <string name="history_clear_confirm_action">Limpar histórico</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="history_empty_title">Nenhum arquivo recente</string>
+    <string name="history_empty_subtitle">Arquivos processados, salvos ou compartilhados aparecerão aqui.</string>
+    <string name="history_status_processed">Processado</string>
+    <string name="history_status_saved">Salvo</string>
+    <string name="history_status_shared">Compartilhado</string>
+    <string name="history_action_open_with">Abrir</string>
+    <string name="history_error_file_unavailable">Este arquivo não está mais disponível ou foi movido.</string>
+    <string name="history_error_open_failed">Não foi possível abrir o arquivo em outro app.</string>
+    <string name="history_error_share_failed">Nenhum app disponível para compartilhar.</string>
+</resources>

@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">DocuMate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_tools">टूल्स</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+    <string name="cd_navigate_back">मागे</string>
+    <string name="cd_documate_logo">DocuMate लोगो</string>
+
+    <!-- Search & Filters -->
+    <string name="search_tools_placeholder">टूल्स शोधा…</string>
+    <string name="cd_clear_search">शोध साफ करा</string>
+    <string name="no_matching_tools">जुळणारे टूल सापडले नाही.</string>
+    <string name="filter_all">सर्व</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_image">इमेज</string>
+
+    <!-- Home Screen -->
+    <string name="home_header_subtitle">PDF आणि इमेज टूल्स</string>
+    <string name="home_prompt_heading">तुम्हाला काय करायचे आहे?</string>
+    <string name="home_utility_banner_subtitle">तुमच्या फाइल्स कॉम्प्रेस, रूपांतरित, रीसाइझ, मर्ज, स्प्लिट आणि साइन करा.</string>
+    <string name="home_tools_count_format">%1$d टूल्स</string>
+    <string name="home_section_pdf_tools">PDF टूल्स</string>
+    <string name="home_section_image_tools">इमेज टूल्स</string>
+
+    <!-- Tools Screen -->
+    <string name="tools_screen_title">टूल्स</string>
+    <string name="section_pdf_tools">PDF टूल्स</string>
+    <string name="section_image_tools">इमेज टूल्स</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">सेटिंग्ज</string>
+    <string name="settings_section_preferences">प्राधान्ये</string>
+    <string name="settings_section_legal_support">कायदेशीर आणि मदत</string>
+    <string name="settings_language_label">भाषा</string>
+    <string name="settings_language_subtitle">अ‍ॅपची भाषा निवडा</string>
+    <string name="settings_language_dialog_title">भाषा निवडा</string>
+    <string name="settings_theme_label">थीम</string>
+    <string name="settings_theme_subtitle">अ‍ॅपचे रूप निवडा</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_privacy_policy_label">गोपनीयता धोरण</string>
+    <string name="settings_privacy_policy_subtitle">तुमच्या फाइल्स कशा हाताळल्या जातात</string>
+    <string name="settings_terms_label">अटी व शर्ती</string>
+    <string name="settings_terms_subtitle">वापराच्या अटी</string>
+    <string name="settings_share_app_label">अ‍ॅप शेअर करा</string>
+    <string name="settings_share_app_subtitle">इतरांना DocuMate सुचवा</string>
+    <string name="settings_rate_app_label">अ‍ॅपला रेटिंग द्या</string>
+    <string name="settings_rate_app_subtitle">Google Play वर रेट द्या</string>
+    <string name="settings_about_app_label">अ‍ॅपबद्दल</string>
+    <string name="settings_about_app_subtitle">आवृत्ती %1$s</string>
+    <string name="action_close">बंद करा</string>
+    <string name="privacy_policy_body">DocuMate तुमची सर्व कागदपत्रे थेट तुमच्या डिव्हाइसवर प्रोसेस करते.\n\n१. स्थानिक प्रक्रिया: सर्व PDF आणि इमेज टूल्स तुमच्या फोन किंवा टॅबलेटवर चालतात.\n\n२. साइन-इन किंवा अपलोड नाही: DocuMate ला खात्याची गरज नाही, वैयक्तिक माहिती गोळा होत नाही आणि फाइल्स बाहेरील सर्व्हरवर पाठवल्या जात नाहीत.\n\n३. सुरक्षित फाइल प्रवेश: मूळ फाइल्समध्ये बदल होत नाही. नवीन प्रती तुम्ही निवडलेल्या ठिकाणीच सेव्ह होतात.\n\n४. तात्पुरत्या फाइल्स: प्रक्रियेदरम्यान तयार झालेल्या कॅश प्रती वापरानंतर आपोआप साफ होतात.</string>
+    <string name="terms_conditions_body">DocuMate वापरून तुम्ही या अटींशी सहमत आहात:\n\n१. अ‍ॅप वापर: डिव्हाइसवरील कागदपत्रे आणि इमेज संपादित करण्यासाठी DocuMate टूल्स देते.\n\n२. मूळ फाइल संरक्षण: मूळ फाइल न बदलता नवीन फाइल तयार होते. मूळ फाइल हटवण्यापूर्वी आउटपुट तपासा.\n\n३. अधिकृत नियम: पासपोर्ट फोटो, स्वाक्षरी किंवा फॉर्मसाठी PDF तयार करताना संबंधित संस्थेचे मोजमाप व फाइल साइज तपासा.\n\n४. उपलब्धता: तृतीय-पक्ष फॉरमॅटच्या हमीशिवाय अ‍ॅप जसे आहे तसे दिले आहे.</string>
+    <string name="about_app_overview">DocuMate तुमच्या डिव्हाइसवर दैनंदिन PDF आणि इमेजची कामे सहज पूर्ण करण्यास मदत करते.</string>
+    <string name="about_version_format">आवृत्ती %1$s</string>
+    <string name="share_app_chooser_title">DocuMate शेअर करा</string>
+    <string name="share_app_message">दैनंदिन PDF आणि इमेज कामांसाठी DocuMate पहा: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="rate_app_unavailable_message">या डिव्हाइसवर Google Play Store किंवा ब्राउझर उपलब्ध नाही.</string>
+    <string name="share_app_unavailable_message">शेअर करण्यासाठी कोणतेही अ‍ॅप उपलब्ध नाही.</string>
+
+    <!-- Tool Workspace Shell -->
+    <string name="workspace_shell_title">कार्यक्षेत्र</string>
+    <string name="workspace_shell_placeholder">फाइल निवडीसाठी कार्यक्षेत्र तयार आहे.</string>
+    <string name="workspace_supported_inputs">समर्थित फॉरमॅट</string>
+    <string name="workspace_output_format">डीफॉल्ट आउटपुट</string>
+    <string name="workspace_input_mode_multiple">एक किंवा अधिक फाइल्स</string>
+    <string name="workspace_input_mode_single">एकल फाइल</string>
+
+    <!-- Image Workspaces -->
+    <string name="action_select_image">इमेज निवडा</string>
+    <string name="action_change_image">बदला</string>
+    <string name="action_save">सेव्ह करा</string>
+    <string name="action_share">शेअर करा</string>
+    <string name="compress_pick_subtitle">JPG, JPEG किंवा PNG इमेज निवडा. मूळ फाइल कधीही बदलली जात नाही.</string>
+    <string name="resize_pick_subtitle">माप पाहण्यासाठी आणि सुरक्षितपणे रीसाइझ करण्यासाठी इमेज निवडा.</string>
+    <string name="crop_pick_subtitle">हव्या त्या आकारात किंवा प्रमाणानुसार क्रॉप करण्यासाठी इमेज निवडा.</string>
+    <string name="convert_pick_subtitle">दुसऱ्या फॉरमॅटमध्ये बदलण्यासाठी JPG, PNG किंवा WebP इमेज निवडा.</string>
+    <string name="passport_pick_subtitle">माप आणि फाइल साइज सेट करण्यासाठी फोटो किंवा स्वाक्षरी निवडा.</string>
+    <string name="label_original_size">मूळ साइज</string>
+    <string name="label_original_dimensions">आकारमान</string>
+    <string name="label_compressed_size">कॉम्प्रेस साइज</string>
+    <string name="label_resized_size">नवीन साइज</string>
+    <string name="label_cropped_size">क्रॉप साइज</string>
+    <string name="label_converted_size">रूपांतरित साइज</string>
+    <string name="label_output_size">आउटपुट साइज</string>
+    <string name="label_new_dimensions">नवीन आकारमान</string>
+    <string name="label_cropped_dimensions">क्रॉप आकारमान</string>
+    <string name="label_compression_mode">कॉम्प्रेशन मोड</string>
+    <string name="mode_quality">गुणवत्ता</string>
+    <string name="mode_target_size">लक्ष्य साइज</string>
+    <string name="preset_low">कमी</string>
+    <string name="preset_medium">मध्यम</string>
+    <string name="preset_high">उच्च</string>
+    <string name="label_fine_quality">अचूक गुणवत्ता: %1$d%%</string>
+    <string name="label_target_size_input">लक्ष्य साइज</string>
+    <string name="hint_target_size">उदा. 200</string>
+    <string name="action_compress_image">इमेज कॉम्प्रेस करा</string>
+    <string name="status_compressing">इमेज कॉम्प्रेस होत आहे…</string>
+    <string name="label_resize_dimensions">लक्ष्य आकारमान (px)</string>
+    <string name="label_width_px">रुंदी (px)</string>
+    <string name="label_height_px">उंची (px)</string>
+    <string name="label_lock_aspect_ratio">प्रमाण लॉक करा</string>
+    <string name="label_resize_presets">सामान्य प्रीसेट</string>
+    <string name="action_resize_image">इमेज रीसाइझ करा</string>
+    <string name="status_resizing">इमेज रीसाइझ होत आहे…</string>
+    <string name="label_crop_aspect_ratio">प्रमाण</string>
+    <string name="label_crop_hint">आकार बदलण्यासाठी कोपरे ओढा किंवा आतून हलवा</string>
+    <string name="label_crop_selection_px">निवड: %1$d × %2$d px</string>
+    <string name="action_reset_crop">रीसेट</string>
+    <string name="action_crop_image">इमेज क्रॉप करा</string>
+    <string name="status_cropping">इमेज क्रॉप होत आहे…</string>
+    <string name="label_source_format">मूळ फॉरमॅट: %1$s</string>
+    <string name="label_target_format">नवीन फॉरमॅट</string>
+    <string name="label_conversion_quality">गुणवत्ता: %1$d%%</string>
+    <string name="label_png_lossless_note">PNG पारदर्शकतेसह गुणवत्तेचा ऱ्हास न करता कॉम्प्रेशन वापरते.</string>
+    <string name="action_convert_image">फॉरमॅट बदला</string>
+    <string name="status_converting">फॉरमॅट बदलत आहे…</string>
+    <string name="label_passport_presets">फोटो व स्वाक्षरी प्रीसेट</string>
+    <string name="label_framing_mode">फ्रेमिंग</string>
+    <string name="framing_center_crop">सेंटर क्रॉप</string>
+    <string name="framing_fit_white">पांढऱ्या पार्श्वभूमीवर</string>
+    <string name="label_limit_file_size">फाइल साइज मर्यादित करा</string>
+    <string name="action_prepare_passport">फोटो / स्वाक्षरी तयार करा</string>
+    <string name="status_preparing_passport">इमेज तयार होत आहे…</string>
+    <string name="passport_spec_notice">परीक्षा आणि सरकारी फॉर्मचे नियम वेगवेगळे असतात. अधिकृत सूचना पाहून अचूक रुंदी, उंची आणि साइज भरा.</string>
+    <string name="status_loading_image">इमेज लोड होत आहे…</string>
+    <string name="status_saved_success">प्रत सेव्ह झाली: %1$s (%2$s)</string>
+    <string name="error_invalid_target_size">0 पेक्षा मोठी वैध संख्या भरा.</string>
+    <string name="error_invalid_dimensions">1 ते 8192 px मधील रुंदी व उंची भरा.</string>
+    <string name="error_no_share_app">ही इमेज शेअर करण्यासाठी कोणतेही अ‍ॅप उपलब्ध नाही.</string>
+    <string name="cd_selected_image_preview">निवडलेली इमेज पूर्वावलोकन</string>
+    <string name="cd_output_image_preview">तयार इमेज पूर्वावलोकन</string>
+
+    <!-- PDF Workspaces -->
+    <string name="action_select_pdf">PDF निवडा</string>
+    <string name="action_select_pdfs">PDF निवडा</string>
+    <string name="action_add_pdfs">आणखी PDF जोडा</string>
+    <string name="action_select_images">इमेज निवडा</string>
+    <string name="action_add_images">इमेज जोडा</string>
+    <string name="action_change_pdf">बदला</string>
+    <string name="action_save_all">फोल्डरमध्ये सेव्ह करा</string>
+    <string name="action_share_all">सर्व शेअर करा</string>
+    <string name="image_to_pdf_pick_subtitle">PDF मध्ये जोडण्यासाठी एक किंवा अधिक JPG, PNG किंवा WebP इमेज निवडा.</string>
+    <string name="compress_pdf_pick_subtitle">फाइल साइज कमी करण्यासाठी डिव्हाइसवरील PDF निवडा.</string>
+    <string name="merge_pdf_pick_subtitle">एका दस्तऐवजात जोडण्यासाठी दोन किंवा अधिक PDF फाइल्स निवडा.</string>
+    <string name="split_pdf_pick_subtitle">पाने वेगळी करण्यासाठी PDF फाइल निवडा.</string>
+    <string name="pdf_to_image_pick_subtitle">पाने JPG किंवा PNG इमेजमध्ये बदलण्यासाठी PDF निवडा.</string>
+    <string name="status_loading_pdf">PDF वाचत आहे…</string>
+    <string name="status_loading_files">फाइल्स लोड होत आहेत…</string>
+    <string name="label_page_count_format">%1$d पाने</string>
+    <string name="label_single_page">१ पान</string>
+    <string name="label_selected_images_count">निवडलेल्या इमेज (%1$d)</string>
+    <string name="label_selected_pdfs_count">निवडलेले PDF (%1$d)</string>
+    <string name="label_page_size">पानाचा आकार</string>
+    <string name="label_orientation">दिशा</string>
+    <string name="label_fit_image_orientation_note">प्रत्येक इमेजच्या आकारानुसार पान आपोआप सेट होते.</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">इमेजप्रमाणे</string>
+    <string name="orientation_portrait">उभे</string>
+    <string name="orientation_landscape">आडवे</string>
+    <string name="action_create_pdf">PDF तयार करा</string>
+    <string name="status_creating_pdf">PDF तयार होत आहे…</string>
+    <string name="label_pdf_compression_level">कॉम्प्रेशन पातळी</string>
+    <string name="compress_pdf_low_hint">उच्च स्पष्टतेसह हलके कॉम्प्रेशन</string>
+    <string name="compress_pdf_medium_hint">साइज आणि गुणवत्तेचा समतोल</string>
+    <string name="compress_pdf_high_hint">लहान फाइलसाठी सर्वाधिक कॉम्प्रेशन</string>
+    <string name="action_compress_pdf">PDF कॉम्प्रेस करा</string>
+    <string name="status_compressing_pdf">PDF कॉम्प्रेस होत आहे…</string>
+    <string name="label_compressed_pdf_size">कॉम्प्रेस साइज</string>
+    <string name="label_pdf_already_optimized_note">फाइल आधीच लहान होती; ऑप्टिमाइझ प्रत तयार केली आहे.</string>
+    <string name="action_merge_pdfs">PDF मर्ज करा</string>
+    <string name="status_merging_pdfs">PDF मर्ज होत आहेत…</string>
+    <string name="label_merged_pdf_size">मर्ज साइज</string>
+    <string name="error_merge_minimum_two">मर्ज करण्यासाठी किमान २ PDF फाइल्स निवडा.</string>
+    <string name="label_split_mode">स्प्लिट मोड</string>
+    <string name="split_mode_extract">पाने वेगळी करा</string>
+    <string name="split_mode_separate">वेगळ्या फाइल्स</string>
+    <string name="label_page_selection">पान निवड (1–%1$d)</string>
+    <string name="hint_page_selection">उदा. 1-3, 5</string>
+    <string name="action_select_all">सर्व</string>
+    <string name="action_select_odd">विषम</string>
+    <string name="action_select_even">सम</string>
+    <string name="label_pages_per_file">प्रति फाइल पाने</string>
+    <string name="hint_pages_per_file">1</string>
+    <string name="action_split_pdf">PDF स्प्लिट करा</string>
+    <string name="status_splitting_pdf">PDF स्प्लिट होत आहे…</string>
+    <string name="label_output_files_count">तयार फाइल्स (%1$d)</string>
+    <string name="label_render_pages">रूपांतरासाठी पाने</string>
+    <string name="mode_all_pages">सर्व पाने</string>
+    <string name="mode_custom_pages">कस्टम रेंज</string>
+    <string name="label_output_image_format">आउटपुट इमेज फॉरमॅट</string>
+    <string name="action_convert_to_images">इमेजमध्ये बदला</string>
+    <string name="status_rendering_pages">पाने रूपांतरित होत आहेत…</string>
+    <string name="label_rendered_images_count">तयार इमेज (%1$d)</string>
+    <string name="status_saved_folder_success">निवडलेल्या फोल्डरमध्ये %1$d फाइल्स सेव्ह झाल्या.</string>
+    <string name="error_no_share_pdf_app">ही फाइल शेअर करण्यासाठी अ‍ॅप उपलब्ध नाही.</string>
+    <string name="error_encrypted_pdf">पासवर्ड सुरक्षित PDF प्रोसेस करता येत नाही.</string>
+    <string name="error_invalid_pages_per_file">1 ते %1$d मधील वैध संख्या भरा.</string>
+    <string name="cd_move_up">वर न्या</string>
+    <string name="cd_move_down">खाली न्या</string>
+    <string name="cd_remove_item">काढा</string>
+
+    <!-- Tool Catalog -->
+    <string name="tool_image_to_pdf_title">इमेज ते PDF</string>
+    <string name="tool_image_to_pdf_desc">एक किंवा अधिक इमेज एका PDF मध्ये जोडा.</string>
+    <string name="tool_compress_pdf_title">PDF कॉम्प्रेस</string>
+    <string name="tool_compress_pdf_desc">वाचनीयता राखून PDF साइज कमी करा.</string>
+    <string name="tool_merge_pdf_title">PDF मर्ज</string>
+    <string name="tool_merge_pdf_desc">अनेक PDF फाइल्स एका क्रमाने जोडा.</string>
+    <string name="tool_split_pdf_title">PDF स्प्लिट</string>
+    <string name="tool_split_pdf_desc">निवडलेली पाने नवीन PDF मध्ये वेगळी काढा.</string>
+    <string name="tool_pdf_to_image_title">PDF ते इमेज</string>
+    <string name="tool_pdf_to_image_desc">PDF ची पाने स्वतंत्र इमेज फाइलमध्ये बदला.</string>
+    <string name="tool_sign_on_pdf_title">PDF वर स्वाक्षरी</string>
+    <string name="tool_sign_on_pdf_desc">स्वाक्षरी काढा किंवा अपलोड करून कोणत्याही पानावर लावा.</string>
+    <string name="tool_compress_image_title">इमेज कॉम्प्रेस</string>
+    <string name="tool_compress_image_desc">गुणवत्ता किंवा लक्ष्य साइजने इमेज लहान करा.</string>
+    <string name="tool_resize_image_title">इमेज रीसाइझ</string>
+    <string name="tool_resize_image_desc">पिक्सेल किंवा प्रीसेटनुसार इमेजचा आकार बदला.</string>
+    <string name="tool_crop_image_title">इमेज क्रॉप</string>
+    <string name="tool_crop_image_desc">मुक्त किंवा ठराविक प्रमाणात इमेज कापा.</string>
+    <string name="tool_convert_image_format_title">फॉरमॅट बदला</string>
+    <string name="tool_convert_image_format_desc">JPEG, PNG आणि WEBP मध्ये रूपांतर करा.</string>
+    <string name="tool_passport_photo_signature_title">पासपोर्ट फोटो व स्वाक्षरी</string>
+    <string name="tool_passport_photo_signature_desc">प्रमाणित ID फोटो आणि स्वाक्षरी तयार करा.</string>
+
+    <!-- Presets & Dynamic Labels -->
+    <string name="resize_preset_passport">पासपोर्ट (600×600)</string>
+    <string name="resize_preset_signature">स्वाक्षरी (300×100)</string>
+    <string name="resize_preset_hd">HD (1280×720)</string>
+    <string name="resize_preset_full_hd">Full HD (1920×1080)</string>
+    <string name="crop_ratio_free">मुक्त</string>
+    <string name="passport_preset_square">पासपोर्ट (600×600)</string>
+    <string name="passport_preset_id">ID फोटो (413×531)</string>
+    <string name="passport_preset_stamp">स्टॅम्प फोटो (236×295)</string>
+    <string name="passport_preset_signature">स्वाक्षरी (300×100)</string>
+    <string name="passport_preset_compact_sign">लहान स्वाक्षरी (256×64)</string>
+    <string name="split_chunk_single_page">१ पान/फाइल</string>
+    <string name="split_chunk_multi_pages">%1$d पाने/फाइल</string>
+
+    <!-- Errors & Page Range Validation -->
+    <string name="error_open_image">निवडलेली इमेज उघडता आली नाही.</string>
+    <string name="error_open_images">निवडलेल्या इमेज उघडता आल्या नाहीत.</string>
+    <string name="error_open_pdf">निवडलेली PDF वाचता आली नाही.</string>
+    <string name="error_process_image_failed">इमेज प्रोसेस करता आली नाही.</string>
+    <string name="error_process_pdf_failed">PDF प्रोसेस करता आली नाही.</string>
+    <string name="error_save_failed">आउटपुट फाइल सेव्ह करता आली नाही.</string>
+    <string name="error_invalid_page_selection">अवैध पान निवड.</string>
+    <string name="error_page_range_no_pages">PDF मध्ये वाचण्यायोग्य पाने नाहीत.</string>
+    <string name="error_page_range_empty">किमान एक पान क्रमांक किंवा रेंज भरा (उदा. 1-3, 5).</string>
+    <string name="error_page_range_empty_comma">रिकामे स्वल्पविराम काढा.</string>
+    <string name="error_page_range_invalid_format">अवैध रेंज \'%1$s\'. 1-3 असे लिहा.</string>
+    <string name="error_page_range_invalid_numbers">रेंज \'%1$s\' मध्ये अवैध क्रमांक आहेत.</string>
+    <string name="error_page_range_out_of_bounds">रेंज \'%1$s\' मर्यादेबाहेर (1–%2$d) आहे.</string>
+    <string name="error_page_range_inverted">रेंज \'%1$s\' चा सुरुवातीचा क्रमांक शेवटपेक्षा लहान हवा.</string>
+    <string name="error_page_range_invalid_number">अवैध पान क्रमांक \'%1$s\'.</string>
+    <string name="error_page_range_page_out_of_bounds">पान %1$s मर्यादेबाहेर (1–%2$d) आहे.</string>
+
+    <!-- Completion Sheet & Download Sign -->
+    <string name="action_download">डाउनलोड</string>
+    <string name="action_download_all">सर्व डाउनलोड करा</string>
+    <string name="action_push_open">उघडा / पाठवा</string>
+    <string name="action_start_fresh">नवीन सुरू करा</string>
+    <string name="completion_sheet_title">आउटपुट तयार आहे</string>
+    <string name="status_ready_to_download">डाउनलोडसाठी तयार</string>
+    <string name="status_downloading_output">फाइल सेव्ह होत आहे…</string>
+    <string name="status_downloading_all_outputs">फाइल्स सेव्ह होत आहेत…</string>
+    <string name="status_downloading_hint">मूळ फाइल न बदलता नवीन प्रत सेव्ह होत आहे.</string>
+    <string name="status_downloaded_title">डाउनलोड पूर्ण</string>
+    <string name="label_output_file_name">फाइलचे नाव</string>
+    <string name="chooser_open_push_title">फाइल उघडा किंवा पाठवा</string>
+    <string name="chooser_share_file_title">फाइल शेअर करा</string>
+    <string name="error_no_open_app">ही फाइल उघडण्यासाठी कोणतेही अ‍ॅप नाही.</string>
+    <string name="cd_open_push_item">फाइल उघडा किंवा पाठवा</string>
+
+    <!-- Sign on PDF Workspace -->
+    <string name="sign_pdf_pick_subtitle">मूळ फाइल न बदलता कोणत्याही पानावर स्वाक्षरी लावण्यासाठी PDF निवडा.</string>
+    <string name="label_target_page">लक्ष्य पान</string>
+    <string name="label_page_of_total">पान %1$d / %2$d</string>
+    <string name="cd_previous_page">मागील पान</string>
+    <string name="cd_next_page">पुढील पान</string>
+    <string name="status_loading_page_preview">पूर्वावलोकन लोड होत आहे…</string>
+    <string name="cd_pdf_page_preview">PDF पान पूर्वावलोकन</string>
+    <string name="label_signature_placement_hint">पानावर स्वाक्षरी ड्रॅग करा आणि खालील स्लायडरने आकार बदला.</string>
+    <string name="label_signature_size">स्वाक्षरी रुंदी: %1$d%%</string>
+    <string name="label_signature_input_mode">स्वाक्षरी पद्धत</string>
+    <string name="sign_mode_draw">स्वाक्षरी काढा</string>
+    <string name="sign_mode_upload">इमेज अपलोड करा</string>
+    <string name="label_draw_signature_hint">खालील चौकटीत स्वाक्षरी करा</string>
+    <string name="label_ink_color">शाईचा रंग</string>
+    <string name="ink_color_black">काळा</string>
+    <string name="ink_color_blue">गडद निळा</string>
+    <string name="ink_color_red">लाल</string>
+    <string name="action_undo">मागे घ्या</string>
+    <string name="action_clear">साफ करा</string>
+    <string name="action_pick_signature_image">स्वाक्षरी इमेज निवडा</string>
+    <string name="action_change_signature_image">इमेज बदला</string>
+    <string name="sign_image_pick_subtitle">पारदर्शक PNG किंवा स्वाक्षरीचा फोटो निवडा.</string>
+    <string name="cd_signature_image_preview">स्वाक्षरी पूर्वावलोकन</string>
+    <string name="action_apply_signature">स्वाक्षरी लावा</string>
+    <string name="status_applying_signature">PDF मध्ये स्वाक्षरी जोडत आहे…</string>
+    <string name="label_signed_pdf_size">स्वाक्षरीकृत PDF साइज</string>
+    <string name="label_signed_page_note">पान %1$d वर स्वाक्षरी केली</string>
+    <string name="error_no_signature_provided">प्रथम स्वाक्षरी काढा किंवा इमेज निवडा.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">इतिहास</string>
+    <string name="history_action_clear">साफ करा</string>
+    <string name="history_clear_confirm_title">इतिहास साफ करायचा?</string>
+    <string name="history_clear_confirm_message">यामुळे DocuMate मधील सूची साफ होईल; डिव्हाइसवर सेव्ह केलेल्या फाइल्स राहतील.</string>
+    <string name="history_clear_confirm_action">इतिहास साफ करा</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="history_empty_title">अद्याप अलीकडील फाइल्स नाहीत</string>
+    <string name="history_empty_subtitle">प्रोसेस, सेव्ह किंवा शेअर केलेल्या फाइल्स येथे दिसतील.</string>
+    <string name="history_status_processed">प्रोसेस केलेली</string>
+    <string name="history_status_saved">सेव्ह केलेली</string>
+    <string name="history_status_shared">शेअर केलेली</string>
+    <string name="history_action_open_with">उघडा</string>
+    <string name="history_error_file_unavailable">ही फाइल डिव्हाइसवर उपलब्ध नाही किंवा हटवली गेली आहे.</string>
+    <string name="history_error_open_failed">ही फाइल बाह्य अ‍ॅपने उघडता आली नाही.</string>
+    <string name="history_error_share_failed">ही फाइल शेअर करण्यासाठी कोणतेही अ‍ॅप उपलब्ध नाही.</string>
+</resources>
